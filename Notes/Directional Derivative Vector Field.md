@@ -7,10 +7,10 @@ tags:
 # Definition
 
 > [!info] Definition 1 ([[Directional Derivative]] [[Vector Field]])[^1]
-> Let $f$ be a [[Smooth Function|smooth]] real-valued [[Function]] on $\mathbb{R}^3$. Applying the vector field $V$ on it, we get
+> Let $f$ be a [[Smooth Function|smooth]] real-valued [[Function]] on $\mathbb{R}^3$ and $V$ a [[Vector Field]]. Applying $V$ to $f$ gives the real-valued function $V[f]$ with
 > $$
 > \begin{align}
-> \nabla_{V(\mathbf{p})} f(\mathbf{p})
+> V[f](\mathbf{p}) = V(\mathbf{p})[f]
 > \end{align}
 > $$
 > where at each [[Point]] $\mathbf{p}$, $V[f](\mathbf{p})$ gives the [[Directional Derivative]] with respect to the [[Tangent Vector]] $V(\mathbf{p}) = \mathbf{v}_{\mathbf{p}}$ at point $\mathbf{p}$.

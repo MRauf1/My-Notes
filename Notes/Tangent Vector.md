@@ -14,12 +14,12 @@ tags:
 2D tangent vectors lie on [[Tangent Line]] to a [[Curve]], 3D lie on [[Tangent Plane]] to a [[Surface]], higher dimensions lie on [[Tangent Hyperplane]] to a [[Manifold]].
 
 > [!info] Definition 2 (Alternative Notation)[^2]
-> Tangent vector $[a_1, \dots, a_n]_{\mathbf{p}}$ can also be expressed as $\sum_{i=1}^n a_i U_i(\mathbf{p})$, where $a_i$ are the [[Euclidean Coordinate Function]] and $U_i$ are the [[Standard Unit Vector Field]].
+> Tangent vector $\mathbf{v}_{\mathbf{p}} = (v_1, \dots, v_n)_{\mathbf{p}}$ can also be expressed as $\sum_{i=1}^n v_i U_i(\mathbf{p})$, where $v_i$ are the [[Euclidean Coordinate Function]] and $U_i$ are the [[Standard Unit Vector Field]].
 
 The tangent vector is from point $\mathbf{p}$ to point $\mathbf{p} + \mathbf{v}$.
 
 > [!abstract] Theorem 3 (Tangent Vector Expressed in Terms of [[Frame]])[^3]
-> Tangent vector $\mathbf{v} \in T_{\mathbf{p}}(\mathbb{R}^n)$ can be expressed as
+> Tangent vector $\mathbf{v} \in T_{\mathbf{p}}(\mathbb{R}^n)$ (base point suppressed) can be expressed as
 > $$
 > \begin{align}
 > \mathbf{v} = (\mathbf{v} \cdot \mathbf{e}_1) \mathbf{e}_1 +  \dots + (\mathbf{v} \cdot \mathbf{e}_n) \mathbf{e}_n

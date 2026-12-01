@@ -10,7 +10,7 @@ tags:
 > For [[Vector]] $\mathbf{p} \in \mathbb{R}^n$ and $a \in \mathbb{R}$, the norm scalar multiplication is
 > $$
 > \begin{align}
-> ||a \mathbf{p}|| = |a| \cdot ||\mathbf{p}||
+> \|a \mathbf{p}\| = |a|\, \|\mathbf{p}\|
 > \end{align}
 > $$
 

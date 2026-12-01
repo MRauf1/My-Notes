@@ -29,7 +29,7 @@ The proof is easy to verify but gives little geometric insight (e.g. why $N$ cha
 **Sign convention.** These notes follow O'Neill ($T' = \kappa N$, $\kappa \ge 0$). Crane instead writes $dT(X) = -\kappa N$ with $N$ a quarter turn counter-clockwise from $T$, giving the matrix with all signs of $\kappa$ and $\tau$ flipped.[^3]
 
 # Properties
-- Unit-vector argument: if $|T| = 1$ then $T' \perp T$ (otherwise $T$ would stop being unit length). This holds for any unit vector field.[^3]
+- Unit-vector argument: if $\|T\| = 1$ then $T' \perp T$ (otherwise $T$ would stop being unit length). This holds for any unit vector field.[^3]
 - For a curve lying in a surface, the component of $T' = \kappa N$ along the surface normal is the [[Normal Curvature]].
 
 [^1]: [Elementary Differential Geometry](zotero://open-pdf/library/items/F6CCEWIU?page=74)

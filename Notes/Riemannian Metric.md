@@ -23,7 +23,7 @@ and the Riemannian distance is $d(p, q) = \inf_\gamma L(\gamma)$ over all piecew
 **Why both are called "metric".** Both are the basic *measuring* device of their field (Greek *metron*, measure). Riemann introduced the infinitesimal line element $ds^2$ in 1854; Fréchet axiomatized abstract distance spaces in his 1906 thesis, and the name *metric space* (metrischer Raum) was coined by Hausdorff in 1914. The shared name reflects that the tensor produces a distance as above.[^2]
 
 # Properties
-- Lengths: $|X|_g = \sqrt{g(X,X)}$; angles: $\cos\theta = \frac{g(X,Y)}{|X|_g |Y|_g}$.
+- Lengths: $\|X\|_g = \sqrt{g(X,X)}$; angles: $\cos\theta = \frac{g(X,Y)}{\|X\|_g \|Y\|_g}$.
 - In coordinates $g$ is represented by a symmetric positive-definite matrix ($\mathrm{I} = [g_{ij}]$), which transforms as a [[Bilinear Form]].
 - The [[Dot Product]] itself is the metric tensor of flat $\mathbb{R}^n$; it is not a distance metric, but induces the [[Euclidean Distance]] $d(x,y) = \sqrt{(x-y)\cdot(x-y)}$.
 - [[Conformal Map|Conformal]] changes of metric: $\tilde g = e^{u} g$ preserve angles but not lengths.

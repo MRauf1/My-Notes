@@ -10,8 +10,8 @@ tags:
 > Let $f, g, h$ be [[Real-Valued Function]] [[Smooth Function]] on $\mathbb{R}^n$, $V, W$ be [[Vector Field]] on $\mathbb{R}^n$, $a, b \in \mathbb{R}$. Then
 > $$
 > \begin{align}
-> \nabla_{(fV + gW)(\mathbf{p})} h(\mathbf{p}) &= f(\mathbf{p}) \nabla_{V(\mathbf{p})} h(\mathbf{p}) + g(\mathbf{p}) \nabla_{W(\mathbf{p})} h(\mathbf{p}) \\
-> \nabla_{V(\mathbf{p})} (af + bg)(\mathbf{p}) &= a \nabla_{V(\mathbf{p})} f(\mathbf{p}) + b \nabla_{V(\mathbf{p})} g(\mathbf{p})
+> (fV + gW)[h] &= f\, V[h] + g\, W[h] \\
+> V[af + bg] &= a\, V[f] + b\, V[g]
 > \end{align}
 > $$
 

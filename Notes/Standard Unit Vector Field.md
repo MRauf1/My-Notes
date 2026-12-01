@@ -10,7 +10,7 @@ tags:
 > Let $U_1, \dots, U_n$ be [[Standard Unit Vector Field]] on $\mathbb{R}^n$ such that
 > $$
 > \begin{align}
-> U_i(\mathbf{p}) = [0, \dots, 1, \dots, 0]\ \text{with $1$ in the $i$th coordinate}
+> U_i(\mathbf{p}) = (0, \dots, 1, \dots, 0)_{\mathbf{p}}\ \text{with $1$ in the $i$th coordinate}
 > \end{align}
 > $$
 > for each [[Point]] $\mathbf{p} \in \mathbb{R}^n$.

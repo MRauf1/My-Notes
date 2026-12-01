@@ -628,6 +628,11 @@ def render_all():
     graph = Graph(trees)
     data = load_mastery()
     n = sum(render_tree(t, graph, data) for t in trees)
+    try:  # keep the Progress Hub in step with the trees
+        import hub
+        hub.render()
+    except Exception as exc:
+        print(f"(Progress Hub not updated: {exc})")
     return n, [t.name for t in trees if t.legacy]
 
 

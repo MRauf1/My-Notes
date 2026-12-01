@@ -26,7 +26,7 @@ Conditioning on a sufficient statistic averages out the part of $Y_2$'s variabil
 # Properties
 - The inequality is strict unless $Y_2 = \varphi(Y_1)$ with probability one, since $E[\text{Var}(Y_2 | Y_1)] = 0$ only in that case.
 - Remark 7.3.1 (conditioning on a non-sufficient statistic):[^7] let $Y_3$ be a statistic that is not sufficient and set $\Upsilon(y_3) = E[\varphi(Y_1) | Y_3 = y_3]$. Then $E[\Upsilon(Y_3)] = \theta$ and $\Upsilon(Y_3)$ has smaller variance than $\varphi(Y_1)$. However, the conditional distribution of $Y_1$ given $Y_3$ depends on $\theta$. So $\Upsilon(Y_3)$ involves the unknown $\theta$ and is not a statistic at all, and it cannot be used as an estimate.
-- Generalizes to any convex [[Loss Function|loss]]. By [[Jensen's Inequality]], $E\{L[\theta, E(Y_2 | Y_1)]\} \leq E\{L[\theta, Y_2]\}$, so the risk never increases ([[Risk Function (Statistics)]]). Unbiasedness is not needed for this version.
+- Generalizes to any convex [[Loss Function|loss]]. By the [[Conditional Jensen's Inequality]] and the [[Law of Total Expectation]], $E\{L[\theta, E(Y_2 | Y_1)]\} \leq E\{L[\theta, Y_2]\}$, so the risk never increases ([[Risk Function (Statistics)]]). Unbiasedness is not needed for this version.
 - In Monte Carlo methods, Rao-Blackwellization means replacing a sampled quantity by its conditional expectation when that expectation is available in closed form. It reduces variance for the same reason.
 
 [^1]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=443&annotation=2UJZLNP3)

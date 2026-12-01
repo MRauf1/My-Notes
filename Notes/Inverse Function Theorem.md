@@ -7,8 +7,7 @@ tags:
 # Definition
 
 > [!abstract] Theorem 1 ([[Inverse Function]] Theorem)[^1]
-> Let $F: \mathbb{R}^n \rightarrow \mathbb{R}^m$ be a [[Smooth Function]] [[Regular Mapping]]. Then there is an [[Open Set]] $U$ containing $\mathbf{p}$ such that $F$ restricted to $U$ is a [[Diffeomorphism]] of $U$ onto an [[Open Set]] $V$.
-> $F$ is a [[Linear Isomorphism]] if and only if $F$ restricted to $U$ is a [[Diffeomorphism]].
+> Let $F: \mathbb{R}^n \rightarrow \mathbb{R}^n$ be a [[Mapping]] such that the [[Tangent Map]] $F_{*\mathbf{p}}$ is [[Injective Function|one-to-one]] at some [[Point]] $\mathbf{p}$ (equivalently, since the dimensions agree, a [[Linear Isomorphism]]). Then there is an [[Open Set]] $U$ containing $\mathbf{p}$ such that $F$ restricted to $U$ is a [[Diffeomorphism]] of $U$ onto an [[Open Set]] $V$.
 
 > [!abstract] Theorem 2 ([[Inverse Function]] Theorem)[^2]
 > If a [[Differentiable Function]] $f$ is differentiable at [[Point]] $a$, its derivative is [[Continuous Function|continuous]] at $a$, and $f'(a) \neq 0$, then the [[Inverse Function]] $f^{-1}$ ($f$ may just be locally invertible) is differentiable at $b = f(a)$ with $(f^{-1})'(b) = \frac{1}{f'(f^{-1}(b))}$.

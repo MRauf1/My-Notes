@@ -18,11 +18,11 @@ Curve $\beta$ can be approximated with the Frenet Frame Field by using the [[Tay
 
 > [!abstract] Theorem 3 (Full Frenet Apparatus)
 > For a Frenet Frame Field, the formulas are
-> - $T = \frac{\alpha'}{||\alpha'||}$
+> - $T = \frac{\alpha'}{\|\alpha'\|}$
 > - $N = B \times T$
-> - $B = \frac{\alpha' \times \alpha''}{||\alpha' \times \alpha''||}$
-> - $\kappa = \frac{||\alpha' \times \alpha''||}{||\alpha'||^3}$
-> - $\tau = \frac{(\alpha' \times \alpha'') \cdot \alpha'''}{||\alpha' \times \alpha''||^2}$
+> - $B = \frac{\alpha' \times \alpha''}{\|\alpha' \times \alpha''\|}$
+> - $\kappa = \frac{\|\alpha' \times \alpha''\|}{\|\alpha'\|^3}$
+> - $\tau = \frac{(\alpha' \times \alpha'') \cdot \alpha'''}{\|\alpha' \times \alpha''\|^2}$
 
 # Components
 - [[Unit Tangent Vector Field on Curve]]

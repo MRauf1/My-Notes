@@ -1,6 +1,7 @@
 ---
 tags:
-  - computer_science
+  - mathematics
+  - signal_processing
   - computer_vision
 ---
 

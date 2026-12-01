@@ -10,7 +10,7 @@ tags:
 > For a vector field $V$ on $\mathbb{R}^n$ and a [[Real-Valued Function]] [[Function]] $f: \mathbb{R}^n \rightarrow \mathbb{R}$, their scalar product is
 > $$
 > \begin{align}
-> (fV)(\mathbf{p}) = f(\mathbf{p}) \cdot V(\mathbf{p})
+> (fV)(\mathbf{p}) = f(\mathbf{p})\, V(\mathbf{p})
 > \end{align}
 > $$
 
@@ -18,7 +18,7 @@ tags:
 > For vector field $V = (\sum_{i} v_i U_i)(\mathbf{p})$ on $\mathbb{R}^n$ and a real-valued [[Function]] $f: \mathbb{R}^n \rightarrow \mathbb{R}$, their scalar product is
 > $$
 > \begin{align}
-> f(\mathbf{p}) \cdot (\sum_{i} v_i U_i)(\mathbf{p}) = (\sum_{i} (f v_i) U_i)(\mathbf{p})
+> f(\mathbf{p}) (\sum_{i} v_i U_i)(\mathbf{p}) = (\sum_{i} (f v_i) U_i)(\mathbf{p})
 > \end{align}
 > $$
 

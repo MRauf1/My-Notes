@@ -15,6 +15,8 @@ tags:
 
 The order in which you integrate doesn't matter.
 
+On unbounded regions (improper integrals) with a nonnegative integrand, the swap is justified by [[Tonelli's Theorem]], its measure-theoretic generalization. For a signed integrand on an unbounded region, the swap is valid when $\iint |f| \, dA < \infty$ ([[Fubini's Theorem (Measure Theory)]]); for conditionally convergent improper integrals the iterated integrals can differ.
+
 > [!abstract] Corollary 2 (Corollary)
 > $$
 > \begin{align}

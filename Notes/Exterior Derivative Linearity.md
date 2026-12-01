@@ -10,7 +10,7 @@ tags:
 > For [[Differential Form]] $\phi, \psi$ and $a, b \in \mathbb{R}$,
 > $$
 > \begin{align}
-> d(a \phi + b \psi) = a \cdot d\phi + b \cdot d \psi
+> d(a \phi + b \psi) = a\, d\phi + b\, d\psi
 > \end{align}
 > $$
 

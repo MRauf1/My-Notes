@@ -25,7 +25,7 @@ It is the waiting time until the first event of a [[Poisson Process]] with rate 
 - [[Exponential Distribution Variance]]
 
 ## Other
-- Memoryless: $P(X > s + t \mid X > s) = P(X > t)$; it is the only continuous memoryless distribution, the continuous counterpart of the [[Geometric Distribution]].
+- Memoryless: $P(X > s + t \mid X > s) = P(X > t)$; it is the only continuous memoryless distribution, the continuous counterpart of the [[Geometric Distribution]]. Equivalently, its [[Truncated Distribution|truncation]] to $(s, \infty)$ is the same distribution shifted by $s$.
 - The difference of two independent standard exponentials is [[Laplace Distribution|Laplace]].
 - Sampling by [[Inverse Transform Sampling|inversion]]:[^3] $F(x) = 1 - e^{-\lambda x}$ gives $X = -\log(1 - U)/\lambda$, or $X = -\log(U)/\lambda$ by complementary inversion; Owen writes $X \sim \mathrm{Exp}(1)/\lambda$ (rate form) or $X \sim \theta\,\mathrm{Exp}(1)$ (mean form, $\theta = 1/\lambda$).
 - Memorylessness, $P(X > x + \Delta \mid X > x) = e^{-\lambda(x+\Delta)}/e^{-\lambda x} = e^{-\lambda\Delta}$, makes it unsuitable for lifetimes of products that wear out over time; the Weibull distribution is a better model there.[^4]

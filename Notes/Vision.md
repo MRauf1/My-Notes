@@ -6,7 +6,7 @@ tags:
 
 # Definition
 
-Human ability to see. According to [[David Marr|David Marr]], it is the ability to know what is where by looking. Additionally, vision is the process of discovering from images what is present in the world, and where it is.
+Human ability to see. According to [[David Marr|David Marr]] (see [[Marr's Levels of Analysis]]), it is the ability to know what is where by looking. Additionally, vision is the process of discovering from images what is present in the world, and where it is.
 
 [[Eye|Eye]] record [[Images|images]] through the [[Light|light]] that is directed towards the eyes (eyes only measure the intensity of light), and the [[Brain|brain]] extracts information about the world through the recorded images.[^1]
 

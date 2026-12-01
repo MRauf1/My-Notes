@@ -10,11 +10,11 @@ tags:
 > For [[Function]] $f, g$ and [[1-Form]] $\phi, \psi$,
 > $$
 > \begin{align}
-> d(fg) &= df \cdot g + f \cdot dg \\
-> d(f \phi) &= df \land \phi + f \cdot d\phi \\
-> d(\phi \land \psi) &= d\phi \land \psi - \phi \land d\psi
+> d(fg) &= g\, df + f\, dg \\
+> d(f \phi) &= df \wedge \phi + f\, d\phi \\
+> d(\phi \wedge \psi) &= d\phi \wedge \psi - \phi \wedge d\psi
 > \end{align}
 > $$
-> Note that $\land$ takes precedence over $+/-$.
+> Note that $\wedge$ takes precedence over $+/-$.
 
 [^1]: [Elementary Differential Geometry](zotero://open-pdf/library/items/F6CCEWIU?page=46)

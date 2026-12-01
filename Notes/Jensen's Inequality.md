@@ -17,6 +17,7 @@ tags:
 
 # Properties
 - **Local form**: for $g$ twice differentiable at $\mu = E[Y]$, the [[Taylor's Theorem|Taylor expansion]] gives $E[g(Y)] - g(E[Y]) \approx \tfrac12 g''(\mu)\,\text{Var}(Y)$ for small spread. The Jensen gap is to leading order curvature times [[Variance]], and the higher central [[Moment (Statistics)|moments]] give the higher-order corrections.
+- **Conditional form**: $\phi(E[X | \mathcal{G}]) \leq E[\phi(X) | \mathcal{G}]$ a.s. ([[Conditional Jensen's Inequality]]). Taking expectations sharpens the inequality to $\phi(EX) \leq E[\phi(E[X | \mathcal{G}])] \leq E\phi(X)$.
 - **Concave form**: for a concave $g$ the inequality reverses, $g(E[Y]) \geq E[g(Y)]$.[^2] With $g = \log$,
 $$
 \begin{align}

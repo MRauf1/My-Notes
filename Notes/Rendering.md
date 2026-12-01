@@ -12,5 +12,6 @@ tags:
 - Assumes the output is a [[Raster Image]] (as opposed to a [[Vector Image]]) with pixels arranged per the [[Raster Image Coordinate Convention]].
 - Organized in two general ways: [[Object-Order Rendering]] and [[Image-Order Rendering]].
 - [[Ray Tracing]] is the canonical image-order rendering algorithm.
+- Rendering is the forward model of image formation; [[Computer Vision]] solves its [[Inverse Problem]], recovering the scene from images.
 
 [^1]: [Fundamentals of Computer Graphics](zotero://open-pdf/library/items/7B6A4MRC?page=84&annotation=4U5WR7CJ)

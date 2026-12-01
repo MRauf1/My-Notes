@@ -2,6 +2,11 @@
 
 A compact list of fundamental papers referenced in the notes. Within each section (and subsection), entries are in **self-study order**: each work builds on the ones above it, so a section can be read top to bottom as a curriculum (background and textbooks first, then foundational papers, then the works that extend them).
 
+## Machine Learning Foundations
+- Hastie, Tibshirani & Friedman (2009). *The Elements of Statistical Learning* (2nd ed.). Springer. — classic statistical-learning text
+- Bishop (2006). *Pattern Recognition and Machine Learning*. Springer. — probabilistic ML text
+- Goodfellow, Bengio & Courville (2016). *Deep Learning*. MIT Press. — standard deep-learning text
+
 ## Expressivity and Depth
 - Montúfar, Pascanu, Cho & Bengio (2014). *On the Number of Linear Regions of Deep Neural Networks*. NeurIPS. [arXiv:1402.1869](https://arxiv.org/abs/1402.1869) — [[Linear Regions of ReLU Network]]
 - Telgarsky (2016). *Benefits of Depth in Neural Networks*. COLT. [arXiv:1602.04485](https://arxiv.org/abs/1602.04485) — [[Depth Separation]]
@@ -18,7 +23,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 ## Optimization
 - Duchi, Hazan & Singer (2011). *Adaptive Subgradient Methods for Online Learning and Stochastic Optimization*. JMLR. [JMLR 12](https://jmlr.org/papers/v12/duchi11a.html) — [[AdaGrad]]
 - Kingma & Ba (2015). *Adam: A Method for Stochastic Optimization*. ICLR. [arXiv:1412.6980](https://arxiv.org/abs/1412.6980) — [[Adam]]
-- Wilson, Roelofs, Stern, Srebro & Recht (2017). *The Marginal Value of Adaptive Gradient Methods in Machine Learning*. NeurIPS. [arXiv:1705.08292](https://arxiv.org/abs/1705.08292) — [[Adam]], [[Stochastic Gradient Descent]]
 - Loshchilov & Hutter (2019). *Decoupled Weight Decay Regularization*. ICLR. [arXiv:1711.05101](https://arxiv.org/abs/1711.05101) — [[AdamW]]
 - Goyal et al. (2017). *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour*. [arXiv:1706.02677](https://arxiv.org/abs/1706.02677) — [[Learning Rate Warm-Up]], [[Batch Size]]
 
@@ -28,71 +32,46 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Ioffe & Szegedy (2015). *Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift*. ICML. [arXiv:1502.03167](https://arxiv.org/abs/1502.03167) — [[Batch Normalization]]
 - Hoffer, Hubara & Soudry (2017). *Train Longer, Generalize Better: Closing the Generalization Gap in Large Batch Training of Neural Networks*. NeurIPS. [arXiv:1705.08741](https://arxiv.org/abs/1705.08741) — [[Ghost Batch Normalization]]
 - Santurkar, Tsipras, Ilyas & Madry (2018). *How Does Batch Normalization Help Optimization?* NeurIPS. [arXiv:1805.11604](https://arxiv.org/abs/1805.11604) — [[Batch Normalization]], [[Internal Covariate Shift]]
-- Bjorck, Gomes, Selman & Weinberger (2018). *Understanding Batch Normalization*. NeurIPS. [arXiv:1806.02375](https://arxiv.org/abs/1806.02375) — [[Batch Normalization]]
-- Luo, Wang, Shao & Peng (2019). *Towards Understanding Regularization in Batch Normalization*. ICLR. [arXiv:1809.00846](https://arxiv.org/abs/1809.00846) — [[Batch Normalization]]
-- Yang, Pennington, Rao, Sohl-Dickstein & Schoenholz (2019). *A Mean Field Theory of Batch Normalization*. ICLR. [arXiv:1902.08129](https://arxiv.org/abs/1902.08129) — [[Batch Normalization]]
-- Li & Arora (2019). *An Exponential Learning Rate Schedule for Deep Learning*. ICLR 2020. [arXiv:1910.07454](https://arxiv.org/abs/1910.07454) — [[Batch Normalization]]
-- Teye, Azizpour & Smith (2018). *Bayesian Uncertainty Estimation for Batch Normalized Deep Networks*. ICML. [arXiv:1802.06455](https://arxiv.org/abs/1802.06455) — [[Batch Normalization]]
 - Salimans & Kingma (2016). *Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks*. NeurIPS. [arXiv:1602.07868](https://arxiv.org/abs/1602.07868) — [[Normalization Layer]]
 - Ba, Kiros & Hinton (2016). *Layer Normalization*. [arXiv:1607.06450](https://arxiv.org/abs/1607.06450) — [[Layer Normalization]]
 - Ulyanov, Vedaldi & Lempitsky (2016). *Instance Normalization: The Missing Ingredient for Fast Stylization*. [arXiv:1607.08022](https://arxiv.org/abs/1607.08022) — [[Instance Normalization]]
 - Wu & He (2018). *Group Normalization*. ECCV. [arXiv:1803.08494](https://arxiv.org/abs/1803.08494) — [[Group Normalization]]
-- Lubana, Dick & Tanaka (2021). *Beyond BatchNorm: Towards a Unified Understanding of Normalization in Deep Learning*. NeurIPS. [arXiv:2106.05956](https://arxiv.org/abs/2106.05956) — [[Normalization Layer]]
 
 ## Residual Networks
 - He, Zhang, Ren & Sun (2016). *Deep Residual Learning for Image Recognition*. CVPR. [arXiv:1512.03385](https://arxiv.org/abs/1512.03385) — [[Residual Connection]]
 - He, Zhang, Ren & Sun (2016). *Identity Mappings in Deep Residual Networks*. ECCV. [arXiv:1603.05027](https://arxiv.org/abs/1603.05027) — [[Residual Connection]]
-- Zagoruyko & Komodakis (2016). *Wide Residual Networks*. BMVC. [arXiv:1605.07146](https://arxiv.org/abs/1605.07146) — [[Residual Connection]]
 - Veit, Wilber & Belongie (2016). *Residual Networks Behave Like Ensembles of Relatively Shallow Networks*. NeurIPS. [arXiv:1605.06431](https://arxiv.org/abs/1605.06431) — [[Residual Network as Ensemble]]
 - Balduzzi, Frean, Leary, Lewis, Ma & McWilliams (2017). *The Shattered Gradients Problem: If ResNets Are the Answer, Then What Is the Question?* ICML. [arXiv:1702.08591](https://arxiv.org/abs/1702.08591) — [[Shattered Gradients]]
-- Orhan & Pitkow (2018). *Skip Connections Eliminate Singularities*. ICLR. [arXiv:1701.09175](https://arxiv.org/abs/1701.09175) — [[Residual Connection]]
-- Li, Xu, Taylor, Studer & Goldstein (2018). *Visualizing the Loss Landscape of Neural Nets*. NeurIPS. [arXiv:1712.09913](https://arxiv.org/abs/1712.09913) — [[Residual Connection]]
 
 ## Transformers
 - Sennrich, Haddow & Birch (2016). *Neural Machine Translation of Rare Words with Subword Units*. ACL. [arXiv:1508.07909](https://arxiv.org/abs/1508.07909) — [[Tokenization]]
 - Vaswani, Shazeer, Parmar, Uszkoreit, Jones, Gomez, Kaiser & Polosukhin (2017). *Attention Is All You Need*. NeurIPS. [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) — [[Transformer]], [[Self-Attention]], [[Multi-Head Self-Attention]], [[Positional Encoding]], [[Spatial Frequency]]
 - Shaw, Uszkoreit & Vaswani (2018). *Self-Attention with Relative Position Representations*. NAACL. [arXiv:1803.02155](https://arxiv.org/abs/1803.02155) — [[Positional Encoding]]
-- Wang, Shang, Lioma, Jiang, Yang, Liu & Simonsen (2021). *On Position Embeddings in BERT*. ICLR. [OpenReview](https://openreview.net/forum?id=onxoVA9FxMw) — [[Positional Encoding]]
 - Xiong et al. (2020). *On Layer Normalization in the Transformer Architecture*. ICML. [arXiv:2002.04745](https://arxiv.org/abs/2002.04745) — [[Transformer Layer]], [[Learning Rate Warm-Up]]
-- Liu, Liu, Gao, Chen & Han (2020). *Understanding the Difficulty of Training Transformers*. EMNLP. [arXiv:2004.08249](https://arxiv.org/abs/2004.08249) — [[Transformer]]
-- Huang, Perez, Ba & Volkovs (2020). *Improving Transformer Optimization Through Better Initialization*. ICML. [PMLR 119](https://proceedings.mlr.press/v119/huang20f.html) — [[Transformer]]
-- Shen, Yao, Gholami, Mahoney & Keutzer (2020). *PowerNorm: Rethinking Batch Normalization in Transformers*. ICML. [arXiv:2003.07845](https://arxiv.org/abs/2003.07845) — [[Transformer]]
 - Devlin, Chang, Lee & Toutanova (2019). *BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding*. NAACL. [arXiv:1810.04805](https://arxiv.org/abs/1810.04805) — [[Transformer Encoder]]
 - Brown et al. (2020). *Language Models are Few-Shot Learners*. NeurIPS. [arXiv:2005.14165](https://arxiv.org/abs/2005.14165) — [[Autoregressive Language Model]], [[Transformer Decoder]]
-- Vijayakumar et al. (2016). *Diverse Beam Search: Decoding Diverse Solutions from Neural Sequence Models*. [arXiv:1610.02424](https://arxiv.org/abs/1610.02424) — [[Beam Search]]
-- Kulikov, Miller, Cho & Weston (2019). *Importance of Search and Evaluation Strategies in Neural Dialogue Modeling*. INLG. [arXiv:1811.00907](https://arxiv.org/abs/1811.00907) — [[Beam Search]]
 - Fan, Lewis & Dauphin (2018). *Hierarchical Neural Story Generation*. ACL. [arXiv:1805.04833](https://arxiv.org/abs/1805.04833) — [[Top-K Sampling]]
 - Holtzman, Buys, Du, Forbes & Choi (2020). *The Curious Case of Neural Text Degeneration*. ICLR. [arXiv:1904.09751](https://arxiv.org/abs/1904.09751) — [[Nucleus Sampling]], [[Decoding (Language Model)]]
 - Child, Gray, Radford & Sutskever (2019). *Generating Long Sequences with Sparse Transformers*. [arXiv:1904.10509](https://arxiv.org/abs/1904.10509) — [[Sparse Attention]]
-- Beltagy, Peters & Cohan (2020). *Longformer: The Long-Document Transformer*. [arXiv:2004.05150](https://arxiv.org/abs/2004.05150) — [[Sparse Attention]]
 - Zaheer et al. (2020). *Big Bird: Transformers for Longer Sequences*. NeurIPS. [arXiv:2007.14062](https://arxiv.org/abs/2007.14062) — [[Sparse Attention]]
-- Sun, Shrivastava, Singh & Gupta (2017). *Revisiting Unreasonable Effectiveness of Data in Deep Learning Era* (JFT-300M). ICCV. [arXiv:1707.02968](https://arxiv.org/abs/1707.02968) — [[Vision Transformer]]
 - Dosovitskiy et al. (2021). *An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale*. ICLR. [arXiv:2010.11929](https://arxiv.org/abs/2010.11929) — [[Vision Transformer]]
 - Liu et al. (2021). *Swin Transformer: Hierarchical Vision Transformer using Shifted Windows*. ICCV. [arXiv:2103.14030](https://arxiv.org/abs/2103.14030) — [[Vision Transformer]]
 - Radford et al. (2021). *Learning Transferable Visual Models From Natural Language Supervision*. ICML. [arXiv:2103.00020](https://arxiv.org/abs/2103.00020) — [[Contrastive Language-Image Pre-Training]]
-- Schuhmann et al. (2021). *LAION-400M: Open Dataset of CLIP-Filtered 400 Million Image-Text Pairs*. [arXiv:2111.02114](https://arxiv.org/abs/2111.02114) — [[Vision Transformer]]
 - Ramesh et al. (2022). *Hierarchical Text-Conditional Image Generation with CLIP Latents*. [arXiv:2204.06125](https://arxiv.org/abs/2204.06125) — [[Contrastive Language-Image Pre-Training]]
 
 ## Graph Neural Networks
 - Whitney (1932). *Congruent Graphs and the Connectivity of Graphs*. American Journal of Mathematics 54(1). — [[Line Graph]]
 - Bruna, Zaremba, Szlam & LeCun (2014). *Spectral Networks and Locally Connected Networks on Graphs*. ICLR. [arXiv:1312.6203](https://arxiv.org/abs/1312.6203) — [[Spectral Graph Convolution]]
-- Henaff, Bruna & LeCun (2015). *Deep Convolutional Networks on Graph-Structured Data*. [arXiv:1506.05163](https://arxiv.org/abs/1506.05163) — [[Spectral Graph Convolution]]
 - Defferrard, Bresson & Vandergheynst (2016). *Convolutional Neural Networks on Graphs with Fast Localized Spectral Filtering* (ChebNet). NeurIPS. [arXiv:1606.09375](https://arxiv.org/abs/1606.09375) — [[Spectral Graph Convolution]]
 - Kipf & Welling (2017). *Semi-Supervised Classification with Graph Convolutional Networks*. ICLR. [arXiv:1609.02907](https://arxiv.org/abs/1609.02907) — [[Graph Convolutional Network]], [[Neighborhood Aggregation (Graph Neural Network)]], [[Spectral Graph Convolution]]
 - Gilmer, Schoenholz, Riley, Vinyals & Dahl (2017). *Neural Message Passing for Quantum Chemistry*. ICML. [arXiv:1704.01212](https://arxiv.org/abs/1704.01212) — [[Graph Neural Network]]
 - Hamilton, Ying & Leskovec (2017). *Inductive Representation Learning on Large Graphs* (GraphSAGE). NeurIPS. [arXiv:1706.02216](https://arxiv.org/abs/1706.02216) — [[Neighborhood Sampling]]
 - Karypis & Kumar (1998). *A Fast and High Quality Multilevel Scheme for Partitioning Irregular Graphs* (METIS). SIAM Journal on Scientific Computing 20(1). — [[Graph Partitioning]]
-- Chiang, Liu, Si, Li, Bengio & Hsieh (2019). *Cluster-GCN: An Efficient Algorithm for Training Deep and Large Graph Convolutional Networks*. KDD. [arXiv:1905.07953](https://arxiv.org/abs/1905.07953) — [[Graph Partitioning]]
 - Veličković, Cucurull, Casanova, Romero, Liò & Bengio (2018). *Graph Attention Networks*. ICLR. [arXiv:1710.10903](https://arxiv.org/abs/1710.10903) — [[Graph Attention Network]]
-- Brody, Alon & Yahav (2022). *How Attentive are Graph Attention Networks?* (GATv2). ICLR. [arXiv:2105.14491](https://arxiv.org/abs/2105.14491) — [[Graph Attention Network]]
 - Xu, Hu, Leskovec & Jegelka (2019). *How Powerful are Graph Neural Networks?* (GIN). ICLR. [arXiv:1810.00826](https://arxiv.org/abs/1810.00826) — [[Graph Convolutional Network]], [[Neighborhood Aggregation (Graph Neural Network)]], [[Graph Neural Network]]
 - Li, Han & Wu (2018). *Deeper Insights into Graph Convolutional Networks for Semi-Supervised Learning*. AAAI. [arXiv:1801.07606](https://arxiv.org/abs/1801.07606) — [[Oversmoothing]]
-- Xu, Li, Tian, Sonobe, Kawarabayashi & Jegelka (2018). *Representation Learning on Graphs with Jumping Knowledge Networks*. ICML. [arXiv:1806.03536](https://arxiv.org/abs/1806.03536) — [[Oversmoothing]]
 - Alon & Yahav (2021). *On the Bottleneck of Graph Neural Networks and its Practical Implications*. ICLR. [arXiv:2006.05205](https://arxiv.org/abs/2006.05205) — [[Oversquashing]]
 - Topping, Di Giovanni, Chamberlain, Dong & Bronstein (2022). *Understanding Over-Squashing and Bottlenecks on Graphs via Curvature*. ICLR. [arXiv:2111.14522](https://arxiv.org/abs/2111.14522) — [[Oversquashing]]
-- Zhang & Meng (2019). *GResNet: Graph Residual Network for Reviving Deep GNNs from Suspended Animation*. [arXiv:1909.05729](https://arxiv.org/abs/1909.05729) — [[Graph Neural Network]]
-- Li, Müller, Thabet & Ghanem (2019). *DeepGCNs: Can GCNs Go as Deep as CNNs?* ICCV. [arXiv:1904.03751](https://arxiv.org/abs/1904.03751) — [[Graph Neural Network]], [[Residual Connection]]
-- Li, Müller, Ghanem & Koltun (2021). *Training Graph Neural Networks with 1000 Layers*. ICML. [arXiv:2106.07476](https://arxiv.org/abs/2106.07476) — [[Graph Neural Network]]
 
 ## Generalization and Capacity
 - Vapnik & Chervonenkis (1971). *On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities*. Theory of Probability & Its Applications. [doi:10.1137/1116025](https://doi.org/10.1137/1116025) — [[VC Dimension]]
@@ -109,14 +88,12 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Long, Shelhamer & Darrell (2015). *Fully Convolutional Networks for Semantic Segmentation*. CVPR. [arXiv:1411.4038](https://arxiv.org/abs/1411.4038) — [[Transposed Convolution]]
 - Tompson, Goroshin, Jain, LeCun & Bregler (2015). *Efficient Object Localization Using Convolutional Networks*. CVPR. [arXiv:1411.4280](https://arxiv.org/abs/1411.4280) — [[Spatial Dropout]]
 - Yu & Koltun (2016). *Multi-Scale Context Aggregation by Dilated Convolutions*. ICLR. [arXiv:1511.07122](https://arxiv.org/abs/1511.07122) — [[Dilated Convolution]]
-- Chen, Papandreou, Kokkinos, Murphy & Yuille (2018). *DeepLab: Semantic Image Segmentation with Deep Convolutional Nets, Atrous Convolution, and Fully Connected CRFs*. TPAMI. [arXiv:1606.00915](https://arxiv.org/abs/1606.00915) — [[Dilated Convolution]]
 - Odena, Dumoulin & Olah (2016). *Deconvolution and Checkerboard Artifacts*. Distill. [doi:10.23915/distill.00003](https://doi.org/10.23915/distill.00003) — [[Transposed Convolution]]
 - DeVries & Taylor (2017). *Improved Regularization of Convolutional Neural Networks with Cutout*. [arXiv:1708.04552](https://arxiv.org/abs/1708.04552) — [[Cutout]]
 - Erhan, Bengio, Courville & Vincent (2009). *Visualizing Higher-Layer Features of a Deep Network*. Univ. Montréal Tech. Report 1341. — [[Feature Visualization]]
 - Zeiler & Fergus (2014). *Visualizing and Understanding Convolutional Networks*. ECCV. [arXiv:1311.2901](https://arxiv.org/abs/1311.2901) — [[Feature Visualization]]
 - Mahendran & Vedaldi (2015). *Understanding Deep Image Representations by Inverting Them*. CVPR. [arXiv:1412.0035](https://arxiv.org/abs/1412.0035) — [[Feature Visualization]]
 - Bau, Zhou, Khosla, Oliva & Torralba (2017). *Network Dissection: Quantifying Interpretability of Deep Visual Representations*. CVPR. [arXiv:1704.05796](https://arxiv.org/abs/1704.05796) — [[Network Dissection]]
-- Qin, Yu, Liu & Wang (2018). *How Convolutional Neural Networks See the World — A Survey of Convolutional Neural Network Visualization Methods*. Mathematical Foundations of Computing. [arXiv:1804.11191](https://arxiv.org/abs/1804.11191) — [[Feature Visualization]]
 
 ## Generative Adversarial Networks
 - Goodfellow et al. (2014). *Generative Adversarial Nets*. NeurIPS. [arXiv:1406.2661](https://arxiv.org/abs/1406.2661) — [[Generative Adversarial Network]]
@@ -146,7 +123,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Carlier, Galichon & Santambrogio (2010). *From Knothe's Transport to Brenier's Map and a Continuation Method for Optimal Transport*. SIAM Journal on Mathematical Analysis 41(6). [arXiv:0810.4153](https://arxiv.org/abs/0810.4153) — [[Knothe-Rosenblatt Rearrangement]]
 - Rezende & Mohamed (2015). *Variational Inference with Normalizing Flows*. ICML. [arXiv:1505.05770](https://arxiv.org/abs/1505.05770) — [[Normalizing Flow]]
 - Papamakarios, Nalisnick, Rezende, Mohamed & Lakshminarayanan (2021). *Normalizing Flows for Probabilistic Modeling and Inference*. JMLR. [arXiv:1912.02762](https://arxiv.org/abs/1912.02762) — [[Normalizing Flow]]
-- Kobyzev, Prince & Brubaker (2020). *Normalizing Flows: An Introduction and Review of Current Methods*. TPAMI. [arXiv:1908.09257](https://arxiv.org/abs/1908.09257) — [[Normalizing Flow]]
 - Dinh, Krueger & Bengio (2015). *NICE: Non-linear Independent Components Estimation*. ICLR Workshop. [arXiv:1410.8516](https://arxiv.org/abs/1410.8516) — [[Coupling Flow]]
 - Dinh, Sohl-Dickstein & Bengio (2017). *Density Estimation Using Real NVP*. ICLR. [arXiv:1605.08803](https://arxiv.org/abs/1605.08803) — [[Coupling Flow]], [[Multi-Scale Flow]]
 - Kingma & Dhariwal (2018). *Glow: Generative Flow with Invertible 1x1 Convolutions*. NeurIPS. [arXiv:1807.03039](https://arxiv.org/abs/1807.03039) — [[Glow]], [[Linear Flow]]
@@ -162,22 +138,14 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Chen, Rubanova, Bettencourt & Duvenaud (2018). *Neural Ordinary Differential Equations*. NeurIPS. [arXiv:1806.07366](https://arxiv.org/abs/1806.07366) — [[Continuous Normalizing Flow]]
 - Grathwohl, Chen, Bettencourt, Sutskever & Duvenaud (2019). *FFJORD: Free-form Continuous Dynamics for Scalable Reversible Generative Models*. ICLR. [arXiv:1810.01367](https://arxiv.org/abs/1810.01367) — [[Continuous Normalizing Flow]]
 - Dupont, Doucet & Teh (2019). *Augmented Neural ODEs*. NeurIPS. [arXiv:1904.01681](https://arxiv.org/abs/1904.01681) — [[Continuous Normalizing Flow]], [[Normalizing Flow Expressivity]]
-- Jaini, Selby & Yu (2019). *Sum-of-Squares Polynomial Flow*. ICML. [arXiv:1905.02325](https://arxiv.org/abs/1905.02325) — [[Normalizing Flow Expressivity]]
 - Teshima, Ishikawa, Tojo, Oono, Ikeda & Sugiyama (2020). *Coupling-based Invertible Neural Networks Are Universal Diffeomorphism Approximators*. NeurIPS. [arXiv:2006.11469](https://arxiv.org/abs/2006.11469) — [[Normalizing Flow Expressivity]], [[Coupling Flow]]
-- Kong & Chaudhuri (2020). *The Expressive Power of a Class of Normalizing Flow Models*. AISTATS. [arXiv:2006.00392](https://arxiv.org/abs/2006.00392) — [[Normalizing Flow Expressivity]]
 - Koehler, Mehta & Risteski (2021). *Representational Aspects of Depth and Conditioning in Normalizing Flows*. ICML. [arXiv:2010.01155](https://arxiv.org/abs/2010.01155) — [[Normalizing Flow Expressivity]], [[Coupling Flow]]
-- Cornish, Caterini, Deligiannidis & Doucet (2020). *Relaxing Bijectivity Constraints with Continuously Indexed Normalising Flows*. ICML. [arXiv:1909.13833](https://arxiv.org/abs/1909.13833) — [[Normalizing Flow Expressivity]]
-- Behrmann, Vicol, Wang, Grosse & Jacobsen (2021). *Understanding and Mitigating Exploding Inverses in Invertible Neural Networks*. AISTATS. [arXiv:2006.09347](https://arxiv.org/abs/2006.09347) — [[Normalizing Flow Expressivity]]
 - Theis, van den Oord & Bethge (2016). *A Note on the Evaluation of Generative Models*. ICLR. [arXiv:1511.01844](https://arxiv.org/abs/1511.01844) — [[Dequantization]]
-- Grover, Dhar & Ermon (2018). *Flow-GAN: Combining Maximum Likelihood and Adversarial Learning in Generative Models*. AAAI. [arXiv:1705.08868](https://arxiv.org/abs/1705.08868) — [[Normalizing Flow]]
 - Brehmer & Cranmer (2020). *Flows for Simultaneous Manifold Learning and Density Estimation*. NeurIPS. [arXiv:2003.13913](https://arxiv.org/abs/2003.13913) — [[Normalizing Flow]] (injective/manifold flows)
 - Loaiza-Ganem, Ross, Cresswell & Caterini (2022). *Diagnosing and Fixing Manifold Overfitting in Deep Generative Models*. TMLR. [arXiv:2204.07172](https://arxiv.org/abs/2204.07172) — [[Manifold Overfitting]], [[Maximum Likelihood Loss Optimality and Failure Modes]], [[Normalizing Flow]], [[Mutually Singular Measures]]
 - Müller, McWilliams, Rousselle, Gross & Novák (2019). *Neural Importance Sampling*. ACM TOG. [arXiv:1808.03856](https://arxiv.org/abs/1808.03856) — [[Elementwise Flow]]
 - Liu, Gong & Liu (2023). *Flow Straight and Fast: Learning to Generate and Transfer Data with Rectified Flow*. ICLR. [arXiv:2209.03003](https://arxiv.org/abs/2209.03003) — [[Normalizing Flow]], [[Flow Matching]]
 - Albergo & Vanden-Eijnden (2023). *Building Normalizing Flows with Stochastic Interpolants*. ICLR. [arXiv:2209.15571](https://arxiv.org/abs/2209.15571) — [[Flow Matching]]
-- Esser et al. (2024). *Scaling Rectified Flow Transformers for High-Resolution Image Synthesis* (Stable Diffusion 3). ICML. [arXiv:2403.03206](https://arxiv.org/abs/2403.03206) — [[Flow Matching]], [[Continuous Normalizing Flow]], [[Normalizing Flow Expressivity]]
-- Zhai et al. (2024). *Normalizing Flows are Capable Generative Models* (TarFlow). [arXiv:2412.06329](https://arxiv.org/abs/2412.06329) — [[Normalizing Flow Expressivity]]
-- Gu et al. (2025). *STARFlow: Scaling Latent Normalizing Flows for High-Resolution Image Synthesis*. [arXiv:2506.06276](https://arxiv.org/abs/2506.06276) — [[Normalizing Flow Expressivity]]
 
 ## Variational Autoencoders
 - Blei, Kucukelbir & McAuliffe (2017). *Variational Inference: A Review for Statisticians*. JASA 112(518). [arXiv:1601.00670](https://arxiv.org/abs/1601.00670) — [[Variational Inference]], [[Evidence Lower Bound]]
@@ -186,10 +154,8 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Kingma & Welling (2019). *An Introduction to Variational Autoencoders*. Foundations and Trends in Machine Learning 12(4). [arXiv:1906.02691](https://arxiv.org/abs/1906.02691) — [[Variational Autoencoder]], [[Evidence Lower Bound]]
 - Burda, Grosse & Salakhutdinov (2016). *Importance Weighted Autoencoders*. ICLR. [arXiv:1509.00519](https://arxiv.org/abs/1509.00519) — [[Variational Autoencoder]]
 - Bowman, Vilnis, Vinyals, Dai, Jozefowicz & Bengio (2016). *Generating Sentences from a Continuous Space*. CoNLL. [arXiv:1511.06349](https://arxiv.org/abs/1511.06349) — [[Posterior Collapse]]
-- Razavi, van den Oord, Poole & Vinyals (2019). *Preventing Posterior Collapse with delta-VAEs*. ICLR. [arXiv:1901.03416](https://arxiv.org/abs/1901.03416) — [[Posterior Collapse]]
 - Lucas, Tucker, Grosse & Norouzi (2019). *Don't Blame the ELBO! A Linear VAE Perspective on Posterior Collapse*. NeurIPS. [arXiv:1911.02469](https://arxiv.org/abs/1911.02469) — [[Posterior Collapse]]
 - van den Oord, Vinyals & Kavukcuoglu (2017). *Neural Discrete Representation Learning*. NeurIPS. [arXiv:1711.00937](https://arxiv.org/abs/1711.00937) — [[Posterior Collapse]]
-- Vahdat & Kautz (2020). *NVAE: A Deep Hierarchical Variational Autoencoder*. NeurIPS. [arXiv:2007.03898](https://arxiv.org/abs/2007.03898) — [[Variational Autoencoder]]
 
 ## Diffusion Models
 - Feller (1949). *On the Theory of Stochastic Processes, with Particular Reference to Applications*. Proc. First Berkeley Symposium on Mathematical Statistics and Probability. — [[Diffusion Model]]
@@ -203,18 +169,11 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Dhariwal & Nichol (2021). *Diffusion Models Beat GANs on Image Synthesis*. NeurIPS. [arXiv:2105.05233](https://arxiv.org/abs/2105.05233) — [[Classifier Guidance]]
 - Ho & Salimans (2022). *Classifier-Free Diffusion Guidance*. NeurIPS Workshop. [arXiv:2207.12598](https://arxiv.org/abs/2207.12598) — [[Classifier-Free Guidance]]
 - Ho, Saharia, Chan, Fleet, Norouzi & Salimans (2022). *Cascaded Diffusion Models for High Fidelity Image Generation*. JMLR 23. [arXiv:2106.15282](https://arxiv.org/abs/2106.15282) — [[Cascaded Diffusion Model]]
-- Vahdat, Kreis & Kautz (2021). *Score-based Generative Modeling in Latent Space*. NeurIPS. [arXiv:2106.05931](https://arxiv.org/abs/2106.05931) — [[Latent Diffusion Model]]
 - Rombach, Blattmann, Lorenz, Esser & Ommer (2022). *High-Resolution Image Synthesis with Latent Diffusion Models*. CVPR. [arXiv:2112.10752](https://arxiv.org/abs/2112.10752) — [[Latent Diffusion Model]]
-- Zhang, Rao & Agrawala (2023). *Adding Conditional Control to Text-to-Image Diffusion Models*. ICCV. [arXiv:2302.05543](https://arxiv.org/abs/2302.05543) — [[Diffusion Model]]
 - Karras, Aittala, Aila & Laine (2022). *Elucidating the Design Space of Diffusion-Based Generative Models*. NeurIPS. [arXiv:2206.00364](https://arxiv.org/abs/2206.00364) — [[Probability Flow ODE]]
-- Gao, Song, Poole, Wu & Kingma (2021). *Learning Energy-Based Models by Diffusion Recovery Likelihood*. ICLR. [arXiv:2012.08125](https://arxiv.org/abs/2012.08125) — [[Diffusion Model]]
-- Dockhorn, Vahdat & Kreis (2022). *Score-Based Generative Modeling with Critically-Damped Langevin Diffusion*. ICLR. [arXiv:2112.07068](https://arxiv.org/abs/2112.07068) — [[Diffusion Model]]
-- Salimans & Ho (2022). *Progressive Distillation for Fast Sampling of Diffusion Models*. ICLR. [arXiv:2202.00512](https://arxiv.org/abs/2202.00512) — [[Diffusion Model]]
-- Xiao, Kreis & Vahdat (2022). *Tackling the Generative Learning Trilemma with Denoising Diffusion GANs*. ICLR. [arXiv:2112.07804](https://arxiv.org/abs/2112.07804) — [[Diffusion Model]]
 - Song, Dhariwal, Chen & Sutskever (2023). *Consistency Models*. ICML. [arXiv:2303.01469](https://arxiv.org/abs/2303.01469) — [[Diffusion Model]]
 - Lipman, Chen, Ben-Hamu, Nickel & Le (2023). *Flow Matching for Generative Modeling*. ICLR. [arXiv:2210.02747](https://arxiv.org/abs/2210.02747) — [[Diffusion Model]], [[Normalizing Flow]], [[Flow Matching]]
 - Rissanen, Heinonen & Solin (2023). *Generative Modelling with Inverse Heat Dissipation*. ICLR. [arXiv:2206.13397](https://arxiv.org/abs/2206.13397) — [[Diffusion Model]]
-- Bansal et al. (2023). *Cold Diffusion: Inverting Arbitrary Image Transforms Without Noise*. NeurIPS. [arXiv:2208.09392](https://arxiv.org/abs/2208.09392) — [[Diffusion Model]]
 
 ## Manifold Hypothesis and Intrinsic Dimension
 - Sard (1942). *The Measure of the Critical Values of Differentiable Maps*. Bulletin of the AMS 48(12). [doi:10.1090/S0002-9904-1942-07811-6](https://doi.org/10.1090/S0002-9904-1942-07811-6) — [[Manifold Hypothesis]]
@@ -225,7 +184,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Bengio, Courville & Vincent (2013). *Representation Learning: A Review and New Perspectives*. TPAMI 35(8). [arXiv:1206.5538](https://arxiv.org/abs/1206.5538) — [[Manifold Hypothesis]]
 - Fefferman, Mitter & Narayanan (2016). *Testing the Manifold Hypothesis*. Journal of the AMS 29(4). [arXiv:1310.0425](https://arxiv.org/abs/1310.0425) — [[Manifold Hypothesis]]
 - Pope, Zhu, Abdelkader, Goldblum & Goldstein (2021). *The Intrinsic Dimension of Images and Its Impact on Learning*. ICLR. [arXiv:2104.08894](https://arxiv.org/abs/2104.08894) — [[Intrinsic Dimension]], [[Manifold Hypothesis]]
-- Brown, Caterini, Ross, Cresswell & Loaiza-Ganem (2023). *Verifying the Union of Manifolds Hypothesis for Image Data*. ICLR. [arXiv:2207.02862](https://arxiv.org/abs/2207.02862) — [[Intrinsic Dimension]], [[Manifold Hypothesis]]
 - Song & Ermon (2019). *Generative Modeling by Estimating Gradients of the Data Distribution*. NeurIPS. [arXiv:1907.05600](https://arxiv.org/abs/1907.05600) — [[Manifold Hypothesis]], [[Diffusion Model]]
 - Loaiza-Ganem, Ross, Cresswell & Caterini (2022). *Diagnosing and Fixing Manifold Overfitting in Deep Generative Models*. TMLR. [arXiv:2204.07172](https://arxiv.org/abs/2204.07172) — [[Manifold Overfitting]]
 
@@ -246,7 +204,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Wood, Perunovic & Lee (2009). *Positive Self-Statements: Power for Some, Peril for Others*. Psychological Science 20(7). — [[Ironic Process Theory]], [[Self-Talk]]
 - Koo, Algoe, Wilson & Gilbert (2008). *It's a Wonderful Life: Mentally Subtracting Positive Events Improves People's Affective States*. Journal of Personality and Social Psychology 95(5). — [[Hedonic Adaptation]]
 - David, Cotet, Matu, Mogoase & Stefan (2018). *50 Years of Rational-Emotive and Cognitive-Behavioral Therapy: A Systematic Review and Meta-Analysis*. Journal of Clinical Psychology 74(3). — [[Rational Emotive Behavior Therapy]]
-- Zeidan et al. (2011). *Brain Mechanisms Supporting the Modulation of Pain by Mindfulness Meditation*. Journal of Neuroscience 31(14). [doi:10.1523/JNEUROSCI.5791-10.2011](https://doi.org/10.1523/JNEUROSCI.5791-10.2011) — [[Non-Attachment]]
 - Ordóñez, Schweitzer, Galinsky & Bazerman (2009). *Goals Gone Wild: The Systematic Side Effects of Overprescribing Goal Setting*. Academy of Management Perspectives 23(1). — [[Goal-Setting Theory]]
 - Sarasvathy (2001). *Causation and Effectuation: Toward a Theoretical Shift from Economic Inevitability to Entrepreneurial Contingency*. Academy of Management Review 26(2). — [[Effectuation]]
 - Read, Song & Smit (2009). *A Meta-Analytic Review of Effectuation and Venture Performance*. Journal of Business Venturing 24(6). — [[Effectuation]]
@@ -285,7 +242,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Felitti et al. (1998). *Relationship of Childhood Abuse and Household Dysfunction to Many of the Leading Causes of Death in Adults: The Adverse Childhood Experiences (ACE) Study*. American Journal of Preventive Medicine 14(4). [doi:10.1016/S0749-3797(98)00017-8](https://doi.org/10.1016/S0749-3797(98)00017-8) — [[Teleology (Adlerian Psychology)]], [[Adverse Childhood Experiences]]
 - Bonanno (2004). *Loss, Trauma, and Human Resilience*. American Psychologist 59(1). [doi:10.1037/0003-066X.59.1.20](https://doi.org/10.1037/0003-066X.59.1.20) — [[Teleology (Adlerian Psychology)]]
 - Ehlers & Clark (2000). *A Cognitive Model of Posttraumatic Stress Disorder*. Behaviour Research and Therapy 38(4). [doi:10.1016/S0005-7967(99)00123-0](https://doi.org/10.1016/S0005-7967(99)00123-0) — [[Teleology (Adlerian Psychology)]]
-- Tamir (2009). *What Do People Want to Feel and Why? Pleasure and Utility in Emotion Regulation*. Current Directions in Psychological Science 18(2). — [[Teleology (Adlerian Psychology)]]
 - Vukasović & Bratko (2015). *Heritability of Personality: A Meta-Analysis of Behavior Genetic Studies*. Psychological Bulletin 141(4). [doi:10.1037/bul0000017](https://doi.org/10.1037/bul0000017) — [[Lifestyle (Adlerian Psychology)]]
 - Roberts, Walton & Viechtbauer (2006). *Patterns of Mean-Level Change in Personality Traits Across the Life Course*. Psychological Bulletin 132(1). — [[Lifestyle (Adlerian Psychology)]]
 - Roberts et al. (2017). *A Systematic Review of Personality Trait Change Through Intervention*. Psychological Bulletin 143(2). [doi:10.1037/bul0000088](https://doi.org/10.1037/bul0000088) — [[Lifestyle (Adlerian Psychology)]]
@@ -312,7 +268,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Reeve (2009). *Why Teachers Adopt a Controlling Motivating Style Toward Students and How They Can Become More Autonomy Supportive*. Educational Psychologist 44(3). — [[Respect (Adlerian Psychology)]]
 - Roseth, Johnson & Johnson (2008). *Promoting Early Adolescents' Achievement and Peer Relationships: The Effects of Cooperative, Competitive, and Individualistic Goal Structures*. Psychological Bulletin 134(2). — [[Adlerian Education]]
 - Gershoff & Grogan-Kaylor (2016). *Spanking and Child Outcomes: Old Controversies and New Meta-Analyses*. Journal of Family Psychology 30(4). [doi:10.1037/fam0000191](https://doi.org/10.1037/fam0000191) — [[Adlerian Education]]
-- Segrin, Woszidlo, Givertz, Bauer & Murphy (2012). *The Association Between Overparenting, Parent-Child Communication, and Entitlement and Adaptive Traits in Adult Children*. Family Relations 61(2). — [[Self-Reliance (Adlerian Psychology)]]
 - Schiffrin et al. (2014). *Helping or Hovering? The Effects of Helicopter Parenting on College Students' Well-Being*. Journal of Child and Family Studies 23(3). — [[Self-Reliance (Adlerian Psychology)]]
 - Davis (1983). *Measuring Individual Differences in Empathy: Evidence for a Multidimensional Approach*. Journal of Personality and Social Psychology 44(1). — [[Empathy (Adlerian Psychology)]]
 - Singer & Klimecki (2014). *Empathy and Compassion*. Current Biology 24(18). [doi:10.1016/j.cub.2014.06.054](https://doi.org/10.1016/j.cub.2014.06.054) — [[Empathy (Adlerian Psychology)]]
@@ -322,7 +277,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Conway & Pleydell-Pearce (2000). *The Construction of Autobiographical Memories in the Self-Memory System*. Psychological Review 107(2). [doi:10.1037/0033-295X.107.2.261](https://doi.org/10.1037/0033-295X.107.2.261) — [[Teleology (Adlerian Psychology)]]
 - Sternberg (1986). *A Triangular Theory of Love*. Psychological Review 93(2). — [[Love]]
 - Knee (1998). *Implicit Theories of Relationships: Assessment and Prediction of Romantic Relationship Initiation, Coping, and Longevity*. Journal of Personality and Social Psychology 74(2). — [[Love]]
-- Regan, Lakhanpal & Anguiano (2012). *Relationship Outcomes in Indian-American Love-Based and Arranged Marriages*. Psychological Reports 110(3). — [[Love]]
 - Popper (1963). *Conjectures and Refutations*. Routledge. — [[Adlerian Psychology]] (falsifiability critique of Adler)
 
 ## Stoic Psychology and Cognitive-Behavioural Therapy
@@ -352,17 +306,23 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Shariff et al. (2014). *Free Will and Punishment: A Mechanistic View of Human Nature Reduces Retribution*. Psychological Science 25(8). — [[Philosophical Empathy]]
 - Wood, Perunovic & Lee (2009). *Positive Self-Statements: Power for Some, Peril for Others*. Psychological Science 20(7). — [[Autosuggestion]]
 
+## Numerical Linear Algebra
+- Trefethen & Bau (1997). *Numerical Linear Algebra*, Lecture 23. SIAM. — [[Cholesky Decomposition]], [[Multivariate Normal Sampling (Cholesky Factorization)]]
+- Golub & Van Loan (2013). *Matrix Computations* (4th ed.). Johns Hopkins University Press. — eigenvalue algorithms, perturbation theory, functions of matrices
+
 ## Monte Carlo and Asymptotic Statistics
 - Casella & Berger (2002). *Statistical Inference* (2nd ed.), Theorem 2.1.8. Duxbury. — [[Random Variable Transformation]]
 - Knight (2000). *Mathematical Statistics*. Chapman & Hall/CRC. — [[Slutsky's Theorem]]
+- Johnson, Kotz & Balakrishnan (1994). *Continuous Univariate Distributions*, Vol. 1 (2nd ed.), Ch. 13. Wiley. — [[Truncated Normal Distribution]]
+- Azzalini (1985). *A Class of Distributions Which Includes the Normal Ones*. Scandinavian Journal of Statistics 12(2), 171–178. — [[Skew-Normal Distribution]]
 - Hoeffding (1963). *Probability Inequalities for Sums of Bounded Random Variables*. JASA 58(301). — [[Hoeffding's Inequality]]
 - Owen (2013). *Monte Carlo Theory, Methods and Examples*. [artowen.su.domains/mc](https://artowen.su.domains/mc/) — [[Simple Monte Carlo]], [[Monte Carlo Confidence Interval]], [[Infinite Moments in Monte Carlo]], [[Pseudorandom Number Generator]], [[Standard Uniform Distribution]], [[Non-Uniform Random Variate Generation]], [[Inverse Transform Sampling]], [[Rejection Sampling]], [[QQ Transformation]], [[Squeeze Function (Rejection Sampling)]], [[Adaptive Rejection Sampling]], [[Gumbel-Max Trick]], [[Array Sampling Method]], [[One-Liner (Random Variate Generation)]], [[Common Random Numbers]], [[Sequential Inversion]], [[Copula]], [[Copula-Marginal Sampling]], [[Multivariate Normal Sampling (Cholesky Factorization)]], [[Multivariate Normal Distribution Conditional Distribution]]
-- Trefethen & Bau (1997). *Numerical Linear Algebra*, Lecture 23. SIAM. — [[Cholesky Decomposition]], [[Multivariate Normal Sampling (Cholesky Factorization)]]
 - Sklar (1959). *Fonctions de répartition à n dimensions et leurs marges*. Publications de l'Institut de Statistique de l'Université de Paris 8. — [[Sklar's Theorem]], [[Copula]]
 - Nelsen (2006). *An Introduction to Copulas* (2nd ed.). Springer. [doi:10.1007/0-387-28678-0](https://doi.org/10.1007/0-387-28678-0) — [[Copula]], [[Copula-Marginal Sampling]]
 - Hall (1992). *The Bootstrap and Edgeworth Expansion*. Springer. — [[Monte Carlo Confidence Interval]] (coverage error $1 - \alpha + O(n^{-1})$)
 
 ## Fourier Analysis and Image Processing
+- Gonzalez & Woods (2018). *Digital Image Processing* (4th ed.). Pearson. — standard image-processing text
 - Torralba, Isola & Freeman (2024). *Foundations of Computer Vision*, Ch. 16: Fourier Analysis. MIT Press. [visionbook.mit.edu](https://visionbook.mit.edu/image_processing_fourier.html) — [[Discrete Fourier Transform]], [[Fourier Transform]], [[Transfer Function (Signal Processing)]]
 - Fourier (1822). *Théorie analytique de la chaleur*. Firmin Didot. — [[Fourier Series]], [[Heat Equation]], [[Separation of Variables]]
 - Dirichlet (1829). *Sur la convergence des séries trigonométriques qui servent à représenter une fonction arbitraire entre des limites données*. Journal für die reine und angewandte Mathematik 4. — [[Fourier Series Pointwise Convergence Theorem]], [[Dirichlet Kernel]]
@@ -380,6 +340,9 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Torralba, Isola & Freeman (2024). *Foundations of Computer Vision*, Ch. 18: Image Derivatives. MIT Press. [visionbook.mit.edu](https://visionbook.mit.edu/derivatives.html) — [[Discrete Image Derivative]], [[Gaussian Derivative]], [[Image Gradient]], [[Laplacian Filter]], [[Retinex Algorithm]]
 - Roberts (1963). *Machine Perception of Three-Dimensional Solids*. PhD thesis, MIT. — [[Roberts Cross Operator]]
 - Marr & Hildreth (1980). *Theory of Edge Detection*. Proc. R. Soc. Lond. B 207(1167). [doi:10.1098/rspb.1980.0020](https://doi.org/10.1098/rspb.1980.0020) — [[Laplacian Filter]]
+- Canny (1986). *A Computational Approach to Edge Detection*. IEEE TPAMI 8(6). — optimal edge detector
+- Burt & Adelson (1983). *The Laplacian Pyramid as a Compact Image Code*. IEEE Trans. Communications 31(4). — image pyramids
+- Mallat (1989). *A Theory for Multiresolution Signal Decomposition: The Wavelet Representation*. IEEE TPAMI 11(7). — wavelets, multiresolution analysis
 - Freeman & Adelson (1991). *The Design and Use of Steerable Filters*. IEEE TPAMI 13(9). [doi:10.1109/34.93808](https://doi.org/10.1109/34.93808) — [[Image Gradient]]
 - Lowe (2004). *Distinctive Image Features from Scale-Invariant Keypoints*. IJCV 60(2). [doi:10.1023/B:VISI.0000029664.99615.94](https://doi.org/10.1023/B:VISI.0000029664.99615.94) — [[Image Gradient]] (SIFT)
 - Dalal & Triggs (2005). *Histograms of Oriented Gradients for Human Detection*. CVPR. [doi:10.1109/CVPR.2005.177](https://doi.org/10.1109/CVPR.2005.177) — [[Image Gradient]] (HOG)
@@ -389,6 +352,28 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Torralba, Isola & Freeman (2024). *Foundations of Computer Vision*, Ch. 19: Temporal Filters. MIT Press. [visionbook.mit.edu](https://visionbook.mit.edu/temporal_filters_v2.html) — [[Brightness Constancy Assumption]], [[Fourier Transform of Moving Image]], [[Spatio-Temporal Filter]], [[Causal Filter]], [[Infinite Impulse Response Filter]], [[Bounded-Input Bounded-Output Stability]], [[Spatio-Temporal Gaussian Filter]]
 - Horn & Schunck (1981). *Determining Optical Flow*. Artificial Intelligence 17(1–3). [doi:10.1016/0004-3702(81)90024-2](https://doi.org/10.1016/0004-3702(81)90024-2) — [[Brightness Constancy Assumption]]
 - Adelson & Bergen (1985). *Spatiotemporal Energy Models for the Perception of Motion*. JOSA A 2(2). [doi:10.1364/JOSAA.2.000284](https://doi.org/10.1364/JOSAA.2.000284) — [[Fourier Transform of Moving Image]], [[Spatio-Temporal Filter]]
+
+## Computer Graphics
+- Marschner & Shirley (2021). *Fundamentals of Computer Graphics* (5th ed.). CRC Press. — [[Rendering]]
+- Glassner (1995). *Principles of Digital Image Synthesis*. Morgan Kaufmann. — [[Rendering]] (image formation and physically based rendering)
+
+## Computer Vision
+- Szeliski (2022). *Computer Vision: Algorithms and Applications* (2nd ed.). Springer. [szeliski.org/Book](https://szeliski.org/Book/) — [[Computer Vision]], [[Computer Vision Problem-Solving Approaches]], [[Three-Part Algorithm Validation]]
+- Marr (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. Freeman. — [[Marr's Levels of Analysis]]
+- Moravec (1988). *Mind Children: The Future of Robot and Human Intelligence*. Harvard University Press. — [[Moravec's Paradox]]
+- Poggio, Torre & Koch (1985). *Computational Vision and Regularization Theory*. Nature 317(6035). — [[Inverse Problem]] (vision as regularized ill-posed problems)
+- Geman & Geman (1984). *Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images*. IEEE TPAMI 6(6). — [[Inverse Problem]] (MRF/MAP formulation, Gibbs sampler)
+- Hartley & Zisserman (2004). *Multiple View Geometry in Computer Vision* (2nd ed.). Cambridge University Press. — [[Computer Vision]] (standard geometric-vision text)
+- Forsyth & Ponce (2011). *Computer Vision: A Modern Approach* (2nd ed.). Pearson. — standard vision text
+- Palmer (1999). *Vision Science: Photons to Phenomenology*. MIT Press. — [[Vision]] (human perception text)
+- Goodale & Milner (1992). *Separate Visual Pathways for Perception and Action*. Trends in Neurosciences 15(1). — [[Vision Eye Pathway]]
+- Fischler & Elschlager (1973). *The Representation and Matching of Pictorial Structures*. IEEE Trans. Computers C-22(1). — pictorial structures (parts-based models)
+- Turk & Pentland (1991). *Eigenfaces for Recognition*. Journal of Cognitive Neuroscience 3(1). — [[Principal Component Analysis]] (eigenfaces)
+- Triggs, McLauchlan, Hartley & Fitzgibbon (2000). *Bundle Adjustment — A Modern Synthesis*. In *Vision Algorithms: Theory and Practice*, LNCS 1883. Springer. — bundle adjustment
+- Boykov, Veksler & Zabih (2001). *Fast Approximate Energy Minimization via Graph Cuts*. IEEE TPAMI 23(11). — graph-cut MRF optimization
+- Debevec & Malik (1997). *Recovering High Dynamic Range Radiance Maps from Photographs*. SIGGRAPH. — HDR, computational photography
+- Barron & Malik (2015). *Shape, Illumination, and Reflectance from Shading*. IEEE TPAMI 37(8). — [[Intrinsic Image Decomposition]] (inverse rendering with priors)
+- Lowe. *The Computer Vision Industry* (list of commercial vision applications; possibly unmaintained). [cs.ubc.ca/~lowe/vision.html](https://www.cs.ubc.ca/~lowe/vision.html) — [[Computer Vision]]
 
 ## Spectral Theory of Differential Operators
 - Courant & Hilbert (1953). *Methods of Mathematical Physics*, Vol. I. Interscience. — [[Eigenfunction]], [[Dirichlet Energy]], [[Robin Eigenvalue Problem on an Interval]] (min–max principle, eigenvalue bracketing)
@@ -406,6 +391,7 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 ## Set Theory and Measure Theory Foundations
 - Stanford Encyclopedia of Philosophy, *Set Theory* and its supplement *Zermelo-Fraenkel Set Theory (ZF)*. [plato.stanford.edu/entries/set-theory](https://plato.stanford.edu/entries/set-theory/) — [[Axiom of Infinity]]
 - Folland (1999). *Real Analysis: Modern Techniques and Their Applications*, 2nd ed. Wiley. — [[Limit Superior and Limit Inferior of Sets]], [[Axiom of Choice]], [[Zorn's Lemma]], [[Well-Ordered Set]], [[Set of Countable Ordinals]], [[Cardinality of the Continuum]], [[Unordered Sum]], [[Equivalent Metrics]], [[Sigma-Field]], [[Borel Sigma-Algebra]], [[Product Sigma-Algebra]], [[Measure (Measure Theory)]], [[Outer Measure]], [[Carathéodory's Theorem]], [[Carathéodory Extension Theorem]], [[Lebesgue-Stieltjes Measure]], [[Lebesgue Measure]], [[Cantor Set]]
+- Durrett (2019). *Probability: Theory and Examples* (5th ed.), §4.1. Cambridge University Press. [PDF](https://services.math.duke.edu/~rtd/PTE/PTE5_011119.pdf) — [[Conditional Jensen's Inequality]] (measure-theoretic conditional expectation; read after Folland's measure theory)
 - Vitali (1905). *Sul problema della misura dei gruppi di punti di una retta*. Bologna: Tip. Gamberini e Parmeggiani. — [[Vitali Set]]
 - Banach & Tarski (1924). *Sur la décomposition des ensembles de points en parties respectivement congruentes*. Fundamenta Mathematicae 6, 244–277. — [[Banach-Tarski Paradox]]
 - Carathéodory (1914). *Über das lineare Maß von Punktmengen – eine Verallgemeinerung des Längenbegriffs*. Nachrichten der Gesellschaft der Wissenschaften zu Göttingen. — [[Carathéodory Measurable Set]], [[Carathéodory's Theorem]]
@@ -417,7 +403,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 
 ## Real Analysis
 - Rudin (1976). *Principles of Mathematical Analysis*, 3rd ed., Ch. 7: Sequences and Series of Functions. McGraw-Hill. — [[Sequence of Function Uniform Convergence]], [[Arzelà-Ascoli Theorem]], [[Stone-Weierstrass Theorem]], [[Space of Bounded Continuous Functions]]
-- de Oliveira (2012). *Some Simplifications in the Presentations of Complex Power Series and Unordered Sums*. [arXiv:1207.1472](https://arxiv.org/abs/1207.1472) — [[Regrouping (Series)]]
 - Cunningham (1967). *Taking Limits Under the Integral Sign*. Mathematics Magazine 40(4), 179–186. — [[Dominated Convergence Theorem]]
 - Kestelman (1970). *Riemann Integration of Limit Functions*. American Mathematical Monthly 77(2), 182–187. — [[Dominated Convergence Theorem]]
 - Stone (1948). *The Generalized Weierstrass Approximation Theorem*. Mathematics Magazine 21(4), 167–184. — [[Stone-Weierstrass Theorem]]
@@ -472,13 +457,11 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 ### Image Formation, Microscopy and Resolution
 - Rosenthal & Henderson (2003). *Optimal Determination of Particle Orientation, Absolute Hand, and Contrast Loss in Single-Particle Electron Cryomicroscopy*. J. Mol. Biol. 333:721–742. [DOI](https://doi.org/10.1016/j.jmb.2003.07.013) — [[Rosenthal–Henderson Relation]], [[Handedness Ambiguity]], [[Fourier Shell Correlation]]
 - Nakane et al. (2020). *Single-Particle Cryo-EM at Atomic Resolution*. Nature 587:152–156. [Link](https://www.nature.com/articles/s41586-020-2829-0) — [[Motion Correction]], [[Resolution (Cryo-EM)]]
-- *Devitrification Reduces Beam-Induced Movement in Cryo-EM* (2021). IUCrJ. [Link](https://journals.iucr.org/m/issues/2021/02/00/pw5016/index.html) — [[Beam-Induced Motion]], [[Open Problems in Cryo-EM]]
 
 ### Micrograph Processing, Particle Picking and 2D Analysis
 - Zhao, Shkolnisky & Singer (2016). *Fast Steerable Principal Component Analysis*. IEEE Trans. Computational Imaging 2(1). [DOI](https://doi.org/10.1109/TCI.2016.2514700) — $O(nL^3 + L^4)$ steerable PCA in a Fourier–Bessel basis. [[Steerable PCA]]
 - *Artificial Intelligence in Cryo-EM Protein Particle Picking: Recent Advances and Remaining Challenges* (2025). Briefings in Bioinformatics 26(1). [Link](https://academic.oup.com/bib/article/26/1/bbaf011/7958312) — [[Particle Picking]], [[Open Problems in Cryo-EM]]
 - *Structure from Noise: Confirmation Bias in Particle Picking in Structural Biology* (2025). [arXiv:2507.03951](https://arxiv.org/abs/2507.03951) — [[Einstein from Noise]], [[Open Problems in Cryo-EM]]
-- *High-Resolution Cryo-EM Structures of Small Protein–Ligand Complexes near the Theoretical Size Limit* (2026). Nature Communications. [Link](https://www.nature.com/articles/s41467-026-71934-7) — [[Particle Picking]], [[Open Problems in Cryo-EM]]
 
 ### Reconstruction, Pose Estimation and Preferred Orientation
 - Singer (2011). *Angular Synchronization by Eigenvectors and Semidefinite Programming*. Applied and Computational Harmonic Analysis 30(1):20–36. [arXiv:0905.3174](https://arxiv.org/abs/0905.3174) — [[Rotation Synchronization]]
@@ -487,7 +470,6 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Punjani, Rubinstein, Fleet & Brubaker (2017). *cryoSPARC: Algorithms for Rapid Unsupervised Cryo-EM Structure Determination*. Nature Methods 14(3). [Link](https://www.nature.com/articles/nmeth.4169) — SGD ab initio and branch-and-bound refinement. [[Ab Initio Reconstruction]], [[Iterative Refinement (Cryo-EM)]]
 - Toader, Brubaker & Lederman (2025). *Efficient High-Resolution Refinement in Cryo-EM with Stochastic Gradient Descent*. Acta Cryst. D. [arXiv:2311.16100](https://arxiv.org/abs/2311.16100) — conditioning and preconditioned SGD. [[Iterative Refinement (Cryo-EM)]]
 - Naydenova & Russo (2017). *Measuring the Effects of Particle Orientation to Improve the Efficiency of Electron Cryomicroscopy*. Nature Communications. [Link](https://www.nature.com/articles/s41467-017-00782-3) — [[Preferred Orientation]]
-- *Overcoming the Preferred-Orientation Problem in Cryo-EM with Self-Supervised Deep Learning* (spIsoNet, 2024). Nature Methods. [Link](https://www.nature.com/articles/s41592-024-02505-1) — [[Preferred Orientation]], [[Open Problems in Cryo-EM]]
 
 ### Cryo-Electron Tomography
 - Radermacher (1988). *Three-Dimensional Reconstruction of Single Particles from Random and Nonrandom Tilt Series*. J. Electron Microsc. Tech. 9:359–394. [DOI](https://onlinelibrary.wiley.com/doi/10.1002/jemt.1060090405) — [[Missing Wedge]]
@@ -498,11 +480,9 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Katsevich, Katsevich & Singer (2015). *Covariance Matrix Estimation for the Cryo-EM Heterogeneity Problem*. SIAM J. Imaging Sci. 8(1):126–185. — [[Cryo-EM Covariance Estimation]]
 - Andén, Katsevich & Singer (2015). *Covariance Estimation Using Conjugate Gradient for 3D Classification in Cryo-EM*. ISBI. [arXiv:1412.0985](https://arxiv.org/abs/1412.0985) — [[Cryo-EM Covariance Estimation]]
 - Andén & Singer (2018). *Structural Variability from Noisy Tomographic Projections*. SIAM J. Imaging Sci. [DOI](https://doi.org/10.1137/17M1153509) — [[Cryo-EM Covariance Estimation]]
-- *Recovery of Conformational Continuum from Single-Particle Cryo-EM Images: Optimization of ManifoldEM Informed by Ground Truth* (2022). IEEE TCI. [DOI](https://doi.org/10.1109/tci.2022.3174801) — [[Open Problems in Cryo-EM]]
 - Chen & Ludtke (2021). *Deep Learning-Based Mixed-Dimensional Gaussian Mixture Model for Characterizing Variability in Cryo-EM*. Nature Methods. [Link](https://www.nature.com/articles/s41592-021-01220-5) — [[Cryo-EM Volume Representations]]
 - Zhong, Bepler, Berger & Davis (2021). *CryoDRGN: Reconstruction of Heterogeneous Cryo-EM Structures Using Neural Networks*. Nature Methods 18:176–185. [Link](https://www.nature.com/articles/s41592-020-01049-4) — [[Neural Heterogeneous Reconstruction]]
 - Schwab, Kimanius, Burt, Dendooven & Scheres (2024). *DynaMight: Estimating Molecular Motions with Improved Reconstruction from Cryo-EM Images*. Nature Methods. [Link](https://www.nature.com/articles/s41592-024-02377-5) — [[Cryo-EM Volume Representations]], [[Open Problems in Cryo-EM]]
-- Rangan, Feathers et al. (2024). *CryoDRGN-ET: Deep Reconstructing Generative Networks for Visualizing Dynamic Biomolecules Inside Cells*. Nature Methods 21:1537–1545. [Link](https://www.nature.com/articles/s41592-024-02340-4) — [[Neural Heterogeneous Reconstruction]]
 - Jeon et al. (2024). *CryoBench: Diverse and Challenging Datasets for the Heterogeneity Problem in Cryo-EM*. NeurIPS Datasets & Benchmarks. [arXiv:2408.05526](https://arxiv.org/abs/2408.05526) — [[Open Problems in Cryo-EM]]
 - Dingeldein et al. (2025). *Amortized Template Matching of Molecular Conformations from Cryoelectron Microscopy Images Using Simulation-Based Inference*. PNAS 122(23). [DOI](https://www.pnas.org/doi/10.1073/pnas.2420158122) — [[Open Problems in Cryo-EM]]
 

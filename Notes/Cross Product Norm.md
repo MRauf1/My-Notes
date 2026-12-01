@@ -7,13 +7,13 @@ tags:
 # Definition
 
 > [!info] Definition 1 ([[Cross Product]] [[Norm]])[^1]
-> For [[Vector]] $\mathbf{v}, \mathbf{w} \in \mathbb{R}^n$, the norm of their cross product is
+> For [[Vector]] $\mathbf{v}, \mathbf{w} \in \mathbb{R}^3$, the norm of their cross product is
 > $$
 > \begin{align}
-> ||\mathbf{v} \times \mathbf{w}|| = ||\mathbf{v}|| \cdot ||\mathbf{w}|| \cdot sin(\mathcal{v})
+> \|\mathbf{v} \times \mathbf{w}\| = \|\mathbf{v}\|\, \|\mathbf{w}\| \sin\theta
 > \end{align}
 > $$
-> where $0 \leq \mathcal{v} \leq \pi$ is the smaller of the two [[Angle]] from $\mathbf{v}$ to $\mathbf{w}$.
+> where $0 \leq \theta \leq \pi$ is the smaller of the two [[Angle]] from $\mathbf{v}$ to $\mathbf{w}$.
 
 [[Norm]] of the cross product is the [[Area]] of the [[Parallelogram]] determined by the two vectors.
 

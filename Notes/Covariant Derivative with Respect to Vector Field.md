@@ -10,7 +10,7 @@ tags:
 > For a [[Vector Field]] $W$, its covariant derivative with respect to the [[Vector Field]] $V$ is the [[Vector Field]]
 > $$
 > \begin{align}
-> \nabla_V W = \sum V[w_i] U_i
+> \nabla_V W = \sum_i V[w_i]\, U_i
 > \end{align}
 > $$
 > whose value at each [[Point]] $\mathbf{p}$ is $\nabla_{V(\mathbf{p})} W$.

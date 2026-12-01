@@ -10,7 +10,7 @@ tags:
 > For real-valued [[Smooth Function]] $f, g$, it is
 > $$
 > \begin{align}
-> d(fg) = df \cdot g + f \cdot dg
+> d(fg) = g\, df + f\, dg
 > \end{align}
 > $$
 

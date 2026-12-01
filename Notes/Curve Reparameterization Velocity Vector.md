@@ -10,7 +10,7 @@ tags:
 > If $\beta$ is the reparameterization of $\alpha$ by $h$, then
 > $$
 > \begin{align}
-> \beta'(s) = \frac{dh}{ds}(s) \cdot \alpha'(h(s))
+> \beta'(s) = \frac{dh}{ds}(s)\, \alpha'(h(s))
 > \end{align}
 > $$
 

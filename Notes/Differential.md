@@ -22,13 +22,13 @@ In 2D, differential $df$ represents the amount the [[Tangent Line]] changes when
 > If $f: \mathbb{R}^n \rightarrow \mathbb{R}$ is a [[Real-Valued Function]] [[Smooth Function]] on $\mathbb{R}^n$, the differential of $f$ is the [[1-Form]] such that
 > $$
 > \begin{align}
-> df(\mathbf{v}_{\mathbf{p}}) = \nabla_{\mathbf{v}} f(\mathbf{p})
+> df(\mathbf{v}_{\mathbf{p}}) = \mathbf{v}_{\mathbf{p}}[f]
 > \end{align}
 > $$
 > for all [[Tangent Vector]] $\mathbf{v}_{\mathbf{p}}$.
 
 > [!info] Definition 3 (Differential as a [[1-Form]] Alternate Notation)
-> If $\phi$ is a [[1-Form]] on $\mathbb{R}^n$, then $\phi(\mathbf{v}_\mathbf{p}) = \sum_{i} f_i dx_i (\mathbf{v}_\mathbf{p})$, where $f_i = \phi(U_i(\mathbf{p}))$. In particular, $f_i$ are the [[Euclidean Coordinate Function]] of $\phi$.
+> If $\phi$ is a [[1-Form]] on $\mathbb{R}^n$, then $\phi = \sum_{i} f_i\, dx_i$, where $f_i(\mathbf{p}) = \phi(U_i(\mathbf{p}))$. In particular, $f_i$ are the [[Euclidean Coordinate Function]] of $\phi$.
 
 It represents an infinitesimal change in the function's value.
 

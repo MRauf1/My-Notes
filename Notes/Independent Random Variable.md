@@ -36,6 +36,7 @@ so $f(x_1, x_2) = f_1(x_1) f_2(x_2)$: learning $X_1$ tells nothing about the dis
 
 ## [[Conditional Probability]]
 - If $X_1, X_2$ are independent, then $f_{X_1 | X_2}(x_1 | X_2 = x_2) = \frac{f(x_1, x_2)}{f_{X_2}(x_2)} = f_{X_1}(x_1)$
+- Set version: $X_1, X_2$ are independent if and only if $P(X_1 \in A | X_2 \in B) = P(X_1 \in A)$ for all sets $A$ and all $B$ with $P(X_2 \in B) > 0$. Conditioning on any event about $X_2$ leaves the distribution of $X_1$ unchanged. This is the rectangle condition of [[Independent Random Variable Equivalent Conditions]] divided by $P(X_2 \in B)$.
 
 [^1]: [Bayesian Statistical Methods](zotero://open-pdf/library/items/ELV3M9SP?page=26)
 [^2]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=133)

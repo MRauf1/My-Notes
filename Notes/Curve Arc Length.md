@@ -10,7 +10,7 @@ tags:
 > Given a [[Smooth Curve]] $\alpha$, the arc length from $t = a$ to $t = b$ is
 > $$
 > \begin{align}
-> \int_a^b ||\alpha'(t)|| dt
+> \int_a^b \|\alpha'(t)\| dt
 > \end{align}
 > $$
 

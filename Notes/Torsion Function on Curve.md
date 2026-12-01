@@ -6,7 +6,7 @@ tags:
 
 # Definition
 
-> [!info] Definition 1 ([[Curvature]] [[Function]] on [[Curve]])[^1]
+> [!info] Definition 1 ([[Torsion]] [[Function]] on [[Curve]])[^1]
 > Given a [[Curve]] $\beta: I \rightarrow \mathbb{R}^3$, the torsion function on $\beta$ is $\tau: I \rightarrow \mathbb{R}$ such that
 > $$
 > \begin{align}

@@ -7,11 +7,11 @@ tags:
 # Definition
 
 > [!info] Definition 1 ([[Covariant Derivative]] Product Rule)[^1]
-> For [[Tangent Vector]] $\mathbf{v}$, [[Vector Field]] $Y, Z$, and $a, b \in \mathbb{R}$, [[Smooth Function]] $f$,
+> For [[Tangent Vector]] $\mathbf{v} \in T_{\mathbf{p}}(\mathbb{R}^n)$, [[Vector Field]] $Y, Z$, and [[Smooth Function]] $f$,
 > $$
 > \begin{align}
-> \nabla_v (fY) &= \mathbf{v}[f] \cdot Y(\mathbf{p}) + f(\mathbf{p}) \cdot \nabla_v Y \\
-> \mathbf{v}[Y \cdot Z] &= \nabla_v Y \cdot Z(\mathbf{p}) + Y(\mathbf{p}) \cdot \nabla_v Z
+> \nabla_{\mathbf{v}} (fY) &= \mathbf{v}[f]\, Y(\mathbf{p}) + f(\mathbf{p})\, \nabla_{\mathbf{v}} Y \\
+> \mathbf{v}[Y \cdot Z] &= \nabla_{\mathbf{v}} Y \cdot Z(\mathbf{p}) + Y(\mathbf{p}) \cdot \nabla_{\mathbf{v}} Z
 > \end{align}
 > $$
 

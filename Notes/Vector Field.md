@@ -7,11 +7,11 @@ tags:
 # Definition
 
 > [!info] Definition 1 ([[Vector]] Field)[^1]
-> Vector field $V$ on $\mathbb{R}^n$ is a [[Function]] $V: \mathbb{R}^n \rightarrow T_{\mathbf{p}}(\mathbb{R}^n)$ that assigns to each [[Point]] $\mathbf{p} \in \mathbb{R}^n$ a [[Tangent Vector]] $V(\mathbf{p}) = \mathbf{v}_{\mathbf{p}}$ to $\mathbb{R}^n$ at $\mathbf{p}$.
+> Vector field $V$ on $\mathbb{R}^n$ is a [[Function]] $V$ that assigns to each [[Point]] $\mathbf{p} \in \mathbb{R}^n$ a [[Tangent Vector]] $V(\mathbf{p}) \in T_{\mathbf{p}}(\mathbb{R}^n)$ to $\mathbb{R}^n$ at $\mathbf{p}$.
 > There are $n$ uniquely determined [[Real-Valued Function]] $v_1, \dots, v_n$ on $\mathbb{R}^n$ such that
 > $$
 > \begin{align}
-> V(\mathbf{p}) = (v_1 U_1 + \dots + v_n U_n)(\mathbf{p}) = (\sum_i v_i U_i)(\mathbf{p})
+> V = v_1 U_1 + \dots + v_n U_n = \sum_i v_i U_i
 > \end{align}
 > $$
 > where $U_i$ are the [[Standard Unit Vector Field]]. The functions $v_1, \dots, v_n$ are the [[Euclidean Coordinate Function]] of $V$.

@@ -10,7 +10,7 @@ tags:
 > Let $\alpha$ be a [[Smooth Curve]] in $\mathbb{R}^n$ with $\alpha = (\alpha_1, \dots, \alpha_n)$. For each number $t \in I$, the velocity vector of $\alpha$ at $t$ is the [[Tangent Vector]] at the [[Point]] $\alpha(t) \in \mathbb{R}^n$ that is
 > $$
 > \begin{align}
-> \alpha'(t) = [\alpha_1'(t), \dots, \alpha_n'(t)]_{\alpha(t)}
+> \alpha'(t) = \left(\frac{d\alpha_1}{dt}(t), \dots, \frac{d\alpha_n}{dt}(t)\right)_{\alpha(t)}
 > \end{align}
 > $$
 

@@ -7,7 +7,7 @@ tags:
 # Definition
 
 > [!info] Definition 1 (1-Form)[^1]
-> A 1-form on $\mathbb{R}^n$ is a [[Real-Valued Function]] $\phi: T_{\mathbf{p}}(\mathbb{R}^n) \rightarrow \mathbb{R}$ such that $\phi$ is [[Linear Map|linear]] at each [[Point]]
+> A 1-form on $\mathbb{R}^n$ is a [[Real-Valued Function]] $\phi$ on the set of all [[Tangent Vector|tangent vectors]] to $\mathbb{R}^n$ such that $\phi$ is [[Linear Map|linear]] on each [[Tangent Space]] $T_{\mathbf{p}}(\mathbb{R}^n)$
 > $$
 > \begin{align}
 > \phi(a \mathbf{v}_{\mathbf{p}} + b \mathbf{w}_{\mathbf{p}}) = a \phi(\mathbf{v}_{\mathbf{p}}) + b \phi(\mathbf{w}_{\mathbf{p}})

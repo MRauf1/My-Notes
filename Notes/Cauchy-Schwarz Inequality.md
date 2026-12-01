@@ -16,7 +16,17 @@ tags:
 
 The above is an equality if and only if one [[Vector]] is a [[Multiple]] of the other [[Vector]] (they are [[Collinear]]) — **any** scalar multiple, positive or negative, suffices, since the left side is an absolute value. This is weaker than the equality condition for the [[Triangle Inequality]], which additionally requires the multiple to be nonnegative (the vectors must point in the *same* direction).
 
-> [!info] Definition 2 (Equality)
+> [!info] Definition 2 (Cauchy-Schwarz Inequality for Sums)[^2]
+> For any [[Real Number|real numbers]] $a_1, \dots, a_n$ and $b_1, \dots, b_n$,
+> $$
+> \begin{align}
+> \left( \sum_{i=1}^{n} a_i b_i \right)^2 \leq \left( \sum_{i=1}^{n} a_i^2 \right) \left( \sum_{i=1}^{n} b_i^2 \right)
+> \end{align}
+> $$
+
+This is Definition 1 squared, with $\mathbf{v} = (a_1, \dots, a_n)$ and $\mathbf{w} = (b_1, \dots, b_n)$, so equality holds iff the sequences are proportional: $(a_i)$ is a scalar multiple of $(b_i)$ or vice versa.
+
+> [!info] Definition 3 (Equality)
 > For [[Vector]] $\mathbf{v}, \mathbf{w} \in \mathbb{R}^n$,
 > $$
 > \begin{align}
@@ -27,7 +37,7 @@ The above is an equality if and only if one [[Vector]] is a [[Multiple]] of the 
 
 Both of the above are generalized using [[Inner Product]].
 
-> [!info] Definition 3 (Cauchy-Schwarz Inequality in an Inner Product Space)[^2]
+> [!info] Definition 4 (Cauchy-Schwarz Inequality in an Inner Product Space)[^2]
 > Let $V$ be an [[Inner Product Space]] with induced norm $\lVert u \rVert = \sqrt{\langle u, u \rangle}$. Then for all $u, v \in V$,
 > $$
 > \begin{align}

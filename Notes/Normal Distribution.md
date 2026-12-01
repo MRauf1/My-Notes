@@ -22,6 +22,7 @@ tags:
 # Types
 - [[Multivariate Normal Distribution]] and [[Bivariate Normal Distribution]].
 - [[Contaminated Normal Distribution]], a normal mixture with occasional outliers.
+- [[Truncated Normal Distribution]], a normal conditioned on an interval.
 
 # Properties
 ## Basic Statistical Properties

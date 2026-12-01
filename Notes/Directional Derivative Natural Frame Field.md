@@ -10,7 +10,7 @@ tags:
 > Applying the directional derivative on the [[Standard Unit Vector Field]] $U_i$, we get the [[Function]]
 > $$
 > \begin{align}
-> \nabla_{U_i(\mathbf{p})} f(\mathbf{p}) = \frac{\partial f}{\partial x_i}(\mathbf{p})
+> U_i[f] = \frac{\partial f}{\partial x_i}, \quad \text{i.e. } U_i(\mathbf{p})[f] = \frac{\partial f}{\partial x_i}(\mathbf{p})
 > \end{align}
 > $$
 

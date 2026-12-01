@@ -345,7 +345,8 @@ flowchart TD
     n_exponential_function --> n_tractability
     class n_computability locked;
     class n_g_del_s_incompleteness_theorem,n_tractability L0;
-    class n_polynomial_function,n_exponential_function L2;
+    class n_polynomial_function L2;
+    class n_exponential_function L3;
     class n_polynomial_function,n_exponential_function,n_g_del_s_incompleteness_theorem,n_computability,n_tractability internal-link;
 ```
 
@@ -392,8 +393,8 @@ flowchart TD
     class n_circuit_satisfiability_problem planned;
     class n_big_o,n_computability_classes,n_exp,n_np,n_co_np,n_p,n_np_complete locked;
     class n_tractability L0;
-    class n_exponential_function,n_polynomial_function L2;
-    class n_truth_table L3;
+    class n_polynomial_function L2;
+    class n_exponential_function,n_truth_table L3;
     class n_big_o,n_exponential_function,n_polynomial_function,n_tractability,n_truth_table,n_computability_classes,n_exp,n_np,n_co_np,n_p,n_np_complete internal-link;
 ```
 

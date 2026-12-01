@@ -8,7 +8,7 @@ tags:
 > [!info] Isometric Parameterization[^1]
 > A parameterization $f$ (of a curve or surface) is isometric if it introduces no stretching from the domain into $\mathbb{R}^3$:
 > $$\begin{align}
-> |df(X)| = |X| \quad \text{for all tangent vectors } X,
+> \|df(X)\| = \|X\| \quad \text{for all tangent vectors } X,
 > \end{align}$$
 > equivalently $df(X) \cdot df(Y) = \langle X, Y\rangle$, i.e. the [[Induced Metric]] equals the flat metric of the domain.
 

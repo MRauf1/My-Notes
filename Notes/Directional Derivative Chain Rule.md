@@ -7,9 +7,9 @@ tags:
 # Definition
 
 > [!info] Definition 1 ([[Directional Derivative]] [[Derivative Chain Rule]])
->Let $f, g$ be [[Real-Valued Function]] [[Smooth Function]] on $\mathbb{R}^n$ and $\mathbf{v}_{\mathbf{p}} \in T_{\mathbf{p}(\mathbb{R}^n)}$ a [[Tangent Vector]]. Then
+>Let $g$ be a [[Real-Valued Function]] [[Smooth Function]] on $\mathbb{R}^n$, $h: \mathbb{R} \rightarrow \mathbb{R}$ a [[Smooth Function]], and $\mathbf{v}_{\mathbf{p}} \in T_{\mathbf{p}}(\mathbb{R}^n)$ a [[Tangent Vector]]. Then
 > $$
 > \begin{align}
-> \nabla_{\mathbf{v}} (f(g(\mathbf{p})) = f'(g(\mathbf{p})) \cdot \nabla_{\mathbf{v}} g(\mathbf{p})
+> \mathbf{v}_{\mathbf{p}}[h(g)] = h'(g(\mathbf{p}))\, \mathbf{v}_{\mathbf{p}}[g]
 > \end{align}
 > $$

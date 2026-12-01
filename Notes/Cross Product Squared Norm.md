@@ -7,11 +7,11 @@ tags:
 # Definition
 
 > [!info] Definition 1 ([[Cross Product]] Squared [[Norm]])[^1]
-> For [[Vector]] $\mathbf{v}, \mathbf{w} \in \mathbb{R}^n$, the squared norm of their cross product is
+> For [[Vector]] $\mathbf{v}, \mathbf{w} \in \mathbb{R}^3$, the squared norm of their cross product is
 > $$
 > \begin{align}
-> ||\mathbf{v} \times \mathbf{w}||^2 &= (\mathbf{v} \cdot \mathbf{v}) (\mathbf{w} \cdot \mathbf{w}) - (\mathbf{v} \cdot \mathbf{w})^2 \\
-> &= ||\mathbf{v}||^2 ||\mathbf{w}||^2 - (\mathbf{v} \cdot \mathbf{w})^2
+> \|\mathbf{v} \times \mathbf{w}\|^2 &= (\mathbf{v} \cdot \mathbf{v}) (\mathbf{w} \cdot \mathbf{w}) - (\mathbf{v} \cdot \mathbf{w})^2 \\
+> &= \|\mathbf{v}\|^2 \|\mathbf{w}\|^2 - (\mathbf{v} \cdot \mathbf{w})^2
 > \end{align}
 > $$
 

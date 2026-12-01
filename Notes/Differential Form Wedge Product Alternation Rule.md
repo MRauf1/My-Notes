@@ -10,7 +10,7 @@ tags:
 > If $\phi, \psi$ are [[1-Form]], then
 > $$
 > \begin{align}
-> \phi \land \psi = - \psi \land \phi
+> \phi \wedge \psi = - \psi \wedge \phi
 > \end{align}
 > $$
 

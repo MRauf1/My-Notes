@@ -27,7 +27,7 @@ tags:
 
 To get the marginal of $X_1$, hold $x_1$ fixed and sum or integrate out $x_2$. The name comes from a table of the joint pmf, with rows indexed by $X_1$ values and columns by $X_2$ values: the row sums, written in the margin, give the pmf of $X_1$ and the column sums give the pmf of $X_2$.
 
-Derivation: $\{X_1 \leq x_1\} = \{X_1 \leq x_1\} \cap \{-\infty < X_2 < \infty\}$, and the limit follows from the [[Continuity Theorem of Probability]]. Writing the cdf as $F_{X_1}(x_1) = \int_{-\infty}^{x_1} \left\{\int_{-\infty}^\infty f(w_1, x_2)\,dx_2\right\} dw_1$ (or the analogous sum), uniqueness of the [[Cumulative Distribution Function|cdf]] forces the braced quantity to be the pmf or pdf of $X_1$.
+Derivation: $\{X_1 \leq x_1\} = \{X_1 \leq x_1\} \cap \{-\infty < X_2 < \infty\}$, and the limit follows from the [[Continuity Theorem of Probability]]. Writing the cdf as an iterated integral with $x_2$ inside (legitimate by [[Tonelli's Theorem]], since $f \geq 0$), $F_{X_1}(x_1) = \int_{-\infty}^{x_1} \left\{\int_{-\infty}^\infty f(w_1, x_2)\,dx_2\right\} dw_1$ (or the analogous sum), uniqueness of the [[Cumulative Distribution Function|cdf]] forces the braced quantity to be the pmf or pdf of $X_1$.
 
 # Properties
 - The marginals do not determine the joint distribution in general; many joint distributions share the same marginals. If the components are [[Independent Random Variable|independent]], the joint is the product of the marginals.

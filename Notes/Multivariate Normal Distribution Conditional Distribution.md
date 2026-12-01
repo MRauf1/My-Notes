@@ -41,6 +41,7 @@ Invertibility of $\Sigma_{vv}$ is no real restriction: conditioning on $\mathbf{
 - In the bivariate case, since the conditional variance is the same for every $x$, $99\%$ of the conditional probability lies in the band $\mu_2 + \rho\frac{\sigma_2}{\sigma_1}(x - \mu_1) \pm 2.576\,\sigma_2\sqrt{1 - \rho^2}$ about the regression line; the band narrows as $\rho^2 \to 1$, so $\rho$ measures the concentration of probability about the line ([[Correlation]]).
 - Only $\Sigma_{22}$ must be invertible; with a singular $\Sigma_{22}$ the same formulas hold with the [[Pseudoinverse]] $\Sigma_{22}^+$.
 - The basis of Gaussian process regression and the Kalman filter update.
+- The point version is essential. Conditioning on a set of positive probability gives a non-normal distribution: a normal conditioned on an interval is a [[Truncated Normal Distribution]], and $X_2$ given $\{X_1 > 0\}$ for a bivariate normal is [[Skew-Normal Distribution|skew-normal]].
 
 [^1]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=220)
 [^2]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=221)

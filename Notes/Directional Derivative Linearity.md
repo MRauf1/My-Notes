@@ -10,8 +10,8 @@ tags:
 > Let $f, g$ be [[Real-Valued Function]] [[Smooth Function]] on $\mathbb{R}^n$, [[Tangent Vector]] $\mathbf{v}_{\mathbf{p}}, \mathbf{w}_{\mathbf{p}} \in T_{\mathbf{p}}(\mathbb{R}^n)$, and $a, b \in \mathbb{R}$. Then
 > $$
 > \begin{align}
-> \nabla_{a \mathbf{v} + b \mathbf{w}} f(\mathbf{p}) = a \nabla_{\mathbf{v}} f(\mathbf{p}) + b \nabla_{\mathbf{w}} f(\mathbf{p}) \\
-> \nabla_{\mathbf{v}} (af + bg)(\mathbf{p}) = a \nabla_{\mathbf{v}} f(\mathbf{p}) + b \nabla_{\mathbf{v}} g(\mathbf{p})
+> (a\mathbf{v}_{\mathbf{p}} + b\mathbf{w}_{\mathbf{p}})[f] &= a\, \mathbf{v}_{\mathbf{p}}[f] + b\, \mathbf{w}_{\mathbf{p}}[f] \\
+> \mathbf{v}_{\mathbf{p}}[af + bg] &= a\, \mathbf{v}_{\mathbf{p}}[f] + b\, \mathbf{v}_{\mathbf{p}}[g]
 > \end{align}
 > $$
 

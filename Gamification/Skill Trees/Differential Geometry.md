@@ -3,8 +3,8 @@
 
 | | L0 Discovered | L1 Recall | L2 Apply | L3 Prove ★ | L4 Wield | L5 Command |
 |---|---:|---:|---:|---:|---:|---:|
-| **At this level** | 130 | 24 | 1 | 2 | 0 | 0 |
-| **Reached (this level or higher)** | 157 | 27 | 3 | 2 | 0 | 0 |
+| **At this level** | 130 | 22 | 3 | 2 | 0 | 0 |
+| **Reached (this level or higher)** | 157 | 27 | 5 | 2 | 0 | 0 |
 
 **Next up:** [[Coordinate Function]], [[Point Addition]], [[Point Scalar Multiplication]], [[Tangent Vector]], [[Tangent Vectors Equality]]
 
@@ -12,7 +12,7 @@ Legend: dashed grey = planned (no note yet) · dark grey = locked · white L0 Di
 <!-- END STATS -->
 
 ## Function Preliminaries
-**Reached:** L1 1 · L2 0 · L3 0 · L4 0 · L5 0 (of 1 nodes)
+**Reached:** L1 1 · L2 1 · L3 0 · L4 0 · L5 0 (of 1 nodes)
 
 ```mermaid
 flowchart TD
@@ -30,13 +30,13 @@ flowchart TD
     end
     n_coordinate_function["Coordinate Function"]
     n_function --> n_coordinate_function
-    class n_coordinate_function L1;
+    class n_coordinate_function L2;
     class n_function L3;
     class n_function,n_coordinate_function internal-link;
 ```
 
 ## O'Neill Ch. 1: Calculus on Euclidean Space
-**Reached:** L1 12 · L2 2 · L3 2 · L4 0 · L5 0 (of 73 nodes)
+**Reached:** L1 12 · L2 3 · L3 2 · L4 0 · L5 0 (of 73 nodes)
 
 ```mermaid
 flowchart TD
@@ -250,10 +250,11 @@ flowchart TD
     n_regular_mapping --> n_inverse_function_theorem
     n_diffeomorphism --> n_inverse_function_theorem
     n_open_set --> n_inverse_function_theorem
+    n_open_set --> n_smooth_function
     class n_natural_frame_field,n_euclidean_coordinate_function,n_smooth_vector_field,n_tangent_vector_associated_to_function_on_line,n_directional_derivative_natural_frame_field,n_directional_derivative_vector_field_linearity,n_directional_derivative_vector_field_product_rule,n_directional_derivative_vector_field_chain_rule,n_curve_reparameterization_velocity_vector,n_1_form,n_differential,n_1_form_on_vector_field,n_1_form_on_vector_field_linearity,n_1_form_addition,n_1_form_function_multiplication,n_smooth_1_form_on_vector_field,n_differential_of_function_addition,n_differential_of_function_multiplication,n_differential_of_function_composition,n_differential_form,n_differential_form_alternation_rule,n_differential_form_wedge_product_alternation_rule,n_exterior_derivative,n_exterior_derivative_wedge_product_properties,n_exterior_derivative_linearity,n_curve_under_mapping,n_tangent_map,n_tangent_map_as_linear_transformation,n_tangent_map_velocity_vector_of_curve,n_tangent_map_on_natural_frame_field,n_regular_mapping,n_diffeomorphism,n_inverse_function_theorem locked;
     class n_dual_space,n_n_dimensional_space,n_point_addition,n_point_scalar_multiplication,n_smooth_function_addition,n_smooth_function_multiplication,n_tangent_vectors_equality,n_tangent_vectors_parallel,n_tangent_space_linear_isomorphism,n_tangent_vector_addition,n_tangent_vector_scalar_multiplication,n_tangent_space_vector_addition,n_tangent_space_vector_scalar_multiplication,n_tangent_vector_function_multiplication,n_standard_unit_vector_field,n_vector_field_addition,n_vector_field_scalar_multiplication,n_vector_field_function_multiplication,n_tangent_vector_association_to_line,n_directional_derivative_linearity,n_directional_derivative_product_rule,n_directional_derivative_chain_rule,n_directional_derivative_vector_field,n_helix,n_curve_reparameterization,n_velocity_vector_directional_derivative,n_regular_curve,n_periodic_curve,n_mapping L0;
-    class n_coordinate_function,n_euclidean_3_space,n_natural_coordinate_function,n_smooth_function,n_tangent_vector,n_tangent_space,n_vector_field,n_directional_derivative,n_curve,n_smooth_curve,n_velocity_vector_of_smooth_curve L1;
-    class n_real_vector_valued_function,n_derivative_product_rule,n_derivative_chain_rule L2;
+    class n_euclidean_3_space,n_smooth_function,n_tangent_vector,n_tangent_space,n_vector_field,n_directional_derivative,n_curve,n_smooth_curve,n_velocity_vector_of_smooth_curve L1;
+    class n_coordinate_function,n_real_vector_valued_function,n_derivative_product_rule,n_derivative_chain_rule,n_natural_coordinate_function L2;
     class n_origin,n_vector_space,n_real_valued_function,n_partial_derivative,n_vector,n_standard_basis_vector,n_derivative,n_jacobian_matrix,n_open_set,n_point,n_euclidean_n_space L3;
     class n_origin,n_vector_space,n_coordinate_function,n_real_valued_function,n_partial_derivative,n_vector,n_standard_basis_vector,n_real_vector_valued_function,n_derivative,n_derivative_product_rule,n_derivative_chain_rule,n_dual_space,n_jacobian_matrix,n_open_set,n_point,n_euclidean_n_space,n_euclidean_3_space,n_n_dimensional_space,n_point_addition,n_point_scalar_multiplication,n_natural_coordinate_function,n_smooth_function,n_smooth_function_addition,n_smooth_function_multiplication,n_tangent_vector,n_tangent_vectors_equality,n_tangent_vectors_parallel,n_tangent_space,n_tangent_space_linear_isomorphism,n_tangent_vector_addition,n_tangent_vector_scalar_multiplication,n_tangent_space_vector_addition,n_tangent_space_vector_scalar_multiplication,n_tangent_vector_function_multiplication,n_vector_field,n_standard_unit_vector_field,n_natural_frame_field,n_euclidean_coordinate_function,n_vector_field_addition,n_vector_field_scalar_multiplication,n_vector_field_function_multiplication,n_smooth_vector_field,n_tangent_vector_association_to_line,n_tangent_vector_associated_to_function_on_line,n_directional_derivative,n_directional_derivative_linearity,n_directional_derivative_product_rule,n_directional_derivative_chain_rule,n_directional_derivative_vector_field,n_directional_derivative_natural_frame_field,n_directional_derivative_vector_field_linearity,n_directional_derivative_vector_field_product_rule,n_directional_derivative_vector_field_chain_rule,n_curve,n_smooth_curve,n_helix,n_velocity_vector_of_smooth_curve,n_curve_reparameterization,n_curve_reparameterization_velocity_vector,n_velocity_vector_directional_derivative,n_regular_curve,n_periodic_curve,n_1_form,n_differential,n_1_form_on_vector_field,n_1_form_on_vector_field_linearity,n_1_form_addition,n_1_form_function_multiplication,n_smooth_1_form_on_vector_field,n_differential_of_function_addition,n_differential_of_function_multiplication,n_differential_of_function_composition,n_differential_form,n_differential_form_alternation_rule,n_differential_form_wedge_product_alternation_rule,n_exterior_derivative,n_exterior_derivative_wedge_product_properties,n_exterior_derivative_linearity,n_mapping,n_curve_under_mapping,n_tangent_map,n_tangent_map_as_linear_transformation,n_tangent_map_velocity_vector_of_curve,n_tangent_map_on_natural_frame_field,n_regular_mapping,n_diffeomorphism,n_inverse_function_theorem internal-link;
 ```
@@ -422,8 +423,9 @@ flowchart TD
     class n_1_form,n_exterior_derivative,n_attitude_matrix,n_curve_arc_length_function,n_orientation_preserving_curve_reparameterization,n_unit_speed_curve_reparameterization,n_arc_length_curve_reparameterization,n_line_curve,n_frenet_formula,n_frenet_approximation_of_curve,n_osculating_circle,n_covariant_derivative_linearity,n_covariant_derivative_product_rule,n_covariant_derivative_with_respect_to_vector_field,n_frame_field locked;
     class n_orthogonal_matrix,n_curve_reparameterization,n_regular_curve,n_kronecker_delta,n_norm_scalar_multiplication,n_norm_addition_triangle_inequality,n_cross_product_norm,n_cross_product_squared_norm,n_curve_arc_length,n_acceleration_vector_of_smooth_curve,n_constant_curve,n_parallel_vector_field_on_curve,n_torsion_function_on_curve,n_frenet_curve,n_plane_curve,n_covariant_derivative L0;
     class n_tangent_vector,n_tangent_space,n_velocity_vector_of_smooth_curve,n_vector_field,n_curve,n_directional_derivative,n_frame,n_cross_product_alternation_rule,n_cross_product_linearity,n_curve_speed,n_unit_speed_curve,n_vector_field_on_curve,n_unit_vector_field_on_curve,n_unit_tangent_vector_field_on_curve,n_curvature_vector_field_on_curve,n_curvature_function_on_curve,n_principal_normal_vector_field_on_curve,n_binormal_vector_field_on_curve,n_frenet_frame_field L1;
-    class n_norm,n_unit_vector,n_orthonormal_basis,n_taylor_series,n_gram_schmidt_algorithm,n_plane,n_arc_length,n_cross_product L2;
-    class n_cauchy_schwarz_inequality,n_orthogonal_vector,n_determinant,n_definite_riemann_integral L3;
+    class n_unit_vector,n_orthonormal_basis,n_taylor_series,n_gram_schmidt_algorithm,n_plane,n_arc_length,n_cross_product L2;
+    class n_norm,n_orthogonal_vector,n_determinant,n_definite_riemann_integral L3;
+    class n_cauchy_schwarz_inequality L4;
     class n_norm,n_cauchy_schwarz_inequality,n_orthogonal_vector,n_unit_vector,n_tangent_vector,n_orthonormal_basis,n_orthogonal_matrix,n_tangent_space,n_determinant,n_velocity_vector_of_smooth_curve,n_definite_riemann_integral,n_curve_reparameterization,n_regular_curve,n_vector_field,n_curve,n_taylor_series,n_gram_schmidt_algorithm,n_plane,n_directional_derivative,n_kronecker_delta,n_1_form,n_exterior_derivative,n_arc_length,n_norm_scalar_multiplication,n_norm_addition_triangle_inequality,n_frame,n_attitude_matrix,n_cross_product,n_cross_product_alternation_rule,n_cross_product_linearity,n_cross_product_norm,n_cross_product_squared_norm,n_curve_speed,n_unit_speed_curve,n_curve_arc_length,n_curve_arc_length_function,n_orientation_preserving_curve_reparameterization,n_unit_speed_curve_reparameterization,n_arc_length_curve_reparameterization,n_vector_field_on_curve,n_acceleration_vector_of_smooth_curve,n_line_curve,n_constant_curve,n_parallel_vector_field_on_curve,n_unit_vector_field_on_curve,n_unit_tangent_vector_field_on_curve,n_curvature_vector_field_on_curve,n_curvature_function_on_curve,n_principal_normal_vector_field_on_curve,n_binormal_vector_field_on_curve,n_frenet_frame_field,n_torsion_function_on_curve,n_frenet_formula,n_frenet_approximation_of_curve,n_frenet_curve,n_plane_curve,n_osculating_circle,n_covariant_derivative,n_covariant_derivative_linearity,n_covariant_derivative_product_rule,n_covariant_derivative_with_respect_to_vector_field,n_frame_field internal-link;
 ```
 
@@ -2338,4 +2340,5 @@ Graph structure: the single source for the diagrams above, edited by `/note` and
     n_sectional_curvature --> n_killing_hopf_theorem
     n_hopf_rinow_theorem --> n_killing_hopf_theorem
     n_arc_length --> n_curve_arc_length
+    n_open_set --> n_smooth_function
 ```

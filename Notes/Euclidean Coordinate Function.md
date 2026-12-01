@@ -14,7 +14,7 @@ tags:
 > \end{align}
 > $$
 > where $U_1, U_2, U_3$ are the vector fields of the [[Natural Frame Field]]. The functions $v_1, v_2, v_3$ are called the Euclidean Coordinate Functions.
-> Thus, every [[Tangent Vector]] can be expressed as $[a_1, a_2, a_3]_{\mathbf{p}} = \sum_{i} a_i U_i(\mathbf{p})$.
+> Thus, every [[Tangent Vector]] can be expressed as $(v_1, v_2, v_3)_{\mathbf{p}} = \sum_{i} v_i U_i(\mathbf{p})$.
 
 Euclidean coordinate functions are [[Function]] that define coordinates in a [[Euclidean Space]].
 

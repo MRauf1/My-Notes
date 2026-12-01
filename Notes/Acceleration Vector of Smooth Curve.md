@@ -10,7 +10,7 @@ tags:
 > Let $\alpha: I \rightarrow \mathbb{R}^3$ be a [[Smooth Curve]] in $\mathbb{R}^3$ with $\alpha = (\alpha_1, \alpha_2, \alpha_3)$. For each number $t \in I$, the acceleration vector of $\alpha$ at $t$ is the [[Vector]] at the [[Point]] $\alpha(t) \in \mathbb{R}^3$ that is
 > $$
 > \begin{align}
-> \alpha''(t) = [\frac{d^2 \alpha_1}{dt^2}(t), \frac{d^2 \alpha_2}{dt^2}(t), \frac{d^2 \alpha_3}{dt^2}(t)]_{\alpha(t)}
+> \alpha''(t) = \left(\frac{d^2 \alpha_1}{dt^2}(t), \frac{d^2 \alpha_2}{dt^2}(t), \frac{d^2 \alpha_3}{dt^2}(t)\right)_{\alpha(t)}
 > \end{align}
 > $$
 

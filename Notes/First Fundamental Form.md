@@ -10,7 +10,7 @@ tags:
 > $$\begin{align}
 > \mathrm{I}(X, Y) := g(X, Y) = df(X) \cdot df(Y).
 > \end{align}$$
-> In coordinates, $\mathrm{I} = J^TJ = \begin{bmatrix} E & F \\ F & G \end{bmatrix}$ with $E = f_x\cdot f_x$, $F = f_x \cdot f_y$, $G = f_y \cdot f_y$.[^2]
+> In coordinates, $\mathrm{I} = J^TJ = \begin{bmatrix} E & F \\ F & G \end{bmatrix}$ with $E = f_u\cdot f_u$, $F = f_u \cdot f_v$, $G = f_v \cdot f_v$ in parameter coordinates $(u, v)$ (O'Neill writes $\mathbf{x}_u, \mathbf{x}_v$ for the patch $\mathbf{x}$).[^2]
 
 The name is historical: it introduces no new geometric idea beyond the induced metric, which is itself just a function of the immersion $f$. Fewer modern authors use the term.[^1]
 
