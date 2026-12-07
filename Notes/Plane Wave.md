@@ -21,6 +21,7 @@ In the figure, the red planes are crests and the blue planes are troughs ([[Cres
 # Properties
 - It is an idealization: it extends infinitely and has a single direction and frequency. A distant point source is locally a plane wave, e.g. the parallel illumination beam in electron microscopy ([[Projection Approximation]]).
 - **Plane waves are the Fourier basis.** Any (nice) function is a superposition of plane waves, $f(\mathbf{x}) = \int \hat f(\mathbf{k})\, e^{i\mathbf{k}\cdot\mathbf{x}}\, d\mathbf{k}/(2\pi)^n$ ([[Fourier Transform]]). So a specimen that modulates a plane wave sends out one diffracted plane wave per spatial frequency ([[Diffraction]]).
+- **Tilted plane wave and the grating angle.** Tilting by $\alpha$ in the $x$–$z$ plane gives $e^{ik(z\cos\alpha + x\sin\alpha)}$: the same $|\mathbf{k}|$ (energy), with transverse wavenumber $k_x = k\sin\alpha$. A weak phase grating $\varepsilon\cos(2\pi x/d)$ turns $e^{ikz}$ into $e^{ikz} + \tfrac{i\varepsilon}{2}\big(e^{i(kz + 2\pi x/d)} + e^{i(kz - 2\pi x/d)}\big)$, so the scattered waves leave at $\sin\alpha = \lambda/d$. Interfering with the unscattered wave, they give fringes of spacing $\lambda/\sin\alpha = d$, which reproduces the detail. (This is exact for the $x$-dependence; the $z$-component of the tilted waves is fixed by $|\mathbf{k}| = k$.)
 - Superposing two plane waves of equal frequency but different directions gives straight interference fringes, with period $2\pi/|\mathbf{k}_1 - \mathbf{k}_2|$ ([[Interference (Waves)]]).
 
 # Questions

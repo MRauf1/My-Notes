@@ -27,6 +27,7 @@ A first-order integro-differential equation governing the interior of a scatteri
 
 # Properties
 - Solved along a single ray by its [[Integral Form of the Radiative Transfer Equation|integral form]].
+- In strongly scattering, weakly absorbing media it reduces to the [[Screened Poisson Equation]] for the fluence ([[Diffusion Approximation (Radiative Transfer)]]).
 - $f_p$, the phase function, is the volumetric analogue of the [[Bidirectional Scattering Distribution Function|BSDF]] $f_s$.
 
 [^1]: Differentiable Monte Carlo — Course Lecture Notes, University of Illinois (Fall 2026)

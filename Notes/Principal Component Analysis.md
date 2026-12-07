@@ -36,6 +36,7 @@ tags:
 Expanding $\mathbf{a} = \sum_j a_j\mathbf{v}_j$ in the orthonormal eigenbasis gives $\mathbf{a}^T\mathbf{v}_i = a_i$ and $\sum_i a_i^2 = 1$, so $\mathbf{a}^T\Sigma\mathbf{a} = \sum_i \lambda_i a_i^2$ is a weighted average of the eigenvalues, maximized by putting all weight on $\lambda_1$ (the Rayleigh quotient).
 
 # Properties
+- Thm 3.5.5 is the [[Courant-Fischer Theorem]] for $\Sigma$: $\operatorname{Var}(\mathbf{a}^T\mathbf{X})$ is the [[Rayleigh Quotient (Linear Algebra)|Rayleigh quotient]] $R_\Sigma(\mathbf{a})$, maximized over unit $\mathbf{a}$ orthogonal to the earlier components.
 - The fraction $\lambda_i / \sum_j \lambda_j$ is the share of total variation carried by the $i$th component; keeping the first $k$ components gives the best $k$-dimensional linear approximation in mean squared error, which is the basis of dimensionality reduction.
 - Decorrelation (diagonal $\Lambda$) holds for any distribution with covariance $\Sigma$; independence of the components requires normality.
 - In practice $\Sigma$ is replaced by the sample covariance matrix, and the eigenvectors are computed from the [[Eigendecomposition]] (or the SVD of the centered data matrix).

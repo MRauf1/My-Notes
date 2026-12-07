@@ -13,5 +13,6 @@ tags:
 
 # Properties
 - Feeds the [[Three Uses of a Differentiable Simulator's Gradient|three downstream uses]] of a differentiable simulator's gradient.
+- The general algorithm, its cost model, and its memory cost (the tape) are in [[Reverse-Mode Automatic Differentiation]].
 
 [^1]: Differentiable Monte Carlo — Course Lecture Notes, University of Illinois (Fall 2026)

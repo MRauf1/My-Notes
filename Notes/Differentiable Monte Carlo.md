@@ -22,5 +22,6 @@ tags:
 - Naive automatic differentiation of a [[Monte Carlo Estimator]] computes only the interior term and is biased whenever discontinuities move with $\theta$.
 - Faces the [[Five Obstacles to Differentiating Monte Carlo Estimators]].
 - Its gradients are used as described in [[Three Uses of a Differentiable Simulator's Gradient]].
+- Estimators of the boundary term: [[Edge Sampling (Differentiable Monte Carlo)|edge sampling]], the [[Differential Radiative Transfer Equation]], the [[Differential Path Integral]] with [[Boundary Integral Guiding|guiding]] or [[Markov Chain Monte Carlo Boundary Sampling|MCMC]], and [[Warped-Area Reparameterization]]; compilers emit it by [[Delta Elimination]]. Memory and variance: [[Path Replay Backpropagation]], [[Antithetic Sampling (Differentiable Rendering)]], [[Variance-Aware Inverse Rendering]].
 
 [^1]: Monte Carlo Methods — Q&A Overview

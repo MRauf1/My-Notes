@@ -26,6 +26,7 @@ Section of a [[Cone]].[^1] More specifically, a double-napped cone.
 
 # Properties
 - Focus–directrix definition: [[Conic Section Eccentricity]]; polar equations: [[Conic Section Polar Form]]; removing the $xy$-term: [[Rotation of Axes]].
+- General equation $Ax^2 + Bxy + Cy^2 + Dx + Ey + F = 0$ (with an $xy$-term): the type is read off the discriminant $B^2 - 4AC$ ([[Rotation of Axes]], Theorem 3); the rule above is its $B = 0$ case.
 
 [^1]: [szprecalculus07042013.pdf](zotero://open-pdf/library/items/J3667KH4?page=507)
 [^2]: [szprecalculus07042013.pdf](zotero://open-pdf/library/items/J3667KH4?page=552)

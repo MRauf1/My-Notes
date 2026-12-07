@@ -80,8 +80,9 @@ nodes:
   Absolute Value Non-negativity:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Absolute Value Power Rule:
@@ -215,14 +216,14 @@ nodes:
     progress: 0
     provisional: true
   Algebraically Closed Field:
-    direct:
-    - 3
     history:
     - 2026-11-15 L0->L1 check
     - 2026-11-15 L1->L2 check prerequisite bonus
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Alternating Multilinear Function:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Determinant Invertible Matrix Theorem)
@@ -240,6 +241,15 @@ nodes:
     last_tested: '2026-11-14'
     level: 1
     progress: 1
+  Amplitude (Wave):
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
   And:
     history:
     - 2026-11-04 L0->L2 placement (prerequisite of Direct Proof)
@@ -552,6 +562,13 @@ nodes:
     last_tested: '2026-11-14'
     level: 2
     progress: 1
+  Bernoulli Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Best Approximation Theorem:
     banked:
       3: 1
@@ -563,6 +580,13 @@ nodes:
     last_tested: '2026-11-15'
     level: 1
     progress: 1
+  Beta Distribution:
+    history:
+    - 2026-12-05 L0->L3 exercise
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Bias-Variance-MSE Decomposition of an Estimator:
     history:
     - 2026-11-19 L0->L2 exercise
@@ -597,7 +621,29 @@ nodes:
   Binomial:
     history:
     - 2026-11-02 L0->L2 placement
-    last_tested: '2026-11-02'
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
+  Binomial Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Binomial Distribution Addition:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Binomial Distribution Expectation:
+    history:
+    - 2026-12-04 L0->L2 exercise
+    last_tested: '2026-12-04'
     level: 2
     progress: 0
     provisional: true
@@ -610,19 +656,26 @@ nodes:
     level: 1
     progress: 1
   Binomial Theorem:
-    direct:
-    - 2
     history:
     - 2026-11-13 L0->L1 check
-    last_tested: '2026-11-13'
-    level: 1
-    progress: 1
+    - 2026-12-04 L1->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Binormal Vector Field on Curve:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
     last_tested: '2026-11-14'
     level: 1
     progress: 0
+  Bivariate Normal Distribution:
+    history:
+    - 2026-12-05 L0->L3 exercise
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Bolzano-Weierstrass Theorem:
     history:
     - 2026-11-16 L0->L1 check prerequisite bonus
@@ -733,8 +786,9 @@ nodes:
   Cartesian Product Set Cardinality:
     history:
     - 2026-11-04 L0->L2 placement (prerequisite of Pascal's Identity)
-    last_tested: '2026-11-04'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
     provisional: true
   Cartesian and Cylindrical Coordinate System Change:
@@ -774,6 +828,13 @@ nodes:
     last_tested: '2026-11-16'
     level: 3
     progress: 0
+  Cauchy Distribution:
+    history:
+    - 2026-12-03 L0->L3 exercise
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Cauchy Sequence:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -838,8 +899,9 @@ nodes:
   Change of Basis Matrix with Linear Map:
     history:
     - 2026-11-09 L0->L2 placement
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Change of Variables:
@@ -866,6 +928,27 @@ nodes:
     history:
     - 2026-11-20 L0->L3 exercise
     last_tested: '2026-11-20'
+    level: 3
+    progress: 0
+    provisional: true
+  Chi-Squared Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Chi-Squared Distribution Addition:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Chi-Squared Random Variable and Normal Random Variable:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
     level: 3
     progress: 0
     provisional: true
@@ -984,9 +1067,11 @@ nodes:
   Combination:
     history:
     - 2026-11-04 L0->L2 placement (prerequisite of Pascal's Identity)
-    last_tested: '2026-11-13'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
+    provisional: true
   Common Multiple:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Least Common Multiple)
@@ -1045,9 +1130,11 @@ nodes:
     history:
     - 2026-11-11 L0->L1 check
     - 2026-11-13 L1->L2 check
-    last_tested: '2026-11-14'
-    level: 2
+    - 2026-12-05 L2->L3 exercise
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
+    provisional: true
   Completeness Axiom:
     direct:
     - 3
@@ -1078,7 +1165,7 @@ nodes:
   Complex Exponential Function:
     history:
     - 2026-11-30 L0->L3 exercise
-    last_tested: '2026-11-30'
+    last_tested: '2026-12-06'
     level: 3
     progress: 0
     provisional: true
@@ -1241,14 +1328,17 @@ nodes:
   Conic Section:
     history:
     - 2026-11-13 L0->L1 check prerequisite bonus
-    last_tested: '2026-11-13'
-    level: 1
+    - 2026-12-05 L1->L2 exercise (prerequisite of Rotation of Axes)
+    last_tested: '2026-12-05'
+    level: 2
     progress: 0
+    provisional: true
   Conjugate:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Conjugate Pairs Theorem:
@@ -1405,6 +1495,13 @@ nodes:
     last_tested: '2026-11-16'
     level: 3
     progress: 0
+  Continuous Probability Distribution:
+    history:
+    - 2026-12-05 L0->L3 exercise (prerequisite of Beta Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Continuous Random Variable:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -1526,12 +1623,27 @@ nodes:
     last_tested: '2026-11-15'
     level: 3
     progress: 0
+  Coordinates in Orthonormal Basis:
+    history:
+    - 2026-12-05 L0->L2 exercise (prerequisite of Inner Product and Vector Norm under
+      Orthonormal Basis)
+    last_tested: '2026-12-05'
+    level: 2
+    progress: 0
+    provisional: true
   Coordinates n-Dimensional Space Linear Map Isomorphism:
     history:
     - 2026-11-11 L0->L3 placement bonus
     last_tested: '2026-11-15'
     level: 3
     progress: 0
+  Correlation:
+    history:
+    - 2026-12-02 L0->L3 exercise
+    last_tested: '2026-12-02'
+    level: 3
+    progress: 0
+    provisional: true
   Cosecant Function:
     direct:
     - 3
@@ -1571,6 +1683,21 @@ nodes:
     last_tested: '2026-11-16'
     level: 3
     progress: 0
+  Covariance:
+    history:
+    - 2026-12-02 L0->L3 exercise
+    last_tested: '2026-12-02'
+    level: 3
+    progress: 0
+    provisional: true
+  Covariance Matrix:
+    history:
+    - 2026-12-03 L0->L2 exercise
+    - 2026-12-03 L2->L3 exercise
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Critical Number:
     history:
     - 2026-11-14 L0->L1 check
@@ -1624,6 +1751,16 @@ nodes:
     - 2026-11-11 L0->L2 self-assessed grant
     last_tested: null
     level: 2
+    progress: 0
+  Cryo-EM Specimen:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
+  Cryo-Electron Microscopy:
+    history: []
+    last_tested: null
+    level: 0
     progress: 0
   Cube:
     history:
@@ -2205,8 +2342,9 @@ nodes:
   Diagonalizable Linear Map:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Eigendecomposition)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Diagonalizable Matrix:
@@ -2219,8 +2357,9 @@ nodes:
   Diagonalizable Matrix Linear Map:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Eigendecomposition)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Diameter (Metric Space):
@@ -2357,6 +2496,13 @@ nodes:
     last_tested: '2026-11-16'
     level: 2
     progress: 1
+  Discrete Probability Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Discrete Random Variable:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -2411,6 +2557,11 @@ nodes:
     - 2026-11-11 L0->L2 self-assessed grant
     last_tested: null
     level: 2
+    progress: 0
+  Divergence of Vector Field:
+    history: []
+    last_tested: null
+    level: 0
     progress: 0
   Divergent Sequence:
     direct:
@@ -2544,8 +2695,9 @@ nodes:
   Eigendecomposition:
     history:
     - 2026-11-09 L0->L2 placement
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Eigenspace:
@@ -2556,13 +2708,13 @@ nodes:
     level: 3
     progress: 0
   Eigenvalue:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Eigendecomposition)
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Eigenvalue Bound by Operator Norm:
     history:
     - 2026-11-15 L0->L1 check
@@ -2591,13 +2743,13 @@ nodes:
     level: 1
     progress: 1
   Eigenvector:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Eigendecomposition)
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Elementary Elimination Matrix:
     history:
     - 2026-11-13 L0->L1 check prerequisite bonus
@@ -2730,6 +2882,13 @@ nodes:
     level: 2
     progress: 0
     provisional: true
+  Estimator:
+    history:
+    - 2026-12-03 L0->L3 exercise (prerequisite of Unbiased Estimator)
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Euclidean 3-Space:
     direct:
     - 2
@@ -2846,6 +3005,14 @@ nodes:
     level: 3
     progress: 0
     provisional: true
+  Expectation of Random Matrix:
+    history:
+    - 2026-12-03 L0->L2 exercise (prerequisite of Covariance Matrix)
+    - 2026-12-03 L2->L3 exercise (prerequisite of Covariance Matrix)
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Exponent Basic Properties:
     history:
     - 2026-11-13 L0->L1 check
@@ -2853,6 +3020,14 @@ nodes:
     last_tested: '2026-11-13'
     level: 2
     progress: 0
+  Exponential Distribution:
+    history:
+    - 2026-12-04 L0->L2 exercise
+    - 2026-12-04 L2->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Exponential Function:
     history:
     - 2026-11-13 L0->L1 check prerequisite bonus
@@ -2921,6 +3096,13 @@ nodes:
     level: 3
     progress: 0
     provisional: true
+  F-Distribution:
+    history:
+    - 2026-12-05 L0->L3 exercise
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Factor:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Prime Number)
@@ -2938,9 +3120,11 @@ nodes:
     history:
     - 2026-11-13 L0->L1 check
     - 2026-11-13 L1->L2 check
-    last_tested: '2026-11-14'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
+    provisional: true
   Factorial Moment Generating Function:
     history:
     - 2026-11-19 L0->L3 exercise
@@ -3087,6 +3271,11 @@ nodes:
     last_tested: '2026-11-14'
     level: 1
     progress: 1
+  Frequency (Waves):
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Frobenius Inner Product Space:
     history:
     - 2026-11-15 L0->L1 check
@@ -3269,15 +3458,24 @@ nodes:
   Gamma Distribution:
     history:
     - 2026-11-29 L0->L2 exercise
-    last_tested: '2026-11-29'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Chi-Squared Distribution Addition)
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Gamma Distribution Addition:
+    history:
+    - 2026-12-04 L0->L3 exercise (prerequisite of Chi-Squared Distribution Addition)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
     provisional: true
   Gamma Function:
     history:
     - 2026-11-29 L0->L2 exercise (prerequisite of Gamma Distribution)
-    last_tested: '2026-11-29'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Chi-Squared Distribution Addition)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
     provisional: true
   Gauss-Jordan Elimination:
@@ -3294,11 +3492,25 @@ nodes:
     last_tested: '2026-11-14'
     level: 2
     progress: 0
+  Gaussian Integral:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Generative Model:
     history:
     - 2026-11-30 L0->L2 exercise
     - 2026-11-30 L2->L3 exercise
     last_tested: '2026-11-30'
+    level: 3
+    progress: 0
+    provisional: true
+  Geometric Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
     level: 3
     progress: 0
     provisional: true
@@ -3339,14 +3551,14 @@ nodes:
     level: 2
     progress: 0
   Gram-Schmidt Algorithm:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Extension of Orthonormal List to
       Orthonormal Basis)
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Graph:
     history:
     - 2026-11-15 L0->L1 check prerequisite bonus
@@ -3397,6 +3609,11 @@ nodes:
     level: 2
     progress: 0
     provisional: true
+  Group Velocity:
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
   Hadamard's Inequality:
     banked:
       3: 1
@@ -3448,6 +3665,11 @@ nodes:
     - 2026-11-16 L1->L2 check prerequisite bonus
     last_tested: '2026-11-16'
     level: 2
+    progress: 0
+  Homogeneous Linear Partial Differential Equation:
+    history: []
+    last_tested: null
+    level: 0
     progress: 0
   Homogeneous Linear System:
     history:
@@ -3555,6 +3777,13 @@ nodes:
     last_tested: '2026-11-14'
     level: 2
     progress: 1
+  Hypergeometric Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Hölder's Inequality:
     history:
     - 2026-11-16 L0->L1 check
@@ -3700,6 +3929,13 @@ nodes:
     history:
     - 2026-11-29 L0->L3 exercise
     last_tested: '2026-11-29'
+    level: 3
+    progress: 0
+    provisional: true
+  Independent and Identically Distributed:
+    history:
+    - 2026-12-03 L0->L3 exercise
+    last_tested: '2026-12-03'
     level: 3
     progress: 0
     provisional: true
@@ -3890,13 +4126,20 @@ nodes:
     level: 3
     progress: 0
   Inner Product Space:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-15'
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
+  Inner Product and Vector Norm under Orthonormal Basis:
+    history:
+    - 2026-12-05 L0->L2 exercise
+    last_tested: '2026-12-05'
     level: 2
-    progress: 1
+    progress: 0
+    provisional: true
   Integer:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Multiplication of Signed Numbers)
@@ -3979,6 +4222,15 @@ nodes:
     - 2026-11-02 L0->L2 placement (prerequisite of Multiplicity)
     last_tested: '2026-11-14'
     level: 2
+    progress: 0
+  Interference (Waves):
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-07'
+    level: 0
     progress: 0
   Interior Point:
     direct:
@@ -4369,6 +4621,11 @@ nodes:
     last_tested: '2026-11-15'
     level: 2
     progress: 0
+  Laplacian Operator:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Law of Cosines:
     history:
     - 2026-11-13 L0->L1 check
@@ -4667,6 +4924,20 @@ nodes:
     last_tested: '2026-11-14'
     level: 3
     progress: 0
+  Linear Combination of Random Variables:
+    history:
+    - 2026-12-03 L0->L3 exercise
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
+  Linear Conditional Expectation Theorem:
+    history:
+    - 2026-12-02 L0->L3 exercise
+    last_tested: '2026-12-02'
+    level: 3
+    progress: 0
+    provisional: true
   Linear Dependence Lemma:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Rank)
@@ -4786,6 +5057,16 @@ nodes:
     last_tested: '2026-11-15'
     level: 2
     progress: 1
+  Linear Operator:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
+  Linear Partial Differential Operator:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Linear Regression:
     history:
     - 2026-11-30 L0->L3 exercise (prerequisite of Simple Linear Regression)
@@ -4913,6 +5194,13 @@ nodes:
     last_tested: '2026-11-14'
     level: 3
     progress: 0
+  Location Parameter:
+    history:
+    - 2026-12-05 L0->L3 exercise (prerequisite of Beta Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Logarithm:
     history:
     - 2026-11-13 L0->L1 check
@@ -5015,14 +5303,14 @@ nodes:
     level: 1
     progress: 1
   Lower Triangular Matrix:
-    direct:
-    - 3
     history:
     - 2026-11-15 L0->L1 check
     - 2026-11-15 L1->L2 check
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Machine Learning:
     history:
     - 2026-11-30 L0->L3 exercise (prerequisite of Simple Linear Regression)
@@ -5038,6 +5326,11 @@ nodes:
     last_tested: '2026-11-14'
     level: 1
     progress: 1
+  Macromolecule:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Magma:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Change of Basis Matrix with Linear
@@ -5079,13 +5372,13 @@ nodes:
     level: 3
     progress: 0
   Matrix Conjugate Transpose:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Matrix Exponential:
     banked:
       3: 1
@@ -5190,24 +5483,21 @@ nodes:
     level: 1
     progress: 1
   Matrix Square Root:
-    banked:
-      3: 1
-    direct:
-    - 2
-    - 3
     history:
     - 2026-11-15 L0->L1 check
-    last_tested: '2026-11-15'
-    level: 1
-    progress: 1
+    - 2026-12-05 L1->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Matrix Transpose:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Matrix of Linear Map:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Change of Basis Matrix with Linear
@@ -5240,6 +5530,13 @@ nodes:
     last_tested: '2026-11-14'
     level: 1
     progress: 1
+  Mean Vector:
+    history:
+    - 2026-12-02 L0->L3 exercise (prerequisite of Linear Conditional Expectation Theorem)
+    last_tested: '2026-12-02'
+    level: 3
+    progress: 0
+    provisional: true
   Median:
     history:
     - 2026-11-11 L0->L2 self-assessed grant
@@ -5323,15 +5620,17 @@ nodes:
   Moment Generating Function Equal Distribution Theorem:
     history:
     - 2026-11-29 L0->L2 exercise (prerequisite of Moment Generating Function Technique)
-    last_tested: '2026-11-29'
-    level: 2
+    - 2026-12-03 L2->L3 exercise (prerequisite of Moment Generating Function Technique)
+    last_tested: '2026-12-03'
+    level: 3
     progress: 0
     provisional: true
   Moment Generating Function Technique:
     history:
     - 2026-11-29 L0->L2 exercise
-    last_tested: '2026-11-29'
-    level: 2
+    - 2026-12-03 L2->L3 exercise
+    last_tested: '2026-12-03'
+    level: 3
     progress: 0
     provisional: true
   Moment Generating Function of Random Vector:
@@ -5355,8 +5654,9 @@ nodes:
   Monomial:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Binomial)
-    last_tested: '2026-11-02'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Monotone Sequence:
@@ -5420,6 +5720,13 @@ nodes:
     last_tested: '2026-11-15'
     level: 3
     progress: 0
+  Multinomial Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Multiple:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Least Common Multiple)
@@ -5496,6 +5803,29 @@ nodes:
     level: 3
     progress: 0
     provisional: true
+  Multivariate Normal Distribution:
+    history:
+    - 2026-12-05 L0->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
+  Multivariate Normal Distribution Affine Transformation:
+    history:
+    - 2026-12-05 L0->L2 exercise
+    - 2026-12-05 L2->L3 exercise (prerequisite of Principal Component Analysis)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
+  Multivariate Normal Distribution Independence:
+    history:
+    - 2026-12-05 L0->L2 exercise
+    - 2026-12-05 L2->L3 exercise (prerequisite of Principal Component Analysis)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Multivariate Probability Distribution:
     history:
     - 2026-11-25 L0->L3 exercise (prerequisite of Marginal Distribution)
@@ -5516,6 +5846,13 @@ nodes:
     history:
     - 2026-11-16 L0->L3 exercise
     last_tested: '2026-11-16'
+    level: 3
+    progress: 0
+    provisional: true
+  Mutually Independent Random Variables:
+    history:
+    - 2026-12-03 L0->L3 exercise (prerequisite of Independent and Identically Distributed)
+    last_tested: '2026-12-03'
     level: 3
     progress: 0
     provisional: true
@@ -5554,6 +5891,13 @@ nodes:
     last_tested: '2026-11-15'
     level: 1
     progress: 1
+  Negative Binomial Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise (prerequisite of Geometric Distribution)
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Negative Exponent Property:
     history:
     - 2026-11-11 L0->L2 self-assessed grant
@@ -5625,6 +5969,20 @@ nodes:
     last_tested: '2026-11-15'
     level: 1
     progress: 1
+  Normal Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Normal Distribution Linear Combination:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Normal Matrix:
     history:
     - 2026-11-15 L0->L1 check
@@ -5636,8 +5994,9 @@ nodes:
   Normed Space:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Not:
@@ -5928,13 +6287,13 @@ nodes:
     level: 3
     progress: 0
   Orthonormal Basis:
-    direct:
-    - 3
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Orthonormal Basis Finite-Dimensional Inner Product Space:
     direct:
     - 3
@@ -5958,9 +6317,11 @@ nodes:
   Orthonormal Vector:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-15'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
+    provisional: true
   Parabola:
     direct:
     - 2
@@ -5984,6 +6345,13 @@ nodes:
     last_tested: '2026-11-16'
     level: 3
     progress: 0
+  Parameter Space:
+    history:
+    - 2026-12-03 L0->L3 exercise (prerequisite of Unbiased Estimator)
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Parametric Equations:
     history:
     - 2026-11-13 L0->L1 check
@@ -6017,6 +6385,11 @@ nodes:
     last_tested: '2026-11-14'
     level: 1
     progress: 1
+  Partial Differential Equation:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Partial Fractions:
     direct:
     - 3
@@ -6114,8 +6487,9 @@ nodes:
   Permutation (Combinatorics):
     history:
     - 2026-11-04 L0->L2 placement (prerequisite of Pascal's Identity)
-    last_tested: '2026-11-04'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
     provisional: true
   Permutation Matrix:
@@ -6127,6 +6501,33 @@ nodes:
     last_tested: '2026-11-15'
     level: 2
     progress: 1
+  Phase (Waves):
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
+  Phase Shift:
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-07'
+    level: 0
+    progress: 0
+  Phase Velocity:
+    banked:
+      2: 2
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
   Pi:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Cosine Function)
@@ -6169,6 +6570,20 @@ nodes:
     last_tested: '2026-11-16'
     level: 2
     progress: 1
+  Poisson Distribution:
+    history:
+    - 2026-12-04 L0->L3 exercise (prerequisite of Poisson Distribution Addition)
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
+  Poisson Distribution Addition:
+    history:
+    - 2026-12-04 L0->L3 exercise
+    last_tested: '2026-12-04'
+    level: 3
+    progress: 0
+    provisional: true
   Polar Coordinate System:
     history:
     - 2026-11-13 L0->L1 check
@@ -6190,8 +6605,9 @@ nodes:
   Polynomial:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Binomial)
-    last_tested: '2026-11-02'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Polynomial Division:
@@ -6227,16 +6643,14 @@ nodes:
     level: 1
     progress: 1
   Positive Semidefinite Matrix:
-    banked:
-      3: 1
-    direct:
-    - 2
-    - 3
     history:
     - 2026-11-15 L0->L1 check
-    last_tested: '2026-11-15'
-    level: 1
-    progress: 1
+    - 2026-12-03 L1->L2 exercise
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Power Function:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -6335,6 +6749,13 @@ nodes:
     last_tested: '2026-11-16'
     level: 2
     progress: 1
+  Principal Component Analysis:
+    history:
+    - 2026-12-05 L0->L3 exercise
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Principal Normal Vector Field on Curve:
     direct:
     - 2
@@ -6426,8 +6847,9 @@ nodes:
   Probability of Equally Likely Outcomes:
     history:
     - 2026-11-16 L0->L2 exercise
-    last_tested: '2026-11-16'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Hypergeometric Distribution)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
     provisional: true
   Probability of Set Union:
@@ -6467,6 +6889,11 @@ nodes:
     - 2026-11-11 L0->L2 self-assessed grant
     last_tested: null
     level: 2
+    progress: 0
+  Projection Approximation:
+    history: []
+    last_tested: null
+    level: 0
     progress: 0
   Proof:
     history:
@@ -6702,9 +7129,11 @@ nodes:
     history:
     - 2026-11-11 L0->L1 check
     - 2026-11-15 L1->L2 check prerequisite bonus
-    last_tested: '2026-11-15'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Complete the Square)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
+    provisional: true
   Quadratic Series:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -6773,6 +7202,13 @@ nodes:
     level: 3
     progress: 0
     provisional: true
+  Random Sample:
+    history:
+    - 2026-12-03 L0->L3 exercise (prerequisite of Sample Variance)
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Random Variable:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -6798,8 +7234,9 @@ nodes:
   Random Variables Equal in Distribution:
     history:
     - 2026-11-29 L0->L2 exercise (prerequisite of Moment Generating Function Technique)
-    last_tested: '2026-11-29'
-    level: 2
+    - 2026-12-03 L2->L3 exercise (prerequisite of Moment Generating Function Technique)
+    last_tested: '2026-12-03'
+    level: 3
     progress: 0
     provisional: true
   Random Vector:
@@ -7275,6 +7712,13 @@ nodes:
     last_tested: '2026-11-15'
     level: 1
     progress: 1
+  Rotation of Axes:
+    history:
+    - 2026-12-05 L0->L2 exercise
+    last_tested: '2026-12-05'
+    level: 2
+    progress: 0
+    provisional: true
   Row Echelon Form:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Pivot Variable)
@@ -7302,12 +7746,26 @@ nodes:
     last_tested: '2026-11-14'
     level: 1
     progress: 1
+  Sample Mean:
+    history:
+    - 2026-12-03 L0->L3 exercise (prerequisite of Sample Variance)
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Sample Space:
     history:
     - 2026-11-05 L0->L1 quiz bonus
     - 2026-11-11 L1->L2 check prerequisite bonus
     - 2026-11-16 L2->L3 exercise (prerequisite of Bonferroni's Inequality)
     last_tested: '2026-11-16'
+    level: 3
+    progress: 0
+    provisional: true
+  Sample Variance:
+    history:
+    - 2026-12-03 L0->L3 exercise
+    last_tested: '2026-12-03'
     level: 3
     progress: 0
     provisional: true
@@ -7330,15 +7788,27 @@ nodes:
     level: 3
     progress: 0
     provisional: true
+  Scale Parameter:
+    history:
+    - 2026-12-05 L0->L3 exercise (prerequisite of Beta Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
+  Schrödinger Equation:
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
   Schur Decomposition:
-    direct:
-    - 3
     history:
     - 2026-11-15 L0->L1 check
     - 2026-11-15 L1->L2 check prerequisite bonus
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Secant Function:
     history:
     - 2026-11-13 L0->L1 check prerequisite bonus
@@ -7378,6 +7848,11 @@ nodes:
     - 2026-11-14 L1->L2 check
     last_tested: '2026-11-14'
     level: 2
+    progress: 0
+  Second Order Partial Differential Equation:
+    history: []
+    last_tested: null
+    level: 0
     progress: 0
   Self-Adjoint Linear Map:
     history:
@@ -7505,8 +7980,9 @@ nodes:
   Set Cardinality:
     history:
     - 2026-11-04 L0->L2 placement (prerequisite of Pascal's Identity)
-    last_tested: '2026-11-04'
-    level: 2
+    - 2026-12-04 L2->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
+    level: 3
     progress: 0
     provisional: true
   Set Complement:
@@ -7648,6 +8124,13 @@ nodes:
     level: 3
     progress: 0
     provisional: true
+  Shape Parameter:
+    history:
+    - 2026-12-05 L0->L3 exercise (prerequisite of Beta Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Sigma-Field:
     history:
     - 2026-11-11 L0->L1 check prerequisite (retroactive) bonus
@@ -7740,6 +8223,13 @@ nodes:
     last_tested: '2026-11-13'
     level: 3
     progress: 0
+  Singular Covariance Matrix Theorem:
+    history:
+    - 2026-12-03 L0->L3 exercise
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Singular Value:
     history:
     - 2026-11-15 L0->L1 check
@@ -7764,6 +8254,15 @@ nodes:
     - 2026-11-15 L2->L3 check
     last_tested: '2026-11-15'
     level: 3
+    progress: 0
+  Sinusoidal Wave:
+    banked:
+      2: 2
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
     progress: 0
   Slant Asymptote:
     history:
@@ -7883,6 +8382,13 @@ nodes:
     history:
     - 2026-11-19 L0->L3 exercise
     last_tested: '2026-11-19'
+    level: 3
+    progress: 0
+    provisional: true
+  Statistic:
+    history:
+    - 2026-12-03 L0->L3 exercise (prerequisite of Unbiased Estimator)
+    last_tested: '2026-12-03'
     level: 3
     progress: 0
     provisional: true
@@ -8058,6 +8564,11 @@ nodes:
     last_tested: '2026-11-16'
     level: 2
     progress: 1
+  Superposition Principle (Partial Differential Equations):
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Supervised Learning:
     history:
     - 2026-11-30 L0->L3 exercise (prerequisite of Simple Linear Regression)
@@ -8152,6 +8663,13 @@ nodes:
     last_tested: '2026-11-13'
     level: 2
     progress: 0
+  Taking Out What Is Known:
+    history:
+    - 2026-12-02 L0->L3 exercise
+    last_tested: '2026-12-02'
+    level: 3
+    progress: 0
+    provisional: true
   Tangent Function:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Derivative of Inverse Tangent Function)
@@ -8255,8 +8773,9 @@ nodes:
   Term:
     history:
     - 2026-11-02 L0->L2 placement
-    last_tested: '2026-11-02'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Test for Divergence:
@@ -8366,14 +8885,14 @@ nodes:
     level: 3
     progress: 0
   Triangular Matrix Algebraically Closed Field Similar Matrix:
-    direct:
-    - 3
     history:
     - 2026-11-15 L0->L1 check
     - 2026-11-15 L1->L2 check prerequisite bonus
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Triangular Matrix Determinant:
     direct:
     - 3
@@ -8402,14 +8921,14 @@ nodes:
     level: 2
     progress: 1
   Triangular Matrix Lemma:
-    direct:
-    - 3
     history:
     - 2026-11-15 L0->L1 check
     - 2026-11-15 L1->L2 check prerequisite bonus
-    last_tested: '2026-11-15'
-    level: 2
-    progress: 1
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
+    progress: 0
+    provisional: true
   Trigonometric Function:
     history:
     - 2026-11-02 L0->L2 placement (prerequisite of Cosine Function)
@@ -8465,9 +8984,11 @@ nodes:
   Unbiased Estimator:
     history:
     - 2026-11-05 L0->L1 quiz bonus
-    last_tested: '2026-11-05'
-    level: 1
-    progress: 1
+    - 2026-12-03 L1->L3 exercise
+    last_tested: '2026-12-03'
+    level: 3
+    progress: 0
+    provisional: true
   Unbounded Decreasing Sequence Limit:
     history:
     - 2026-11-14 L0->L1 check prerequisite bonus
@@ -8699,8 +9220,9 @@ nodes:
   Vector Norm Basic Properties:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Unitary Matrix)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Vector Operations:
@@ -8716,8 +9238,9 @@ nodes:
     history:
     - 2026-11-09 L0->L2 placement (prerequisite of Extension of Orthonormal List to
       Orthonormal Basis)
-    last_tested: '2026-11-09'
-    level: 2
+    - 2026-12-05 L2->L3 exercise (prerequisite of Bivariate Normal Distribution)
+    last_tested: '2026-12-05'
+    level: 3
     progress: 0
     provisional: true
   Vector Projection:
@@ -8829,6 +9352,11 @@ nodes:
     last_tested: '2026-11-13'
     level: 2
     progress: 0
+  Vitrification:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
   Volume:
     history:
     - 2026-11-11 L0->L2 self-assessed grant
@@ -8841,6 +9369,52 @@ nodes:
     - 2026-11-14 L1->L2 check
     last_tested: '2026-11-14'
     level: 2
+    progress: 0
+  Wave:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
+  Wave Packet:
+    history: []
+    last_tested: null
+    level: 0
+    progress: 0
+  Wave Packet Width:
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
+  Wavelength:
+    banked:
+      2: 2
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
+  Wavenumber:
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
+    progress: 0
+  Weak Phase Approximation:
+    banked:
+      2: 1
+    direct:
+    - 2
+    history: []
+    last_tested: '2026-12-06'
+    level: 0
     progress: 0
   Well Ordering Principle:
     history:
@@ -8919,6 +9493,13 @@ nodes:
     - 2026-11-25 L1->L3 exercise (prerequisite of Cartesian and Polar Coordinate System
       Change)
     last_tested: '2026-11-25'
+    level: 3
+    progress: 0
+    provisional: true
+  i.i.d.:
+    history:
+    - 2026-12-04 L0->L3 exercise (prerequisite of Binomial Distribution)
+    last_tested: '2026-12-04'
     level: 3
     progress: 0
     provisional: true

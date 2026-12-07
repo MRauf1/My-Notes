@@ -21,6 +21,9 @@ tags:
 
 The properties of the real exponential carry over to complex arguments; the most famous instance is [[Euler's Identity]], $e^{i\theta} = \cos\theta + i\sin\theta$.
 
+![[Complex Wave Helix.gif]]
+*The travelling wave $e^{i(kx-\omega t)}$: an arrow of length 1 at each $x$, tracing a helix along $x$; every arrow turns clockwise in time. The real part is the shadow $\cos(kx-\omega t)$, and the modulus is constant, so $|\psi|^2$ is smooth ([[Sinusoidal Wave]], [[Wave Function]]).*
+
 # Properties
 - **Product rule**: $e^{z + w} = e^z e^w$ for all $z, w \in \mathbb{C}$.
 - **First-order approximation**: $e^z = 1 + z + O(|z|^2)$ as $z \to 0$, so $e^z \approx 1 + z$ for small $|z|$.

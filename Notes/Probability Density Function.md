@@ -28,6 +28,7 @@ so a density has no upper bound: a fixed amount of mass squeezed into a vanishin
 # Properties
 - [[Probability Density Function Definitional Properties]]: $f_X(x) \geq 0$ and $\int_{-\infty}^\infty f_X(t)\,dt = 1$.
 - Not unique: changing $f_X$ at countably many points (more generally, on a set of length zero) leaves every probability unchanged.
+- Determines the distribution: a pdf fixes $F_X(x) = \int_{-\infty}^x f_X$ for every $x$, and the [[Cumulative Distribution Function|cdf]] determines the distribution. So the map pdf $\to$ distribution is well defined, while distribution $\to$ pdf is unique only up to null sets: two pdfs $f, g$ define the same distribution if and only if $f = g$ [[Almost Everywhere|almost everywhere]] (uniqueness of the Radon-Nikodym derivative). Hence, to identify the law of $Y$, it suffices to show its pdf equals a known density a.e.
 - Its positive set is the [[Random Variable Support|support]].
 - Transforms under $Y = g(X)$ via the Jacobian ([[Cumulative Distribution Function Transformation Technique]]).
 

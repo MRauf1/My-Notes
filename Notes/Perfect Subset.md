@@ -17,6 +17,8 @@ tags:
 > [!abstract] Corollary 3[^3]
 > Every [[Interval]] $[a, b]$ with $a < b$ is [[Uncountable Set|uncountable]]. In particular, [[Set of Real Numbers|$\mathbb{R}$]] is uncountable.
 
+- Every closed set in a separable metric space is a perfect set plus a countable set ([[Cantor-Bendixson Theorem]]); nonempty perfect subsets of $\mathbb{R}^k$ in fact have cardinality $\mathfrak{c}$.
+
 [^1]: [Elementary Analysis: The Theory of Calculus](zotero://open-pdf/library/items/GUY2WR3V?page=185)
 [^2]: [Principles of Mathematical Analysis](zotero://open-pdf/library/items/3BD27IHF?page=50)
 [^3]: [Principles of Mathematical Analysis](zotero://open-pdf/library/items/3BD27IHF?page=50)

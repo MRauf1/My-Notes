@@ -21,7 +21,8 @@ tags:
 - On an interval $u_t = i u_{xx}$ separates into $T = e^{-i\lambda t}$ times the same spatial [[Eigenfunction|eigenfunctions]] as diffusion, e.g. $u = \tfrac12 A_0 + \sum A_n e^{-i(n\pi/l)^2 t}\cos\frac{n\pi x}{l}$ with Neumann conditions ([[Separation of Variables]]).[^2]
 
 - **Time-independent form.** For a state of definite energy $E$, $u = \psi(\mathbf{x})e^{-iEt/\hbar}$, and $\big(-\tfrac{\hbar^2}{2m}\Delta + V\big)\psi = E\psi$: an eigenvalue problem for the Hamiltonian. In free space ($V = 0$) its solutions include the [[Plane Wave|plane waves]] $e^{i\mathbf{k}\cdot\mathbf{x}}$ with $E = \hbar^2|\mathbf{k}|^2/2m$, i.e. de Broglie wavelength $\lambda = h/p$ ([[Wave-Particle Duality]]).
-- **Born rule**: $|u|^2$ is the probability density of detecting the particle, which for a beam is the measured intensity.
+- **Born rule** ([[Wave Function]]): $|u|^2$ is the probability density of detecting the particle, which for a beam is the measured intensity.
+- **An imaginary-time heat equation.** In free space it reads $u_t = \frac{i\hbar}{2m}\Delta u$: the [[Heat Equation]] with an imaginary diffusion coefficient. Where heat modes decay like $e^{-\kappa|\mathbf{k}|^2 t}$, Schrödinger modes only rotate in phase, like $e^{-i\hbar|\mathbf{k}|^2 t/2m}$. So nothing is smoothed out, but different frequencies drift out of phase with one another (dispersion). The same structure in $z$ instead of $t$ gives the Fresnel propagator of electron optics.
 - **High-energy (paraxial) form, used in electron microscopy.** For a fast electron (charge $-e$, potential energy $-eV$ in an electrostatic potential $V$) travelling along $z$, write $\psi = e^{ikz}u$ and neglect $\partial_z^2 u$, since the envelope varies slowly on the scale of $\lambda$:
 $$
 \begin{align}

@@ -10,6 +10,7 @@ tags:
 
 # Properties
 - **Why underfocus.** At low spatial frequencies it gives negative phase contrast, the same sign as [[Amplitude Contrast|amplitude contrast]], so the two add. It also partly compensates [[Spherical Aberration|spherical aberration]].
+- **What defocus does.** Over the distance $\Delta f$ from the exit plane to the imaged plane, a component scattered by detail of size $d$ (tilt $\lambda/d$) falls behind the unscattered wave by $\gamma = \pi\lambda\Delta f/d^2$. This moves the scattered wave's relative phase off quadrature ($\pi/2$) toward $\pi$ (dark) or $0$ (bright). Since $\gamma$ depends on $d$, no single defocus is optimal for every detail: $\gamma = \pi/2$ needs $\Delta f = d^2/2\lambda$ (about $2500$ Å for $d = 10$ Å, about $100$ Å for $d = 2$ Å at 300 keV), and details with $\gamma = n\pi$ vanish. The resulting $\sin\gamma(d)$ is the CTF. A phase plate instead adds $\pi/2$ to the unscattered wave for all $d$ at once.
 - **Trade-off.** Larger $\delta$ boosts low-frequency contrast, so particles are easier to see and pick, but the CTF oscillates faster at high frequencies. Spatial incoherence also damps high frequencies more at large defocus, because a source angular spread $\alpha$ shifts the pattern by $\alpha\delta$ ([[CTF Envelope Function]]). Typical values are about $1$ μm, roughly $400{,}000$ wavelengths.
 - Different micrographs are taken at different defoci so that CTF zeros fall at different frequencies ([[CTF Correction]]). The defocus is estimated from the data ([[CTF Estimation]]).
 

@@ -16,6 +16,8 @@ tags:
 
 # Properties
 - **Accumulated phase.** If the local [[Wavenumber|wavenumber]] $k(x)$ varies along the path, the phase is $\int k\,dx$, not $kx$. A region where $k$ differs from $k_0$ leaves a permanent phase shift $\Delta\varphi = \int (k(x) - k_0)\,dx$, even though the wave regains wavelength $2\pi/k_0$ beyond it. This is how a cryo-EM specimen phase-shifts the electron wave: $\Delta\varphi(x,y) = \sigma\int V\,dz$ ([[Projection Approximation]]).
+- **Constant vs. position-dependent.** A constant $\Delta\varphi$ rotates every arrow of $\psi$ by the same angle (the helix $(x, \mathrm{Re}\,\psi, \mathrm{Im}\,\psi)$ turns rigidly), which is unobservable. A smooth $\varphi(x)$ turns each arrow by its own amount: the helix twists locally, and wavefronts bend by $\varphi/k$. The modulus is unchanged in both cases. A cryo-EM specimen gives a static, smooth $\varphi(x, y)$, with no jumps in time or space.
+![[Phase Object Preview.png]]
 - A phase shift alone does not change intensity. It becomes visible only through [[Interference (Waves)|interference]] with another wave, which is why phase-contrast imaging needs defocus or a phase plate ([[Contrast Transfer Function]]).
 - **The Fourier shift theorem:** translating a signal multiplies each Fourier component by a phase factor that is linear in frequency.
 

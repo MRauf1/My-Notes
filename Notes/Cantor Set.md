@@ -33,6 +33,14 @@ Each $E_n$ is a finite union of [[Closed Set|closed]] [[Interval|intervals]], he
 - Since $m$ is complete, every subset of $C$ is Lebesgue measurable, which shows that there are more Lebesgue measurable sets than Borel sets.
 - Removing middle $\alpha_j$ths instead of thirds gives a [[Generalized Cantor Set]], which can have positive measure.
 
+# Questions
+> [!question]- Connection: The Cantor set is Lebesgue-null yet has cardinality $\mathfrak{c}$. Which property of Lebesgue measure decouples measure from cardinality, and how does the discrete case differ?
+> Discrete ↔ continuous lens. Dictionary: [[Counting Measure]] on a countable set (sums) $\leftrightarrow$ [[Lebesgue Measure]] on $\mathbb{R}$ (integrals); atoms (points of positive mass) $\leftrightarrow$ no atoms ($m(\{x\}) = 0$).
+> - Under counting measure, the only null set is $\varnothing$, and measure equals cardinality on finite sets.
+> - Lebesgue measure has no atoms, so a set's measure depends on how its points are *arranged*, not how many there are. That is why $C$ can have $\mathfrak{c}$ points and measure $0$.
+>
+> The link that survives is one-directional: countable $\Rightarrow$ null, and positive measure $\Rightarrow$ cardinality $\mathfrak{c}$ ([[Cantor-Bendixson Theorem]]). Null sets can have any cardinality from $0$ to $\mathfrak{c}$. Measures with atoms, such as the [[Dirac Measure]], partly restore the link.
+
 [^1]: [Principles of Mathematical Analysis](zotero://open-pdf/library/items/3BD27IHF?page=50)
 [^2]: [Principles of Mathematical Analysis](zotero://open-pdf/library/items/3BD27IHF?page=51)
 [^3]: [Real Analysis: Modern Techniques and Their Applications](zotero://open-pdf/library/items/D7QVECG5?page=51&annotation=TF92G9N5)

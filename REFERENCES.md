@@ -25,6 +25,8 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Kingma & Ba (2015). *Adam: A Method for Stochastic Optimization*. ICLR. [arXiv:1412.6980](https://arxiv.org/abs/1412.6980) — [[Adam]]
 - Loshchilov & Hutter (2019). *Decoupled Weight Decay Regularization*. ICLR. [arXiv:1711.05101](https://arxiv.org/abs/1711.05101) — [[AdamW]]
 - Goyal et al. (2017). *Accurate, Large Minibatch SGD: Training ImageNet in 1 Hour*. [arXiv:1706.02677](https://arxiv.org/abs/1706.02677) — [[Learning Rate Warm-Up]], [[Batch Size]]
+- Nesterov & Spokoiny (2017). *Random Gradient-Free Minimization of Convex Functions*. Foundations of Computational Mathematics 17(2). — [[Gaussian Smoothing Gradient]]
+- Suh, Simchowitz, Zhang & Tedrake (2022). *Do Differentiable Simulators Give Better Policy Gradients?* ICML, PMLR 162. [PMLR](https://proceedings.mlr.press/v162/suh22b.html) — [[Bias-Variance Tradeoff for Gradient Descent]]
 
 ## Initialization and Normalization
 - Glorot & Bengio (2010). *Understanding the Difficulty of Training Deep Feedforward Neural Networks*. AISTATS. [PMLR 9](https://proceedings.mlr.press/v9/glorot10a.html) — [[Xavier Initialization]]
@@ -149,7 +151,7 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 
 ## Variational Autoencoders
 - Blei, Kucukelbir & McAuliffe (2017). *Variational Inference: A Review for Statisticians*. JASA 112(518). [arXiv:1601.00670](https://arxiv.org/abs/1601.00670) — [[Variational Inference]], [[Evidence Lower Bound]]
-- Kingma & Welling (2014). *Auto-Encoding Variational Bayes*. ICLR. [arXiv:1312.6114](https://arxiv.org/abs/1312.6114) — [[Variational Autoencoder]], [[Reparameterization Trick]]
+- Kingma & Welling (2014). *Auto-Encoding Variational Bayes*. ICLR. [arXiv:1312.6114](https://arxiv.org/abs/1312.6114) — [[Variational Autoencoder]], [[Reparameterization Trick]], [[Pathwise Derivative Estimator]]
 - Rezende, Mohamed & Wierstra (2014). *Stochastic Backpropagation and Approximate Inference in Deep Generative Models*. ICML. [arXiv:1401.4082](https://arxiv.org/abs/1401.4082) — [[Variational Autoencoder]], [[Reparameterization Trick]]
 - Kingma & Welling (2019). *An Introduction to Variational Autoencoders*. Foundations and Trends in Machine Learning 12(4). [arXiv:1906.02691](https://arxiv.org/abs/1906.02691) — [[Variational Autoencoder]], [[Evidence Lower Bound]]
 - Burda, Grosse & Salakhutdinov (2016). *Importance Weighted Autoencoders*. ICLR. [arXiv:1509.00519](https://arxiv.org/abs/1509.00519) — [[Variational Autoencoder]]
@@ -174,6 +176,8 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Song, Dhariwal, Chen & Sutskever (2023). *Consistency Models*. ICML. [arXiv:2303.01469](https://arxiv.org/abs/2303.01469) — [[Diffusion Model]]
 - Lipman, Chen, Ben-Hamu, Nickel & Le (2023). *Flow Matching for Generative Modeling*. ICLR. [arXiv:2210.02747](https://arxiv.org/abs/2210.02747) — [[Diffusion Model]], [[Normalizing Flow]], [[Flow Matching]]
 - Rissanen, Heinonen & Solin (2023). *Generative Modelling with Inverse Heat Dissipation*. ICLR. [arXiv:2206.13397](https://arxiv.org/abs/2206.13397) — [[Diffusion Model]]
+- Efron (2011). *Tweedie's Formula and Selection Bias*. JASA 106(496). — [[Tweedie's Formula]]
+- Chung, Kim, McCann, Klasky & Ye (2023). *Diffusion Posterior Sampling for General Noisy Inverse Problems*. ICLR. [arXiv:2209.14687](https://arxiv.org/abs/2209.14687) — [[Diffusion Posterior Sampling]]
 
 ## Manifold Hypothesis and Intrinsic Dimension
 - Sard (1942). *The Measure of the Critical Values of Differentiable Maps*. Bulletin of the AMS 48(12). [doi:10.1090/S0002-9904-1942-07811-6](https://doi.org/10.1090/S0002-9904-1942-07811-6) — [[Manifold Hypothesis]]
@@ -307,6 +311,7 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Wood, Perunovic & Lee (2009). *Positive Self-Statements: Power for Some, Peril for Others*. Psychological Science 20(7). — [[Autosuggestion]]
 
 ## Numerical Linear Algebra
+- Horn & Johnson (2013). *Matrix Analysis* (2nd ed.), Ch. 4. Cambridge University Press. — [[Rayleigh Quotient (Linear Algebra)]], [[Courant-Fischer Theorem]] (Thm 4.2.6; Weyl, interlacing)
 - Trefethen & Bau (1997). *Numerical Linear Algebra*, Lecture 23. SIAM. — [[Cholesky Decomposition]], [[Multivariate Normal Sampling (Cholesky Factorization)]]
 - Golub & Van Loan (2013). *Matrix Computations* (4th ed.). Johns Hopkins University Press. — eigenvalue algorithms, perturbation theory, functions of matrices
 
@@ -315,6 +320,8 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Knight (2000). *Mathematical Statistics*. Chapman & Hall/CRC. — [[Slutsky's Theorem]]
 - Johnson, Kotz & Balakrishnan (1994). *Continuous Univariate Distributions*, Vol. 1 (2nd ed.), Ch. 13. Wiley. — [[Truncated Normal Distribution]]
 - Azzalini (1985). *A Class of Distributions Which Includes the Normal Ones*. Scandinavian Journal of Statistics 12(2), 171–178. — [[Skew-Normal Distribution]]
+- Kagan, Linnik & Rao (1973). *Characterization Problems in Mathematical Statistics*. Wiley. — [[Darmois-Skitovich Theorem]] (normal characterized by independent linear forms)
+- McCullagh (1987). *Tensor Methods in Statistics*. Chapman & Hall. [stat.uchicago.edu/~pmcc/tensorbook](https://www.stat.uchicago.edu/~pmcc/tensorbook/) — [[Moment (Statistics)]] (moment and cumulant tensors)
 - Hoeffding (1963). *Probability Inequalities for Sums of Bounded Random Variables*. JASA 58(301). — [[Hoeffding's Inequality]]
 - Owen (2013). *Monte Carlo Theory, Methods and Examples*. [artowen.su.domains/mc](https://artowen.su.domains/mc/) — [[Simple Monte Carlo]], [[Monte Carlo Confidence Interval]], [[Infinite Moments in Monte Carlo]], [[Pseudorandom Number Generator]], [[Standard Uniform Distribution]], [[Non-Uniform Random Variate Generation]], [[Inverse Transform Sampling]], [[Rejection Sampling]], [[QQ Transformation]], [[Squeeze Function (Rejection Sampling)]], [[Adaptive Rejection Sampling]], [[Gumbel-Max Trick]], [[Array Sampling Method]], [[One-Liner (Random Variate Generation)]], [[Common Random Numbers]], [[Sequential Inversion]], [[Copula]], [[Copula-Marginal Sampling]], [[Multivariate Normal Sampling (Cholesky Factorization)]], [[Multivariate Normal Distribution Conditional Distribution]]
 - Sklar (1959). *Fonctions de répartition à n dimensions et leurs marges*. Publications de l'Institut de Statistique de l'Université de Paris 8. — [[Sklar's Theorem]], [[Copula]]
@@ -357,6 +364,74 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Marschner & Shirley (2021). *Fundamentals of Computer Graphics* (5th ed.). CRC Press. — [[Rendering]]
 - Glassner (1995). *Principles of Digital Image Synthesis*. Morgan Kaufmann. — [[Rendering]] (image formation and physically based rendering)
 
+## Monte Carlo Transport, PDE Solvers and Differentiable Simulation
+### Light and Particle Transport
+- Metropolis & Ulam (1949). *The Monte Carlo Method*. JASA 44(247). [doi:10.1080/01621459.1949.10483310](https://doi.org/10.1080/01621459.1949.10483310) — [[Monte Carlo Method]]
+- Chandrasekhar (1950). *Radiative Transfer*. Oxford University Press. — [[Radiative Transfer Equation]]
+- Woodcock, Murphy, Hemmings & Longworth (1965). *Techniques Used in the GEM Code for Monte Carlo Neutronics Calculations in Reactors and Other Systems of Complex Geometry*. ANL-7050, Argonne National Laboratory. — [[Free-Flight Distance Sampling]] (delta tracking)
+- Spanier & Gelbard (1969). *Monte Carlo Principles and Neutron Transport Problems*. Addison-Wesley. — origin of most transport variance reduction
+- Veach (1997). *Robust Monte Carlo Methods for Light Transport Simulation*. PhD thesis, Stanford. — [[Path Integral (Light Transport)]], [[Multiple Importance Sampling]], [[Bidirectional Path Tracing]]
+- Veach & Guibas (1997). *Metropolis Light Transport*. SIGGRAPH. — [[Metropolis Light Transport]]
+- Kelemen, Szirmay-Kalos, Antal & Csonka (2002). *A Simple and Robust Mutation Strategy for the Metropolis Light Transport Algorithm*. Computer Graphics Forum 21(3). — [[Metropolis Light Transport]], [[Primary Sample Space]]
+- Bitterli et al. (2020). *Spatiotemporal Reservoir Resampling for Real-Time Ray Tracing with Dynamic Direct Lighting*. ACM TOG 39(4). — [[Resampled Importance Sampling]] (ReSTIR)
+- Luan, Zhao, Bala & Gkioulekas (2020). *Langevin Monte Carlo Rendering with Gradient-Based Adaptation*. ACM TOG 39(4). [doi:10.1145/3386569.3392382](https://doi.org/10.1145/3386569.3392382) — [[Metropolis Light Transport]], [[Metropolis-Adjusted Langevin Algorithm]]
+
+### Monte Carlo PDE Solvers
+- Kakutani (1944). *Two-Dimensional Brownian Motion and Harmonic Functions*. Proc. Imperial Academy 20(10). [doi:10.3792/pia/1195572706](https://doi.org/10.3792/pia/1195572706) — [[Kakutani's Theorem]]
+- Kac (1949). *On Distributions of Certain Wiener Functionals*. Trans. AMS 65(1). — [[Kakutani's Theorem]], [[Screened Poisson Equation]] (killing, Feynman–Kac)
+- Muller (1956). *Some Continuous Monte Carlo Methods for the Dirichlet Problem*. Annals of Mathematical Statistics 27(3). [doi:10.1214/aoms/1177728169](https://doi.org/10.1214/aoms/1177728169) — [[Walk on Spheres]]
+- Sabelfeld & Simonov (1994). *Random Walks on Boundary for Solving PDEs*. VSP. — [[Walk on Boundary]]
+- Sawhney & Crane (2020). *Monte Carlo Geometry Processing: A Grid-Free Approach to PDE-Based Methods on Volumetric Domains*. ACM TOG 39(4). — [[Walk on Spheres]]
+- Qi, Seyb, Bitterli & Jarosz (2022). *A Bidirectional Formulation for Walk on Spheres*. Computer Graphics Forum 41(4). [doi:10.1111/cgf.14586](https://doi.org/10.1111/cgf.14586) — [[Bidirectional Walk on Spheres]]
+- Sawhney, Seyb, Jarosz & Crane (2022). *Grid-Free Monte Carlo for PDEs with Spatially Varying Coefficients*. ACM TOG 41(4). [doi:10.1145/3528223.3530134](https://doi.org/10.1145/3528223.3530134) — [[Delta Tracking]]
+- Sawhney, Miller, Gkioulekas & Crane (2023). *Walk on Stars: A Grid-Free Monte Carlo Method for PDEs with Neumann Boundary Conditions*. ACM TOG 42(4). [doi:10.1145/3592398](https://doi.org/10.1145/3592398) — [[Walk on Stars]]
+- Miller, Sawhney, Crane & Gkioulekas (2023). *Boundary Value Caching for Walk on Spheres*. ACM TOG 42(4). [doi:10.1145/3592400](https://doi.org/10.1145/3592400) — [[Boundary Value Caching]]
+- Miller, Sawhney, Crane & Gkioulekas (2024). *Walkin' Robin: Walk on Stars with Robin Boundary Conditions*. ACM TOG 43(4). [doi:10.1145/3658153](https://doi.org/10.1145/3658153) — [[Robin Walk on Stars]]
+- Yılmazer, Vicini & Jakob (2024). *Solving Inverse PDE Problems using Grid-Free Monte Carlo Estimators*. ACM TOG 43(6). [doi:10.1145/3687990](https://doi.org/10.1145/3687990) — [[Differential Walk on Spheres]]
+- Yu, Wu, Zhou & Zhao (2024). *A Differential Monte Carlo Solver For the Poisson Equation*. SIGGRAPH Conference Papers. [doi:10.1145/3641519.3657460](https://doi.org/10.1145/3641519.3657460) — [[Differential Walk on Spheres]], [[Normal Derivative Estimation (Walk on Spheres)]]
+- Miller, Sawhney, Crane & Gkioulekas (2024). *Differential Walk on Spheres*. ACM TOG 43(6). [doi:10.1145/3687913](https://doi.org/10.1145/3687913) — [[Differential Walk on Spheres]], [[Hadamard's Shape Derivative Formula]]
+- Huang, Ling, Zhao & Xu (2025). *Guiding-Based Importance Sampling for Walk on Stars*. SIGGRAPH Conference Papers. [doi:10.1145/3721238.3730593](https://doi.org/10.1145/3721238.3730593) — [[Guided Walk on Stars]]
+- Yu, Sawhney, Miller, Wu & Zhao (2025). *Robust Derivative Estimation with Walk on Stars*. ACM TOG 44(6). [doi:10.1145/3763333](https://doi.org/10.1145/3763333) — [[Gradient Walk on Stars]]
+- Sawhney, Miller, Gkioulekas & Crane (2025). *State of the Art in Grid-Free Monte Carlo Methods for Partial Differential Equations*. SIGGRAPH Course. [course page](https://rohan-sawhney.github.io/mcgp-resources/) — [[Walk on Spheres]], [[Walk on Stars]] (survey)
+
+### Automatic Differentiation and Adjoints
+- Lions (1971). *Optimal Control of Systems Governed by Partial Differential Equations*. Springer, Grundlehren 170. — [[Adjoint State Method]]
+- Chavent (1974). *Identification of Functional Parameters in Partial Differential Equations*. Joint Automatic Control Conference, ASME. — [[Adjoint State Method]]
+- Ho & Cao (1983). *Perturbation Analysis and Optimization of Queueing Networks*. JOTA 40(4). [doi:10.1007/BF00933971](https://doi.org/10.1007/BF00933971) — [[Pathwise Derivative Estimator]] (infinitesimal perturbation analysis)
+- Moses & Churavy (2020). *Instead of Rewriting Foreign Code for Machine Learning, Automatically Synthesize Fast Gradients*. NeurIPS. [paper](https://proceedings.neurips.cc/paper/2020/file/9332c513ef44b682e9347822c2e457ac-Paper.pdf) — [[Automatic Differentiation]] (Enzyme)
+- Jakob, Speierer, Roussel & Vicini (2022). *Dr.Jit: A Just-In-Time Compiler for Differentiable Rendering*. ACM TOG 41(4). [arXiv:2202.01284](https://arxiv.org/abs/2202.01284) — [[Automatic Differentiation]]
+- Bangaru et al. (2023). *SLANG.D: Fast, Modular and Differentiable Shader Programming*. ACM TOG 42(6). [doi:10.1145/3618353](https://doi.org/10.1145/3618353) — [[Automatic Differentiation]]
+
+### Differentiable Rendering
+- Cermelli, Fried & Gurtin (2005). *Transport Relations for Surface Integrals Arising in the Formulation of Balance Laws for Evolving Fluid Interfaces*. J. Fluid Mech. 544. [doi:10.1017/S0022112005006695](https://doi.org/10.1017/S0022112005006695) — [[Surface Transport Theorem]]
+- Li, Aittala, Durand & Lehtinen (2018). *Differentiable Monte Carlo Ray Tracing through Edge Sampling*. ACM TOG 37(6). [doi:10.1145/3272127.3275109](https://doi.org/10.1145/3272127.3275109) — [[Edge Sampling (Differentiable Monte Carlo)]]
+- Zhang, Wu, Zheng, Gkioulekas, Ramamoorthi & Zhao (2019). *A Differential Theory of Radiative Transfer*. ACM TOG 38(6). [doi:10.1145/3355089.3356522](https://doi.org/10.1145/3355089.3356522) — [[Differentiable Monte Carlo]], [[Radiative Transfer Equation]]
+- Loubet, Holzschuch & Jakob (2019). *Reparameterizing Discontinuous Integrands for Differentiable Rendering*. ACM TOG 38(6). [doi:10.1145/3355089.3356510](https://doi.org/10.1145/3355089.3356510) — [[Reparameterization (Differentiable Monte Carlo)]]
+- Zhang, Miller, Yan, Gkioulekas & Zhao (2020). *Path-Space Differentiable Rendering*. ACM TOG 39(4). [doi:10.1145/3386569.3392383](https://doi.org/10.1145/3386569.3392383) — [[Differential Path Integral]]
+- Bangaru, Li & Durand (2020). *Unbiased Warped-Area Sampling for Differentiable Rendering*. ACM TOG 39(6). [doi:10.1145/3414685.3417833](https://doi.org/10.1145/3414685.3417833) — [[Warped-Area Reparameterization]]
+- Nimier-David, Speierer, Ruiz & Jakob (2020). *Radiative Backpropagation: An Adjoint Method for Lightning-Fast Differentiable Rendering*. ACM TOG 39(4). [doi:10.1145/3386569.3392406](https://doi.org/10.1145/3386569.3392406) — [[Path Replay Backpropagation]]
+- Vicini, Speierer & Jakob (2021). *Path Replay Backpropagation: Differentiating Light Paths using Constant Memory and Linear Time*. ACM TOG 40(4). [doi:10.1145/3450626.3459804](https://doi.org/10.1145/3450626.3459804) — [[Path Replay Backpropagation]]
+- Zhang, Yu & Zhao (2021). *Path-Space Differentiable Rendering of Participating Media*. ACM TOG 40(4). [doi:10.1145/3450626.3459782](https://doi.org/10.1145/3450626.3459782) — [[Differential Path Integral]]
+- Zhang, Dong, Doggett & Zhao (2021). *Antithetic Sampling for Monte Carlo Differentiable Rendering*. ACM TOG 40(4). [doi:10.1145/3450626.3459783](https://doi.org/10.1145/3450626.3459783) — [[Antithetic Sampling (Differentiable Rendering)]]
+- Bangaru, Michel, Mu, Bernstein, Li & Ragan-Kelley (2021). *Systematically Differentiating Parametric Discontinuities*. ACM TOG 40(4). [doi:10.1145/3450626.3459775](https://doi.org/10.1145/3450626.3459775) — [[Delta Elimination]]
+- Wu, Cai, Ramamoorthi & Zhao (2021). *Differentiable Time-Gated Rendering*. ACM TOG 40(6). [doi:10.1145/3478513.3480489](https://doi.org/10.1145/3478513.3480489) — [[Time-Gated Path Integral]], [[Ellipsoidal Connection (Time-Gated Rendering)]]
+- Nicolet, Jacobson & Jakob (2021). *Large Steps in Inverse Rendering of Geometry*. ACM TOG 40(6). [doi:10.1145/3478513.3480501](https://doi.org/10.1145/3478513.3480501) — [[Laplacian Preconditioning (Large Steps)]]
+- Yan, Lassner, Budge, Dong & Zhao (2022). *Efficient Estimation of Boundary Integrals for Path-Space Differentiable Rendering*. ACM TOG 41(4). [doi:10.1145/3528223.3530080](https://doi.org/10.1145/3528223.3530080) — [[Boundary Integral Guiding]]
+- Vicini, Speierer & Jakob (2022). *Differentiable Signed Distance Function Rendering*. ACM TOG 41(4). [doi:10.1145/3528223.3530139](https://doi.org/10.1145/3528223.3530139) — [[Differentiable SDF Rendering]]
+- Xu, Bangaru, Li & Zhao (2023). *Warped-Area Reparameterization of Differential Path Integrals*. ACM TOG 42(6). [doi:10.1145/3618330](https://doi.org/10.1145/3618330) — [[Warped-Area Reparameterization]]
+- Wang, Wyman, Wu & Zhao (2023). *Amortizing Samples in Physics-Based Inverse Rendering Using ReSTIR*. ACM TOG 42(6). [doi:10.1145/3618331](https://doi.org/10.1145/3618331) — [[Resampled Importance Sampling]]
+- Xu, Bangaru, Li & Zhao (2024). *Markov-Chain Monte Carlo Sampling of Visibility Boundaries for Differentiable Rendering*. SIGGRAPH Asia Conference Papers. [doi:10.1145/3680528.3687622](https://doi.org/10.1145/3680528.3687622) — [[Markov Chain Monte Carlo Boundary Sampling]]
+- Yan, Pegoraro, Droske, Vorba & Zhao (2024). *Differentiating Variance for Variance-Aware Inverse Rendering*. SIGGRAPH Asia Conference Papers. [doi:10.1145/3680528.3687603](https://doi.org/10.1145/3680528.3687603) — [[Variance-Aware Inverse Rendering]]
+- Fischer & Ritschel (2023). *Plateau-Reduced Differentiable Path Tracing*. CVPR. [arXiv:2211.17263](https://arxiv.org/abs/2211.17263) — [[Gaussian Smoothing Gradient]]
+- Fischer & Ritschel (2024). *ZeroGrads: Learning Local Surrogates for Non-Differentiable Graphics*. ACM TOG 43(4). [doi:10.1145/3658173](https://doi.org/10.1145/3658173) — [[Learned Local Surrogate Gradient]]
+- Wu et al. (2025). *Unbiased Differential Visibility Using Fixed-Step Walk-on-Spherical-Caps And Closest Silhouettes*. ACM TOG 44(4). [doi:10.1145/3731174](https://doi.org/10.1145/3731174) — [[Fixed-Step Walk on Spherical Caps]]
+- Xu et al. (2026). *Stochastic Ray Tracing for the Reconstruction of 3D Gaussian Splatting*. CVPR. [arXiv:2603.23637](https://arxiv.org/abs/2603.23637) — [[Stochastic Transparency]]
+
+### Bayesian Inverse Problems
+- Guo, Hašan, Yan & Zhao (2020). *A Bayesian Inference Framework for Procedural Material Parameter Estimation*. Computer Graphics Forum 39(7). [doi:10.1111/cgf.14142](https://doi.org/10.1111/cgf.14142) — [[Bayesian Inverse Problem]]
+- Zhang, Zhang, Carin & Chen (2020). *Stochastic Particle-Optimization Sampling and the Non-Asymptotic Convergence Theory*. AISTATS, PMLR 108. [PMLR](https://proceedings.mlr.press/v108/zhang20d.html) — [[Stochastic Particle-Optimization Sampling]]
+- Zhou, Zhang, Dong, Marshall & Zhao (2024). *Estimating Uncertainty in Appearance Acquisition*. EGSR. [doi:10.2312/sr.20241149](https://doi.org/10.2312/sr.20241149) — [[Stochastic Particle-Optimization Sampling]], [[Bayesian Experimental Design]]
+
 ## Computer Vision
 - Szeliski (2022). *Computer Vision: Algorithms and Applications* (2nd ed.). Springer. [szeliski.org/Book](https://szeliski.org/Book/) — [[Computer Vision]], [[Computer Vision Problem-Solving Approaches]], [[Three-Part Algorithm Validation]]
 - Marr (1982). *Vision: A Computational Investigation into the Human Representation and Processing of Visual Information*. Freeman. — [[Marr's Levels of Analysis]]
@@ -374,6 +449,7 @@ A compact list of fundamental papers referenced in the notes. Within each sectio
 - Debevec & Malik (1997). *Recovering High Dynamic Range Radiance Maps from Photographs*. SIGGRAPH. — HDR, computational photography
 - Barron & Malik (2015). *Shape, Illumination, and Reflectance from Shading*. IEEE TPAMI 37(8). — [[Intrinsic Image Decomposition]] (inverse rendering with priors)
 - Lowe. *The Computer Vision Industry* (list of commercial vision applications; possibly unmaintained). [cs.ubc.ca/~lowe/vision.html](https://www.cs.ubc.ca/~lowe/vision.html) — [[Computer Vision]]
+- Kerbl, Kopanas, Leimkühler & Drettakis (2023). *3D Gaussian Splatting for Real-Time Radiance Field Rendering*. ACM TOG 42(4). [doi:10.1145/3592433](https://doi.org/10.1145/3592433) — [[3D Gaussian Splatting]]
 
 ## Spectral Theory of Differential Operators
 - Courant & Hilbert (1953). *Methods of Mathematical Physics*, Vol. I. Interscience. — [[Eigenfunction]], [[Dirichlet Energy]], [[Robin Eigenvalue Problem on an Interval]] (min–max principle, eigenvalue bracketing)

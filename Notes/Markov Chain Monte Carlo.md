@@ -26,5 +26,6 @@ tags:
 - Only ratios $\tilde{\pi}(x')/\tilde{\pi}(x)$ are needed, so $Z$ cancels — the standard tool for sampling posteriors in [[Bayesian Inference]].
 - Can get stuck in one of several separated modes; [[Sequential Monte Carlo]] and [[Annealed Importance Sampling]] address this.
 - A family of the [[Monte Carlo Method]].
+- Correlated samples are worth fewer independent ones ([[Effective Sample Size (MCMC)]]); dropping the accept/reject step gives the [[Unadjusted Langevin Algorithm]].
 
 [^1]: Monte Carlo Methods — Q&A Overview

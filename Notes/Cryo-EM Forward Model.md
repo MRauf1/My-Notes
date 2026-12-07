@@ -14,7 +14,7 @@ tags:
 > \end{align}
 > $$
 >    where $iV_{\text{abs}}$ is an absorptive part for electrons lost to inelastic or high-angle scattering, and $V$ changes during exposure (motion, damage).
-> 2. **Propagation.** The electron wave $\psi = e^{ikz}u$ obeys the paraxial (high-energy) [[Schrödinger Equation]]:
+> 2. **Propagation.** The electron [[Wave Function|wave]] $\psi = e^{ikz}u$ obeys the paraxial (high-energy) [[Schrödinger Equation]]:
 > $$
 > \begin{align}
 > \partial_z u = \frac{i}{2k}\nabla_\perp^2 u + i\sigma V u, \qquad u(z_{\text{top}}) = 1,
@@ -22,7 +22,7 @@ tags:
 > $$
 >    which gives the exit wave $u_{\text{exit}}(x, y)$.
 > 3. **Optics.** Each spatial frequency is phase-shifted by the lens and cut off by the aperture, $\psi_{\text{img}} = \mathcal{F}^{-1}\big[A(\mathbf{k})e^{-i\chi(\mathbf{k})}\mathcal{F}u_{\text{exit}}\big]$ ([[Wave Aberration Function]]). The intensity is averaged over the partially coherent source: $I = \mathbb{E}_{\text{source}}|\psi_{\text{img}}|^2$.
-> 4. **Detection.** Movie frames $\tau = 1, \dots, T$ give Poisson counts per pixel, $N_{p,\tau} \sim \mathrm{Poisson}\big(D_\tau\,(\mathrm{MTF} * I_\tau)(p)\big)$ ([[Cryo-EM Noise Model]]).
+> 4. **Detection.** Movie frames $\tau = 1, \dots, T$ give Poisson counts per pixel ([[Shot Noise]]), $N_{p,\tau} \sim \mathrm{Poisson}\big(D_\tau\,(\mathrm{MTF} * I_\tau)(p)\big)$ ([[Cryo-EM Noise Model]]).
 >
 > The inverse problem is to recover $\mathcal{P}$ (or a single map $\varphi$) with everything else treated as nuisance.
 

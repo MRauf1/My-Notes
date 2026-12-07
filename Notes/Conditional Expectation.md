@@ -51,7 +51,7 @@ This is the [[Law of Total Expectation]]. Geometrically, $E[X_2 | X_1]$ is the b
 
 # Properties
 - Linearity: $E[a\,u(X_2) + b\,v(X_2) | X_1] = a\,E[u(X_2) | X_1] + b\,E[v(X_2) | X_1]$.
-- Taking out what is known:[^3] a function of the conditioning variable acts as a constant, $E[u(X_2) | X_2] = u(X_2)$ and $E(X_1 + X_2 | X_2) = E(X_1 | X_2) + X_2$. More generally, $E[g(X_2)\,h(X_1, X_2) | X_2] = g(X_2)\,E[h(X_1, X_2) | X_2]$.
+- [[Taking Out What Is Known]]:[^3] a function of the conditioning variable acts as a constant, $E[u(X_2) | X_2] = u(X_2)$ and $E(X_1 + X_2 | X_2) = E(X_1 | X_2) + X_2$. More generally, $E[g(X_2)\,h(X_1, X_2) | X_2] = g(X_2)\,E[h(X_1, X_2) | X_2]$.
 - [[Law of Total Expectation]]: $E[E(X_2 | X_1)] = E(X_2)$.
 - [[Law of Total Variance]]: $\text{Var}[E(X_2 | X_1)] \leq \text{Var}(X_2)$.
 - [[Conditional Jensen's Inequality]]: $\phi(E[X_2 | X_1]) \leq E[\phi(X_2) | X_1]$ for convex $\phi$; with $\phi(x) = |x|^p$, conditional expectation is an $L^p$ contraction.

@@ -17,3 +17,6 @@ tags:
 > - There exists an [[Injective Function]] $f: A \rightarrow B$
 > - There exists a [[Surjective Function]] $g: B \rightarrow A$
 > If $|A| < |B|$, then the same holds true, but there might not be bijectivity.
+
+# Properties
+- [[Schröder-Bernstein Theorem]]: injections both ways give a bijection.

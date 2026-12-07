@@ -25,6 +25,7 @@ Concretely, the gradients for different parameters, $\partial J/\partial\theta_1
 For computing the gradients over a batch, use the following identity: $\frac{\partial \frac{1}{N} \sum_{i=1}^N J_i(\theta)}{\partial \theta} = \frac{1}{N} \sum_{i=1}^N \frac{\partial J_i(\theta)}{\partial \theta}$.
 
 # Properties
+- The special case for neural networks of [[Reverse-Mode Automatic Differentiation]]; in scientific computing the same algorithm is the [[Adjoint State Method]].
 - Intuition: (1) each weight multiplies the activation of a source hidden unit and adds the result to a destination unit, so its effect is scaled by that activation; hence the **forward pass** runs the network on each batch example and stores all activations. (2) A change to a weight or bias ripples through all subsequent layers to the output and loss, so the derivative of the loss with respect to each later layer is needed; these quantities are shared by all parameters in the same and earlier layers, so they are computed once while moving backward in the **backward pass**.[^2]
 - Computationally efficient, since its most demanding steps are matrix multiplications by $\boldsymbol{\Omega}$ (forward) and $\boldsymbol{\Omega}^T$ (backward); but not memory-efficient, since all intermediate forward values must be stored, which can limit model size ([[Gradient Checkpointing]], [[Micro-Batching]]).
 - If the weights are initialized poorly, gradient magnitudes vanish or explode during the backward pass ([[Weight Initialization]]).

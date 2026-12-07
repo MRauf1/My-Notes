@@ -23,3 +23,4 @@ The complex case reduces to the real case since the imaginary terms vanish when 
 - [[When Banach Space is Hilbert Space Theorem]]
 - [[Parallelogram Identity]]
 - [[Inner Product Space]]
+- In probability, with $\langle U, V\rangle = E[UV]$ on centered random variables, it recovers [[Covariance]] from variances: $Cov[X, Y] = \tfrac{1}{4}(Var[X+Y] - Var[X-Y])$.

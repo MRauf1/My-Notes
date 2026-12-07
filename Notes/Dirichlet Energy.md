@@ -20,7 +20,7 @@ tags:
 > $$
 > and the boundary term vanishes for Dirichlet or Neumann conditions and becomes $\int_{\partial\Omega} a|u|^2\, dS$ for Robin conditions $\partial u/\partial n + au = 0$.
 
-**Rayleigh quotient.** Eigenvalues of $-\Delta$ with a given boundary condition are the critical values of $R[u] = D_{\text{bc}}[u] / \|u\|^2$; the smallest is $\lambda_1 = \min R$, and the Courant–Fischer min–max principle gives all the others. Dirichlet conditions restrict the admissible $u$, Neumann conditions do not, which yields the bracketing $\lambda_n^{\text{Neumann}} \le \lambda_n^{\text{Dirichlet}}$.
+**Rayleigh quotient.** Eigenvalues of $-\Delta$ with a given boundary condition are the critical values of $R[u] = D_{\text{bc}}[u] / \|u\|^2$; the smallest is $\lambda_1 = \min R$, and the Courant–Fischer min–max principle gives all the others (matrix version: [[Courant-Fischer Theorem]], with the [[Rayleigh Quotient (Linear Algebra)|matrix Rayleigh quotient]]). Dirichlet conditions restrict the admissible $u$, Neumann conditions do not, which yields the bracketing $\lambda_n^{\text{Neumann}} \le \lambda_n^{\text{Dirichlet}}$.
 
 **In an eigenbasis.** If $u = \sum_n c_n \hat X_n$ with $\{\hat X_n\}$ an orthonormal eigenbasis, then $\|u\|^2 = \sum |c_n|^2$ ([[Parseval's Theorem]]) and $D[u] = \sum \lambda_n |c_n|^2$: the eigenfunctions simultaneously diagonalize mass and energy, so $D$ is a frequency-weighted norm (the $\dot H^1$ seminorm).
 

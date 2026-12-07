@@ -33,8 +33,7 @@ flowchart TD
     n_injective_function --> n_pigeonhole_principle
     n_set_cardinality --> n_pigeonhole_principle
     class n_pigeonhole_principle planned;
-    class n_set_cardinality L2;
-    class n_injective_function L3;
+    class n_injective_function,n_set_cardinality L3;
     class n_injective_function,n_set_cardinality internal-link;
 ```
 

@@ -20,5 +20,6 @@ Analysis by synthesis: rather than inverting the physics of $F$ directly, $\thet
 
 # Properties
 - Solved by [[Gradient Descent]] on $\mathcal{L}(\theta)$, which is one of the [[Three Uses of a Differentiable Simulator's Gradient|three uses]] of the simulator's gradient.
+- Written as a posterior, the loss gains a width and ill-posedness becomes a ridge ([[Bayesian Inverse Problem]]); when the exact gradient is zero or unavailable, smoothed or surrogate gradients apply ([[Gaussian Smoothing Gradient]]).
 
 [^1]: Differentiable Monte Carlo — Course Lecture Notes, University of Illinois (Fall 2026)

@@ -43,7 +43,7 @@ $$
   This is Theorem 1 applied to the discrete random variable "index of the cell containing $X_1$", and the direct analogue of the [[Law of Total Probability]] with the events $\{X_1 \in A_i\}$. It holds for any partition $B_1, B_2, \dots$ of the sample space into events of positive probability: $E(X) = \sum_i E(X | B_i) P(B_i)$.
 - Finite variance is Hogg's hypothesis (needed for part (b), the [[Law of Total Variance]]); part (a) holds whenever $E|X_2| < \infty$.
 - Also holds for a random vector $X$, in which case $E[X]$ is a vector.[^2]
-- Also called the tower property or law of iterated expectations.
+- Also called the tower property or law of iterated expectations. Combined with [[Taking Out What Is Known]] it gives $E[g(X_1)X_2] = E[g(X_1)E(X_2 | X_1)]$.
 - $E[X_2 | X_1]$ and $X_2$ share the mean $\mu_2$, so either can serve as a guess at $\mu_2$; the [[Law of Total Variance]] shows the conditional mean is the more reliable one.
 
 [^1]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=130)

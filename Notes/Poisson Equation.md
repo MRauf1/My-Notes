@@ -25,8 +25,10 @@ i.e. a [[Dirichlet Boundary Condition|Dirichlet]], [[Neumann Boundary Condition|
 # Properties
 - [[Elliptic Partial Differential Equation]]; time-independent (steady-state) version of the [[Inhomogeneous Diffusion Equation]].
 - The Dirichlet problem has at most one solution ([[Laplace Equation Dirichlet Problem Uniqueness]]).
+- Adding a decay term gives the [[Screened Poisson Equation]] $\Delta u - \sigma u = f$; the solution has an integral representation on any subdomain ([[Green's Representation Formula]]).
 - In electrostatics $-\Delta V = \rho/\varepsilon_0$ relates the [[Electric Potential]] to the charge density; the potential of a point charge is a [[Radial Harmonic Function]].[^3]
 - Solved without a mesh by [[Walk on Spheres]] with a source-term correction.
+- Its shape derivative solves another Poisson problem with boundary data from the flux ([[Hadamard's Shape Derivative Formula]]).
 
 [^1]: [Partial Differential Equations: An Introduction](zotero://open-pdf/library/items/NNYB7QVM?page=164&annotation=RCUL6WIV)
 [^2]: [Partial Differential Equations: An Introduction](zotero://open-pdf/library/items/NNYB7QVM?page=166&annotation=2ULRT7HJ)

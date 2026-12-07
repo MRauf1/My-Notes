@@ -28,7 +28,7 @@ Geometrically, treating centered random variables as vectors with inner product 
 > $$
 > with $\rho = \pm 1$ if and only if $X_2 = a + b X_1$ with probability one, where $\text{sign}(b) = \rho$.
 
-Proof: $h(v) = E\{[(X_1 - \mu_1) + v(X_2 - \mu_2)]^2\} = \sigma_1^2 + 2v\rho\sigma_1\sigma_2 + v^2\sigma_2^2 \geq 0$ for all $v$, so its discriminant $4\rho^2\sigma_1^2\sigma_2^2 - 4\sigma_1^2\sigma_2^2 \leq 0$, i.e. $\rho^2 \leq 1$. This is the [[Cauchy-Schwarz Inequality]] for random variables. The discriminant is $0$ exactly when $\rho = \pm 1$, when $h$ has a root $v_0$ and $(X_1 - \mu_1) + v_0(X_2 - \mu_2) = 0$ with probability one: a degenerate, exactly linear relationship.
+Proof: $h(v) = E\{[(X_1 - \mu_1) + v(X_2 - \mu_2)]^2\} = \sigma_1^2 + 2v\rho\sigma_1\sigma_2 + v^2\sigma_2^2 \geq 0$ for all $v$, so its discriminant $4\rho^2\sigma_1^2\sigma_2^2 - 4\sigma_1^2\sigma_2^2 \leq 0$, i.e. $\rho^2 \leq 1$. This is the [[Cauchy-Schwarz Inequality]] for random variables. The discriminant is $0$ exactly when $\rho = \pm 1$, when $h$ has a root $v_0$ and $(X_1 - \mu_1) + v_0(X_2 - \mu_2) = 0$ with probability one: a degenerate, exactly linear relationship. The $n$-dimensional version is the [[Singular Covariance Matrix Theorem]].
 
 > [!abstract] Theorem 2 (Independence Implies Zero Correlation)[^3]
 > If $X_1$ and $X_2$ are [[Independent Random Variable|independent]], then $Cov[X_1, X_2] = 0$ and hence $\rho = 0$.

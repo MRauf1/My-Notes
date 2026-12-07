@@ -109,8 +109,7 @@ flowchart TD
     n_countable_set --> n_continuum_hypothesis
     class n_continuum_hypothesis locked;
     class n_cardinality_of_the_continuum L0;
-    class n_set_cardinality L2;
-    class n_power_set,n_countable_set L3;
+    class n_set_cardinality,n_power_set,n_countable_set L3;
     class n_set_cardinality,n_power_set,n_countable_set,n_cardinality_of_the_continuum,n_continuum_hypothesis internal-link;
 ```
 

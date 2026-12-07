@@ -19,5 +19,6 @@ Since the reparameterized integrand's discontinuities no longer move, the [[Reyn
 # Properties
 - Avoids explicitly locating discontinuities, but requires a warp $T_\theta$ that tracks every moving boundary (in the continuum-mechanics sense, following material points, hence the "material" view); in practice the warp is often only approximated.
 - The counterpart to [[Edge Sampling (Differentiable Monte Carlo)|edge sampling]] in [[Differentiable Monte Carlo]].
+- Its divergence-form counterpart evaluates $\operatorname{div}(fw)$ for a designed warp field at the primal's own samples ([[Warped-Area Reparameterization]]).
 
 [^1]: Monte Carlo Methods — Q&A Overview

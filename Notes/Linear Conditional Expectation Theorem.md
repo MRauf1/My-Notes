@@ -15,7 +15,7 @@ tags:
 > $$
 > Symmetrically, if $E(X | Y)$ is linear, $E(X | Y) = \mu_1 + \rho \frac{\sigma_1}{\sigma_2}(Y - \mu_2)$ and $E[\text{Var}(X | Y)] = \sigma_1^2 (1 - \rho^2)$.
 
-Writing $E(Y | x) = a + bx$, the [[Law of Total Expectation]] gives $\mu_2 = a + b\mu_1$, and taking expectations of $X \cdot E(Y | X)$ gives $E(XY) = a\mu_1 + b E(X^2)$; solving yields $b = \rho\sigma_2/\sigma_1$. The second formula then follows from the [[Law of Total Variance]], since $\text{Var}[E(Y | X)] = b^2\sigma_1^2 = \rho^2\sigma_2^2$.
+Writing $E(Y | x) = a + bx$, the [[Law of Total Expectation]] gives $\mu_2 = a + b\mu_1$, and taking expectations of $X \cdot E(Y | X)$ ([[Taking Out What Is Known]] plus the tower property) gives $E(XY) = a\mu_1 + b E(X^2)$; solving yields $b = \rho\sigma_2/\sigma_1$. The second formula then follows from the [[Law of Total Variance]], since $\text{Var}[E(Y | X)] = b^2\sigma_1^2 = \rho^2\sigma_2^2$.
 
 This answers when $\rho$ describes a band of concentration: the probability for $(X, Y)$ clusters around the line $y = \mu_2 + \rho\frac{\sigma_2}{\sigma_1}(x - \mu_1)$, and the average squared spread about it is $\sigma_2^2(1 - \rho^2)$. So $\rho^2$ is the fraction of $\text{Var}(Y)$ explained by $X$, and $1 - \rho^2$ the fraction left over.
 

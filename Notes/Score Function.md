@@ -25,6 +25,7 @@ It measures how sensitive the log-density is to $\theta$ at the observed data; i
 - [[Score Function Expectation]]
 - [[Score Function Variance]]
 - [[Score Function Normal Approximation]]
+- Its use as a Monte Carlo gradient estimator, $\nabla_\theta\mathbb{E}_{p_\theta}[f] = \mathbb{E}[f\nabla_\theta\log p_\theta]$, is the [[Score Function Gradient Estimator]].
 
 [^1]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=380)
 [^2]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=396)

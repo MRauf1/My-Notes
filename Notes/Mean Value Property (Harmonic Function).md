@@ -63,6 +63,7 @@ The exact spherical mean value property is therefore special to the Laplacian: i
 - Proof: set $r = 0$ in [[Poisson's Formula]], where the [[Poisson Kernel]] is identically $1$ (or note $u(0) = \tfrac12 A_0$ in the [[Laplace Equation in a Disk|series solution]]).[^1]
 - Implies the strong [[Maximum Principle (Laplace Equation)]]: an interior maximum forces $u$ to equal the maximum on every small circle, hence on the connected domain.[^2]
 - Basis of the [[Walk on Spheres]] Monte Carlo solver. Generalization 3 is why walk-on-spheres is specific to $\Delta$: with variable coefficients, the exit distribution from a sphere is no longer uniform, and one must simulate the diffusion itself.
+- Its probabilistic form is [[Kakutani's Theorem]]: Brownian motion leaves a ball at a uniformly distributed point of the sphere.
 - Analogue of the [[Mean Value Theorem]] in spirit only: it is an averaging identity, not a derivative identity.[^2]
 
 [^1]: [Partial Differential Equations: An Introduction](zotero://open-pdf/library/items/NNYB7QVM?page=181&annotation=9CCS3ZDT)

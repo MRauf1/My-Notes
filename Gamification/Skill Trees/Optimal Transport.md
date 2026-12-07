@@ -91,10 +91,10 @@ flowchart TD
     n_metric_space --> n_wasserstein_distance
     n_wasserstein_distance --> n_bures_wasserstein_distance
     class n_radon_measure,n_discrete_measure,n_assignment_problem,n_push_forward_measure,n_monge_problem,n_transportation_polytope,n_coupling_probability,n_kantorovich_problem,n_birkhoff_von_neumann_theorem,n_weak_convergence_of_measures,n_kantorovich_duality,n_brenier_s_theorem,n_monge_amp_re_equation,n_one_dimensional_optimal_transport,n_bures_wasserstein_distance,n_total_variation_distance planned;
-    class n_borel_measure,n_dirac_measure,n_measure_measure_theory,n_convergence_in_distribution,n_absolutely_continuous_measure,n_multivariate_normal_distribution,n_wasserstein_distance locked;
+    class n_borel_measure,n_dirac_measure,n_measure_measure_theory,n_convergence_in_distribution,n_absolutely_continuous_measure,n_wasserstein_distance locked;
     class n_convex_set L1;
     class n_permutation,n_permutation_matrix,n_convex_function,n_metric_space L2;
-    class n_probability_mass_function,n_marginal_distribution,n_quantile_function L3;
+    class n_probability_mass_function,n_marginal_distribution,n_quantile_function,n_multivariate_normal_distribution L3;
     class n_borel_measure,n_dirac_measure,n_probability_mass_function,n_permutation,n_measure_measure_theory,n_convex_set,n_marginal_distribution,n_permutation_matrix,n_convergence_in_distribution,n_absolutely_continuous_measure,n_convex_function,n_quantile_function,n_multivariate_normal_distribution,n_metric_space,n_wasserstein_distance internal-link;
 ```
 
@@ -366,7 +366,8 @@ flowchart TD
     n_empirical_measure --> n_optimal_transport_sample_complexity
     n_wasserstein_distance --> n_optimal_transport_sample_complexity
     class n_radon_measure,n_phi_divergence,n_hellinger_distance,n_integral_probability_metric,n_maximum_mean_discrepancy,n_negative_definite_kernel,n_empirical_measure,n_optimal_transport_sample_complexity planned;
-    class n_absolutely_continuous_measure,n_hilbert_space,n_dirac_measure,n_empirical_distribution_function,n_wasserstein_distance locked;
+    class n_absolutely_continuous_measure,n_hilbert_space,n_dirac_measure,n_wasserstein_distance locked;
+    class n_empirical_distribution_function L0;
     class n_convex_function L2;
     class n_expectation L4;
     class n_absolutely_continuous_measure,n_convex_function,n_expectation,n_hilbert_space,n_dirac_measure,n_empirical_distribution_function,n_wasserstein_distance internal-link;
@@ -407,7 +408,8 @@ flowchart TD
     n_wasserstein_distance --> n_wasserstein_barycenter
     n_wasserstein_distance --> n_jko_scheme
     class n_entropic_optimal_transport_duality,n_proximal_operator,n_continuity_equation,n_wasserstein_loss_gradient,n_wasserstein_barycenter,n_jko_scheme,n_wasserstein_gradient_flow,n_minimum_kantorovich_estimator planned;
-    class n_estimator,n_wasserstein_distance locked;
+    class n_wasserstein_distance locked;
+    class n_estimator L3;
     class n_estimator,n_wasserstein_distance internal-link;
 ```
 
@@ -471,9 +473,8 @@ flowchart TD
     class n_kantorovich_problem,n_phi_divergence,n_one_dimensional_optimal_transport,n_entropic_optimal_transport,n_multi_marginal_optimal_transport,n_unbalanced_optimal_transport,n_martingale_optimal_transport,n_sliced_wasserstein_distance,n_quantum_optimal_transport,n_gromov_hausdorff_distance,n_gromov_wasserstein_distance planned;
     class n_absolutely_continuous_measure,n_wasserstein_distance,n_inverse_transform_sampling,n_knothe_rosenblatt_rearrangement locked;
     class n_monotone_triangular_map L0;
-    class n_positive_semidefinite_matrix L1;
-    class n_metric_space,n_lower_triangular_matrix L2;
-    class n_conditional_expectation,n_jacobian_matrix,n_conditional_distribution,n_quantile_function L3;
+    class n_metric_space L2;
+    class n_conditional_expectation,n_positive_semidefinite_matrix,n_jacobian_matrix,n_lower_triangular_matrix,n_conditional_distribution,n_quantile_function L3;
     class n_conditional_expectation,n_positive_semidefinite_matrix,n_metric_space,n_jacobian_matrix,n_lower_triangular_matrix,n_absolutely_continuous_measure,n_conditional_distribution,n_quantile_function,n_wasserstein_distance,n_inverse_transform_sampling,n_monotone_triangular_map,n_knothe_rosenblatt_rearrangement internal-link;
 ```
 

@@ -85,8 +85,55 @@ This is a corollary of the $n$-fold [[Change of Variables]] theorem $\int \cdots
 
 Each point of $\mathcal{T}$ has exactly one preimage in each $A_i$, so $\{\mathbf{Y} \in B\}$ is the disjoint union of the events $\{\mathbf{X} \in A_i \cap T^{-1}(B)\}$; applying Theorem 3 to each and adding gives the sum. It is the density version of the discrete preimage sum in [[Random Variable Transformation]]. Hogg's hypothesis that every $A_i$ maps onto all of $\mathcal{T}$ can be relaxed: if $A_i$ maps one-to-one onto $\mathcal{T}_i \subseteq \mathcal{T}$, the sum runs only over the pieces with $\mathbf{y} \in \mathcal{T}_i$, and a boundary set of zero volume between pieces may be ignored.
 
+**Fewer outputs than inputs: auxiliary variables.** Theorems 2 and 3 need a square Jacobian, so they don't apply directly to a single output $Y = g(X_1, X_2)$. Complete it to a two-dimensional transformation instead:
+1. *Auxiliary variable.* Choose $Z = h(X_1, X_2)$ so that $(X_1, X_2) \mapsto (Y, Z)$ is one-to-one (or piecewise one-to-one) and easy to invert. Typical choices: $Z = X_1$ or $Z = X_2$ for sums and products, and $Z = X_1 + X_2$ for ratios like $Y = X_1/(X_1 + X_2)$.
+2. *Inverse.* Solve $y = g(x_1, x_2)$, $z = h(x_1, x_2)$ for $x_1 = w_1(y, z)$, $x_2 = w_2(y, z)$.
+3. *Jacobian.* $J = \det\dfrac{\partial(x_1, x_2)}{\partial(y, z)} = \dfrac{\partial x_1}{\partial y}\dfrac{\partial x_2}{\partial z} - \dfrac{\partial x_1}{\partial z}\dfrac{\partial x_2}{\partial y}$.
+4. *Joint pdf.* $f_{Y,Z}(y, z) = f_{X_1,X_2}\big(w_1(y, z), w_2(y, z)\big)\,|J|$ (Theorem 2). If the map is only piecewise one-to-one, sum over the pieces (Theorem 4).
+5. *Support.* Rewrite the constraints defining $\mathcal{S}$ as constraints on $(y, z)$ through $w_1, w_2$. The limits of the next step come from here, and the $z$-range usually depends on $y$.
+6. *Marginalize.* $f_Y(y) = \int_{-\infty}^{\infty} f_{Y,Z}(y, z)\,dz$ ([[Marginal Distribution]]).
+
+In $n$ dimensions with $m < n$ outputs, add $n - m$ auxiliary variables and integrate all of them out. The result has a density whenever the completed map satisfies Theorem 3 or 4. That fails, for example, if $g$ is constant on a set of positive probability, which gives $Y$ an atom.
+
+**More outputs than inputs: singular distributions.** If $\mathbf{Y} = (g_1(X), g_2(X))$ comes from a single continuous $X$, then $\mathbf{Y}$ lies on the curve $\{(g_1(x), g_2(x))\}$. If the $g_i$ are $C^1$, that curve has zero area, so $P(\mathbf{Y} \in \text{curve}) = 1$ while every Lebesgue-density integral over it is $0$. Hence $\mathbf{Y}$ has **no joint pdf**: its law is not [[Absolutely Continuous Measure|absolutely continuous]] with respect to [[Lebesgue Measure]] on $\mathbb{R}^2$. In general, $n$ continuous inputs mapped smoothly into $m > n$ outputs land on an $n$-dimensional surface of $m$-dimensional volume $0$. The distribution is still fully described in other ways:
+- *Preimage integrals:* $P(\mathbf{Y} \in A) = \displaystyle\int_{\{x : (g_1(x), g_2(x)) \in A\}} f_X(x)\,dx$.
+- *Joint cdf* ([[Joint Cumulative Distribution Function]]), which always exists: $F_{\mathbf{Y}}(y_1, y_2) = P\big(g_1(X) \leq y_1,\ g_2(X) \leq y_2\big)$. Its mixed partial $\partial^2 F/\partial y_1 \partial y_2$ is $0$ off the curve and does not exist on it, so it doesn't produce a density.
+- *Marginals:* each $Y_i = g_i(X)$ is a univariate transformation with its own pdf ([[Random Variable Transformation]]), $f_{Y_i}(y) = \sum_{x : g_i(x) = y} f_X(x)/|g_i'(x)|$ (a single term when $g_i$ is monotone).
+- *Formal density:* if $Y_2 = h(Y_1)$, physicists write $f_{\mathbf{Y}}(y_1, y_2) = f_{Y_1}(y_1)\,\delta(y_2 - h(y_1))$ ([[Dirac Delta Function]]). This is notation for the measure $B \mapsto P\big((Y_1, h(Y_1)) \in B\big)$, not a Lebesgue density.
+
+| Dimensions | Joint pdf of $\mathbf{Y}$ | Method |
+| --- | --- | --- |
+| $n \to n$ | yes, if (piecewise) one-to-one with $J \not\equiv 0$ | Theorems 2–4 directly |
+| $n \to m$, $m < n$ | yes, under the same conditions for the completed map | add $n - m$ auxiliary variables, apply Theorem 3 or 4, integrate them out |
+| $n \to m$, $m > n$ | no (singular law on an $n$-dimensional surface) | preimage integrals, joint cdf, or marginals |
+
+# Example
+> [!example]- Sum of two variables via an auxiliary variable
+> Let $(X_1, X_2)$ have pdf $f_{X_1,X_2}$ supported on $x_1, x_2 > 0$ and $Y = X_1 + X_2$. Take $Z = X_2$, so $x_1 = y - z$, $x_2 = z$ and
+> $$
+> \begin{align}
+> J = \det\begin{bmatrix} 1 & -1 \\ 0 & 1 \end{bmatrix} = 1.
+> \end{align}
+> $$
+> The support $x_1 > 0,\ x_2 > 0$ becomes $0 < z < y$, so
+> $$
+> \begin{align}
+> f_Y(y) = \int_0^y f_{X_1,X_2}(y - z, z)\,dz, \quad y > 0,
+> \end{align}
+> $$
+> which is the [[Convolution Formula]] when $X_1, X_2$ are independent.
+
+> [!example]- More outputs than inputs: $(X, X^2)$
+> Let $X$ be uniform on $(0, 1)$, $Y_1 = X$, $Y_2 = X^2$. Then $(Y_1, Y_2)$ lies on the parabola $y_2 = y_1^2$ and has no joint pdf. For $0 < y_1, y_2 < 1$,
+> $$
+> \begin{align}
+> F_{Y_1,Y_2}(y_1, y_2) = P\big(X \leq y_1,\ X \leq \sqrt{y_2}\big) = \min\big(y_1, \sqrt{y_2}\big),
+> \end{align}
+> $$
+> whose mixed partial is $0$ off the parabola and undefined on it.
+
 # Techniques
-- One-to-one change of variables: Theorems 1 and 2. For a single function $Y_1 = u_1(X_1, X_2)$, introduce an auxiliary $Y_2$ (often $Y_2 = X_2$) to make the map one-to-one, then take the [[Marginal Distribution]] of $Y_1$ by summing or integrating out $y_2$.
+- One-to-one change of variables: Theorems 1 and 2. For a single function $Y_1 = u_1(X_1, X_2)$, introduce an auxiliary $Y_2$ (often $Y_2 = X_2$) to make the map one-to-one, then take the [[Marginal Distribution]] of $Y_1$ by summing or integrating out $y_2$ (procedure above).
 - [[Cumulative Distribution Function Method]]: works for arbitrary, non-injective, dimension-reducing transformations.
 - [[Moment Generating Function Technique]]: best for linear combinations, especially of independent variables.
 - [[Convolution Formula]]: the pdf of $X_1 + X_2$, obtained from Theorem 2 with $Y_1 = X_1 + X_2$, $Y_2 = X_2$.

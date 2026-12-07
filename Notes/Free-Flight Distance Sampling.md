@@ -27,5 +27,6 @@ This is [[Bias and Consistency of an Estimator|biased-vs-consistent estimation]]
 
 # Properties
 - Feeds [[Local Path Sampling]] in a volume, where a step's landing measure (area vs. volume) depends on whether the flight overshoots the medium or stops inside it.
+- Heterogeneous media are sampled without bias by [[Delta Tracking]] (null collisions), which also handles variable coefficients in walk-on-spheres solvers.
 
 [^1]: Differentiable Monte Carlo — Course Lecture Notes, University of Illinois (Fall 2026)

@@ -40,6 +40,7 @@ The eigenvalues $\lambda_j$ and $\mu_j$ can still differ between $A$ and $B$ —
 - [[Function of a Matrix]]
 - [[Schur Decomposition]]
 - [[Eigendecomposition]]
+- Variational characterization of the eigenvalues: [[Rayleigh Quotient (Linear Algebra)]] and the [[Courant-Fischer Theorem]] (min-max).
 - Infinite-dimensional analogue: $-d^2/dx^2$ with symmetric boundary conditions has real eigenvalues and an orthonormal basis of [[Eigenfunction|eigenfunctions]] of $L^2(0, l)$, which is what makes [[Separation of Variables]] work.
 
 # Geometric Interpretation (Computer Graphics)[^5]

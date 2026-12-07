@@ -25,6 +25,7 @@ $$
 - **Per-step version.** From the [[Policy Gradient Theorem]]: roll out $\tau \sim \pi$, draw a step $h$ with probability $(1-\gamma)\gamma^{h-1}$, and output $\nabla\log\pi(a_h|s_h)\sum_{t\geq h}\gamma^{t-h}r_t$. Its expectation is $(1-\gamma)\nabla J$ (the source says $\propto \gamma^h$, which is the same distribution), up to truncation at $H$. This has lower variance, as [[Per-Step Importance Sampling]] does compared with [[Per-Trajectory Importance Sampling]].
 - **Relation to importance sampling.** The derivation mirrors per-trajectory IS. Conceptually, policy gradient uses IS to evaluate all policies in a small neighborhood of $\pi$ and differentiates those evaluations.
 - A score-function (likelihood-ratio) gradient estimator, the alternative to pathwise gradients via the [[Reparameterization Trick]]. Its variance is reduced by baselines ([[Control Variates]]) and critics ([[Actor-Critic]]).
+- An instance of the [[Score Function Gradient Estimator]], valid only when no discontinuity of the integrand moves with $\theta$.
 
 # Questions
 > [!question]- Why do the transition dynamics disappear from the REINFORCE gradient, and what does that buy?

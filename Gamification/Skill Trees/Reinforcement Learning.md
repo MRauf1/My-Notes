@@ -294,8 +294,8 @@ flowchart TD
     n_boole_s_inequality --> n_uniform_sampling_simple_regret_bound
     n_best_arm_identification --> n_best_arm_identification_lower_bound
     n_simple_regret --> n_best_arm_identification_lower_bound
-    class n_hoeffding_s_inequality,n_pseudo_regret,n_simple_regret,n_best_arm_identification,n_uniform_sampling_simple_regret_bound,n_best_arm_identification_lower_bound locked;
-    class n_multi_armed_bandit L0;
+    class n_pseudo_regret,n_simple_regret,n_best_arm_identification,n_uniform_sampling_simple_regret_bound,n_best_arm_identification_lower_bound locked;
+    class n_hoeffding_s_inequality,n_multi_armed_bandit L0;
     class n_probability_distribution,n_boole_s_inequality L3;
     class n_expectation L4;
     class n_probability_distribution,n_expectation,n_hoeffding_s_inequality,n_boole_s_inequality,n_multi_armed_bandit,n_pseudo_regret,n_simple_regret,n_best_arm_identification,n_uniform_sampling_simple_regret_bound,n_best_arm_identification_lower_bound internal-link;

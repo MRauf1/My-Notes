@@ -25,5 +25,6 @@ tags:
 - If the support condition fails, the estimator is biased: it misses the mass of $p$ where $q = 0$ ([[Zero-Density Bias (Importance Sampling)]]).
 - Normalizing the weights by their sum instead of by $n$ gives [[Self-Normalized Importance Sampling]].
 - RL instances: [[Inverse Propensity Score Estimator]], [[Per-Trajectory Importance Sampling]], [[Per-Step Importance Sampling]].
+- When the target can be evaluated but not sampled, [[Resampled Importance Sampling]] draws approximately from it with an unbiased contribution weight.
 
 [^1]: [Jiang, Notes on Importance Sampling and Policy Gradient (CS 542 notes), p. 1](https://nanjiang.cs.illinois.edu/files/cs542f23/note6.pdf#page=1)

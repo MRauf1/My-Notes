@@ -26,6 +26,26 @@ E f(X) = f(\mu) + \sum_{n \geq 2} \frac{f^{(n)}(\mu)}{n!}\,E[(X - \mu)^n],
 $$
 for $f$ analytic with a convergent expansion. So the $n$th central moment is the coefficient of the $n$th-order behavior of a test function in its average. The second moment is the leading correction to $E f(X) \approx f(E X)$, which is the local form of [[Jensen's Inequality]]. Equivalently, the moments are the values of the functional $g \mapsto E\,g(X)$ on the monomials $1, x, x^2, \dots$, i.e. the distribution's coordinates on that basis. They determine the distribution when the mgf exists, but not always otherwise ([[Moment Problem]]). [[Cumulant Generating Function|Cumulants]] are the coordinates in which the orders separate: the $n$th cumulant isolates $n$th-order departure from normality.
 
+> [!info] Moments of a Random Vector[^2]
+> For a [[Random Vector]] $\mathbf{X} = (X_1, \dots, X_d)^\top$ with mean $\boldsymbol{\mu}$, the $k$th central moment is the order-$k$ [[Tensor]]
+> $$
+> \begin{align}
+> \mathcal{M}_k = E\big[(\mathbf{X} - \boldsymbol{\mu})^{\otimes k}\big], \qquad (\mathcal{M}_k)_{i_1 \cdots i_k} = E\big[(X_{i_1} - \mu_{i_1}) \cdots (X_{i_k} - \mu_{i_k})\big]
+> \end{align}
+> $$
+> with $d^k$ entries. The order of the moment equals the number of indices:
+> - $k = 1$: the [[Mean Vector]] $\boldsymbol{\mu} = E[\mathbf{X}]$ (a raw moment; the first central moment is $\mathbf{0}$), a vector in $\mathbb{R}^d$.
+> - $k = 2$: the [[Covariance Matrix]] $\Sigma = E[(\mathbf{X} - \boldsymbol{\mu})(\mathbf{X} - \boldsymbol{\mu})^\top]$, a $d \times d$ matrix.
+> - $k = 3$: the co-skewness tensor ($d \times d \times d$), the multivariate [[Probability Distribution Skewness|skewness]].
+> - $k = 4$: the co-kurtosis tensor ($d \times d \times d \times d$), the multivariate [[Kurtosis]].
+
+"Order" here means the number of indices. It is not the matrix rank: a covariance matrix is an order-2 tensor of any rank $\le d$.
+
+- Each step takes one more outer product before the expectation, adding one index. The raw moment tensors are the derivatives of the [[Moment Generating Function of Random Vector|joint mgf]]: $E[X_{i_1} \cdots X_{i_k}] = \partial_{t_{i_1}} \cdots \partial_{t_{i_k}} M_{\mathbf{X}}(\mathbf{0})$.
+- The tensors are symmetric under every permutation of the indices, because the scalar factors commute. Hence only $\binom{d + k - 1}{k}$ of the $d^k$ entries are distinct (multisets of size $k$ from $d$ indices).
+- For computation with matrix algebra, $\mathcal{M}_k$ is often flattened: $\mathcal{M}_3 = E[(\mathbf{X} - \boldsymbol{\mu}) \otimes (\mathbf{X} - \boldsymbol{\mu}) \otimes (\mathbf{X} - \boldsymbol{\mu})]$ written with Kronecker products, as a $d \times d^2$ matrix or a $d^3$-vector.
+- The analogous cumulant tensors $\kappa_k$ (derivatives of the joint [[Cumulant Generating Function]]) agree with $\mathcal{M}_k$ for $k = 2, 3$ but not $k = 4$: $\kappa_{ijkl} = (\mathcal{M}_4)_{ijkl} - \Sigma_{ij}\Sigma_{kl} - \Sigma_{ik}\Sigma_{jl} - \Sigma_{il}\Sigma_{jk}$. For a [[Multivariate Normal Distribution]], every cumulant tensor of order $\ge 3$ vanishes. This is why the covariance alone decides independence there ([[Darmois-Skitovich Theorem]]).
+
 # Types
 - First moment: [[Expectation|mean]] $\mu = E(X)$.
 - Second central moment: [[Variance]] $\sigma^2 = E[(X-\mu)^2]$.
@@ -40,3 +60,4 @@ for $f$ analytic with a convergent expansion. So the $n$th central moment is the
 - A distribution may have no moments at all beyond some order (e.g. the [[Cauchy Distribution]] has no mean), in which case no mgf exists; the [[Characteristic Function (Probability)|characteristic function]] always exists.
 
 [^1]: [Introduction to Mathematical Statistics](zotero://open-pdf/library/items/P3TUBR4A?page=88)
+[^2]: [McCullagh (1987), Tensor Methods in Statistics](https://www.stat.uchicago.edu/~pmcc/tensorbook/)

@@ -26,6 +26,7 @@ tags:
 
 # Properties
 ## Basic Statistical Properties
+- Normalization: $\int f = 1$ is the [[Gaussian Integral]] $\int e^{-z^2/2}dz = \sqrt{2\pi}$.
 - [[Normal Distribution Expectation]]
 - [[Normal Distribution Variance]]
 - [[Moment Generating Function|mgf]]:[^2] $M(t) = E[e^{t(\sigma Z + \mu)}] = \exp\{\mu t + \frac12\sigma^2 t^2\}$ for all $t$, from the standard normal mgf $e^{t^2/2}$.
